@@ -1,150 +1,127 @@
 # c_utils.pyx
+#
+# Optional C acceleration for the causal-walk core.
+#
+# Every function here mirrors ``causal_core.py`` exactly.  That file is the
+# reference implementation (and the default backend); this module exists only
+# for speed and is verified against the reference by
+# ``tests/test_causal_parity.py``.
+#
+# What changed relative to the previous version
+# ---------------------------------------------
+# * ``histcnd`` / ``cb_backdoor`` indexed the joint frequency table with
+#   ``label - 1``; Louvain emits 0-based ids, so label 0 hit ``Nyu[-1]`` (last
+#   row) and, with bounds/wraparound checks disabled, could read out of range.
+#   Labels are now re-encoded to 0-based indices inside the function.
+# * the weight no longer multiplies by the integer label value ``j``; it is
+#   ``1 / (N * p(y_i | u_i))`` with Laplace smoothing (no division by zero).
+# * ``compute_transition_probs`` appended into a shared list from a ``prange``
+#   loop, so the value order was not guaranteed to match the candidate order
+#   used by ``np.argmax`` in the walk.  The replacement writes into a
+#   preallocated array under a plain loop and returns the aligned pair
+#   ``(neighbors, scores)``.
+# * the transition score is ``bias * weight`` (no ``+1``), matching the
+#   manuscript and the Python reference.
+#
+# Build:  cd code && python setup.py build_ext --inplace
+# Check:  python -c "import c_utils; print(c_utils.__file__)"
 
 import numpy as np
 cimport numpy as np
-from cython.parallel import prange
 cimport cython
 
-@cython.boundscheck(False)
-@cython.wraparound(False)
-def cal_conUs(int num_nodes):
-    return np.random.randint(1, 3, num_nodes)
 
 @cython.boundscheck(False)
 @cython.wraparound(False)
-def rand_cat_fast(np.ndarray[np.float64_t, ndim=1] p, int N):
-    cdef int K = len(p)
-    cdef np.ndarray[np.float64_t, ndim=2] u = np.random.rand(N, 1)
-    cdef np.ndarray[np.float64_t, ndim=1] P = np.cumsum(p, axis=0)
-    cdef np.ndarray[np.float64_t, ndim=2] U = np.tile(P.T, (N, 1))
-    cdef np.ndarray[np.float64_t, ndim=2] c = np.tile(u, (1, K)) >= U
-    c = c + 0
-    cdef np.ndarray[np.int32_t, ndim=1] x = np.sum(c, 1) + 1
-    return x
+def community_weights(np.ndarray[np.int64_t, ndim=1] nodes,
+                      np.ndarray[np.int64_t, ndim=1] labels,
+                      np.ndarray[np.int64_t, ndim=1] contexts,
+                      double smoothing=1.0):
+    """``w_i = 1 / (N * p_hat(y_i | u_i))`` with Laplace smoothing.
+
+    Mirrors ``causal_core.community_weights``; returns ``{node: weight}`` in
+    the input order.
+    """
+    cdef Py_ssize_t n = nodes.shape[0]
+    cdef dict weights = {}
+    if n == 0:
+        return weights
+
+    if labels.shape[0] != n or contexts.shape[0] != n:
+        raise ValueError("community_weights: nodes/labels/contexts length mismatch")
+
+    # re-encode both variables to contiguous 0-based indices
+    cdef np.ndarray[np.int64_t, ndim=1] y_idx = np.unique(labels, return_inverse=True)[1].astype(np.int64)
+    cdef np.ndarray[np.int64_t, ndim=1] u_idx = np.unique(contexts, return_inverse=True)[1].astype(np.int64)
+    cdef Py_ssize_t n_classes = int(y_idx.max()) + 1
+    cdef Py_ssize_t n_contexts = int(u_idx.max()) + 1
+
+    cdef np.ndarray[np.float64_t, ndim=2] counts = np.zeros((n_classes, n_contexts), dtype=np.float64)
+    cdef np.ndarray[np.float64_t, ndim=2] conditional
+    cdef Py_ssize_t i, c, u
+    cdef double col_sum, p, w
+
+    for i in range(n):
+        counts[y_idx[i], u_idx[i]] += 1.0
+
+    # conditional[c, u] = (counts[c, u] + s) / (counts[:, u].sum() + s * C)
+    conditional = np.empty((n_classes, n_contexts), dtype=np.float64)
+    for u in range(n_contexts):
+        col_sum = 0.0
+        for c in range(n_classes):
+            col_sum += counts[c, u]
+        for c in range(n_classes):
+            conditional[c, u] = (counts[c, u] + smoothing) / (col_sum + smoothing * n_classes)
+
+    for i in range(n):
+        p = conditional[y_idx[i], u_idx[i]]
+        w = 1.0 / (n * p)
+        weights[int(nodes[i])] = w
+
+    return weights
+
 
 @cython.boundscheck(False)
 @cython.wraparound(False)
-def histcnd(np.ndarray[np.int32_t, ndim=1] Y, np.ndarray[np.int32_t, ndim=1] U,
-            np.ndarray[np.int32_t, ndim=1] yr, np.ndarray[np.int32_t, ndim=1] ur,
-            int classes):
-    cdef np.ndarray[np.int32_t, ndim=2] Nyu = np.zeros((classes, 2), dtype=np.int32)
-    cdef int index, i
-    for index, i in enumerate(Y):
-        Nyu[i - 1][U[index] - 1] += 1
-    return Nyu
+def transition_scores(dict neighbor_table, double p, double q, dict weights, object prev_node=None):
+    """``alpha = b_pq(t, v) * w_v`` for each candidate, order preserved.
 
-@cython.boundscheck(False)
-@cython.wraparound(False)
-def cb_backdoor(list X,
-                np.ndarray[np.int32_t, ndim=1] Y,
-                list U,
-                np.ndarray[np.int32_t, ndim=1] yr,
-                np.ndarray[np.int32_t, ndim=1] ur,
-                int M,
-                int classes):
-    cdef int N = len(X)
-    cdef int K = yr.shape[0]
-    cdef np.ndarray[np.int32_t, ndim=2] Nyu = histcnd(Y, np.array(U, dtype=np.int32), yr, ur, classes)
-    cdef np.ndarray[np.float64_t, ndim=2] pyu = Nyu / N
-    cdef np.ndarray[np.float64_t, ndim=2] pu = np.sum(pyu, axis=0, keepdims=True).T
-    cdef np.ndarray[np.float64_t, ndim=2] py = np.sum(pyu, axis=1, keepdims=True)
-    cdef np.ndarray[np.float64_t, ndim=2] py_u = pyu / pu.T
-    cdef np.ndarray[np.int32_t, ndim=1] Ns = np.sum(Nyu, axis=1)
-    cdef np.ndarray[np.float64_t, ndim=2] v = np.zeros((M, 1), dtype=np.float64)
-    cdef int i, index, tmp
-    cdef int j
-    results_dict = {}
-    for tmp in prange(Y.shape[0], nogil=True):
-        i = Y[tmp]
-        for index in range(Y.shape[0]):
-            j = Y[index]
-            with gil:
-                if j == i:
-                    v[index][0] = j / (py_u[i - 1][U[index] - 1]).T / N
-    # for i in Y:
-    #     for index, j in enumerate(Y):
-    #         if j == i:
-    #             v[index][0] = j / (py_u[i - 1][U[index] - 1]).T / N
-    for i in prange(N, nogil=True):
-        with gil:
-            results_dict[X[i]] = v[i]
-    return results_dict
+    Mirrors ``causal_core.transition_scores``.  Returns
+    ``(neighbors, scores)`` with ``scores[i]`` belonging to ``neighbors[i]``.
+    """
+    cdef Py_ssize_t length = len(weights)
+    cdef list neighbors = list(weights.keys())
+    cdef np.ndarray[np.float64_t, ndim=1] scores = np.empty(length, dtype=np.float64)
+    cdef Py_ssize_t idx
+    cdef object node, prev_neighbors = None
+    cdef double weight, bias
 
-@cython.boundscheck(False)
-@cython.wraparound(False)
-def get_perturbation(np.ndarray[np.int32_t, ndim=1] con_Us, np.ndarray[np.int32_t, ndim=2] X):
-    cdef int i, j
-    cdef np.ndarray[np.int32_t, ndim=2] x_gauss = np.zeros_like(X)
-    cdef np.ndarray[np.int32_t, ndim=1] obs
-    cdef np.ndarray[np.int32_t, ndim=2] obs_x = np.zeros((1, X.shape[1]), dtype=np.int32)
+    if prev_node is not None:
+        prev_neighbors = neighbor_table.get(int(prev_node), ())
 
-    # 获取 GIL 并生成随机数
+    for idx in range(length):
+        node = neighbors[idx]
+        weight = <double>weights[node]
+        if prev_node is None:
+            bias = 1.0
+        elif node == prev_node:
+            bias = 1.0 / p
+        elif node in prev_neighbors:
+            bias = 1.0
+        else:
+            bias = 1.0 / q
+        scores[idx] = bias * weight
 
-    obs = np.random.binomial(1, 0.7, X.shape[1])
+    return neighbors, scores
 
-    for i in prange(con_Us.shape[0], nogil=True):
-        if con_Us[i] == 1:
-            for j in range(X.shape[1]):
-                if obs[j] == 1:
-                    obs_x[0, j] = X[i, j]
-                else:
-                    if X[i, j] == 1:
-                        obs_x[0, j] = 0
-                    else:
-                        obs_x[0, j] = 1
-            for j in range(X.shape[1]):  # copying data back
-                x_gauss[i, j] = obs_x[0, j]
-        elif con_Us[i] == 2:
-            for j in range(X.shape[1]):
-                x_gauss[i, j] = X[i, j]
-    return x_gauss
 
-@cython.boundscheck(False)
-@cython.wraparound(False)
-def compute_transition_probs(dict neighbor_table, float p, float q, dict w, object prev_node=None):
-    cdef int idx, length
-    cdef list probs = []
-    cdef list neighbors = []
-    cdef float causal_w
-    length = len(w)
-    neighbors = list(w.keys())
-    for idx in prange(length, nogil=True):
-        with gil:
-            neighbor = neighbors[idx]
-            causal_w = w[neighbor]
-            if prev_node is None:
-                probs.append((1.0 * causal_w) + 1)
-            else:
-                if neighbor == prev_node:
-                    probs.append((1.0 / p) + (1.0 / p) * causal_w)
-                elif neighbor in neighbor_table[prev_node]:
-                    probs.append(1 + (1.0 * causal_w))
-                else:
-                    probs.append((1.0 / q) + (1.0 / q) * causal_w)
-    # for neighbor, causal_w in w.items():
-    #     causal_w = w[neighbor]
-    #     if prev_node is None:
-    #         probs.append((1.0 * causal_w) + 1)
-    #     else:
-    #         if neighbor == prev_node:
-    #             probs.append((1.0 / p) + (1.0 / p) * causal_w)
-    #         elif neighbor in neighbor_table[prev_node]:
-    #             probs.append(1 + (1.0 * causal_w))
-    #         else:
-    #             probs.append((1.0 / q) + (1.0 / q) * causal_w)
+def cb_backdoor(list nodes, np.ndarray[np.int64_t, ndim=1] labels,
+                np.ndarray[np.int64_t, ndim=1] contexts, double smoothing=1.0):
+    """Deprecated alias of :func:`community_weights`.
 
-    return np.array(probs) / np.sum(np.array(probs))
-
-# @cython.boundscheck(False)
-# @cython.wraparound(False)
-# def generate_context_pairs(list walks, int window_size):
-#     cdef list pairs = []
-#     cdef int i, j
-#     cdef int word
-#     for walk in walks:
-#         for i in range(len(walk)):
-#             word = walk[i]
-#             for j in prange(max(0, i - window_size), min(len(walk), i + window_size + 1), nogil=True):
-#                 if i != j:
-#                     pairs.append((int(word), int(walk[j])))
-#     return np.array(pairs)
+    Kept so that older call sites keep working, but the old signature
+    (``X, Y, U, yr, ur, M, classes``) and its label-magnitude weighting are
+    gone.  Use ``community_weights`` in new code.
+    """
+    cdef np.ndarray[np.int64_t, ndim=1] node_arr = np.asarray(nodes, dtype=np.int64)
+    return community_weights(node_arr, labels, contexts, smoothing)

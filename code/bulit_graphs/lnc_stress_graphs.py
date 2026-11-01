@@ -7,12 +7,20 @@
 @Function ：Function of the script
 """
 import dgl
+import os
+import sys
 import numpy as np
 import torch
 import pandas as pd
 from dgl.data import DGLDataset
 from sknetwork.clustering import Louvain
 # from sknetwork.utils import membership_matrix
+
+# 将父目录(code/)添加到 Python 搜索路径，以便导入 knn_graphs / set_params
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+import set_params  # noqa: E402
+from knn_graphs import build_knn_edges  # noqa: E402
 
 
 class MYdataset(DGLDataset):
@@ -191,11 +199,11 @@ class MYdataset(DGLDataset):
             'stress': stress_feats
         }
         k_of_knn = 11
-        knn_lnc_g = dgl.knn_graph(lnc_feats, k=k_of_knn, dist='cosine')
-        ll_src, ll_dst = knn_lnc_g.edges()
-
-        knn_stress_g = dgl.knn_graph(stress_feats, k=k_of_knn, dist='cosine')
-        ss_src, ss_dst = knn_stress_g.edges()
+        # shared cosine top-k builder (see knn_graphs.py); --knn_noise restores
+        # the legacy "nearest + farthest" variant
+        knn_noise = bool(getattr(set_params.get_args(), 'knn_noise', False))
+        ll_src, ll_dst = build_knn_edges(lnc_feats, k=k_of_knn, noise=knn_noise)
+        ss_src, ss_dst = build_knn_edges(stress_feats, k=k_of_knn, noise=knn_noise)
 
         hetero_g = dgl.heterograph({
             ('lnc', 'l_s', 'stress'): (

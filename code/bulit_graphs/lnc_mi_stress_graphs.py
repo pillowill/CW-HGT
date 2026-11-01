@@ -17,6 +17,8 @@ parent_dir = os.path.dirname(current_dir)
 # 将父目录添加到 Python 搜索路径
 sys.path.append(parent_dir)
 
+from knn_graphs import build_knn_edges  # noqa: E402  (needs parent_dir on sys.path)
+
 
 class MYdataset(DGLDataset):
     def __init__(self):
@@ -272,31 +274,24 @@ class MYdataset(DGLDataset):
     @staticmethod
     def set_knn_k(k):
         return k
+
     def custom_knn_graph_blas(self, x, k, algorithm='bruteforce-blas', dist='cosine'):
+        """Deprecated: use ``knn_graphs.legacy_noise_knn_edges``.
+
+        Kept only so that old scripts importing it still run.  It measures
+        Euclidean distance through ``torch.cdist`` (despite ``dist='cosine'``)
+        and always mixes in the ``k`` least-similar nodes; ``process()`` no
+        longer calls it.
         """
-        自定义的 _knn_graph_blas 实现，支持最近邻和最不近邻居。
-        """
-        # 计算距离矩阵
-        dist_matrix = torch.cdist(x, x)  # 使用 PyTorch 的 cdist 计算欧几里得距离
-        # 找到最近邻
-        nearest_indices = torch.topk(dist_matrix, k=k, largest=False, dim=1).indices
-        # 找到最不近邻居
-        farthest_indices = torch.topk(dist_matrix, k=k, largest=True, dim=1).indices
-        # 合并最近邻和最不近邻居
-        combined_indices = torch.cat([nearest_indices, farthest_indices], dim=1)
-        # 构建图的边
-        src = torch.arange(x.shape[0]).unsqueeze(1).repeat(1, 2 * k).view(-1)
-        dst = combined_indices.view(-1)
-        return src, dst
+        from knn_graphs import legacy_noise_knn_edges
+
+        return legacy_noise_knn_edges(x, k)
+
     def add_noise_knn_graph(self, x, k, algorithm='bruteforce-blas', dist='cosine'):
-        """
-        自定义的 knn_graph 函数，支持最近邻和最不近邻居。
-        """
-        # 调用自定义的 _knn_graph_blas
+        """Deprecated: use ``knn_graphs.build_knn_edges(x, k, noise=True)``."""
         src, dst = self.custom_knn_graph_blas(x, k, algorithm=algorithm, dist=dist)
-        # 构建 DGL 图
-        g = dgl.graph((src, dst))
-        return g
+        return dgl.graph((src, dst))
+
     def process(self):
         """
         1.异构网络邻接矩阵表示：
@@ -331,24 +326,15 @@ class MYdataset(DGLDataset):
         }
         args = set_params.get_args()
         k_of_knn = args.kNN
-        # knn_lnc_g = dgl.knn_graph(lnc_feats, k=k_of_knn, dist='cosine')
-        # ll_src, ll_dst = knn_lnc_g.edges()
-        # 加入噪声
-        noise_knn_lnc_g = self.add_noise_knn_graph(lnc_feats, k=k_of_knn)
-        ll_src, ll_dst = noise_knn_lnc_g.edges()
-
-        # knn_mi_g = dgl.knn_graph(mi_feats, k=k_of_knn, dist='cosine')
-        # mm_src, mm_dst = knn_mi_g.edges()
-        # 加入噪声
-        noise_knn_mi_g = self.add_noise_knn_graph(mi_feats, k=k_of_knn)
-        mm_src, mm_dst = noise_knn_mi_g.edges()
-
-        # knn_stress_g = dgl.knn_graph(stress_feats, k=k_of_knn, dist='cosine')
-        # ss_src, ss_dst = knn_stress_g.edges()
-        # 加入噪声
-
-        noise_knn_stress_g = self.add_noise_knn_graph(stress_feats, k=k_of_knn, dist='cosine')
-        ss_src, ss_dst = noise_knn_stress_g.edges()
+        # Cosine top-k similarity blocks.  The previous call path
+        # (add_noise_knn_graph -> custom_knn_graph_blas) measured Euclidean
+        # distance through torch.cdist despite `dist='cosine'`, and always added
+        # the k *least* similar neighbours, so artificial edges were part of
+        # every run.  The noisy variant is now an explicit flag.
+        knn_noise = bool(getattr(args, 'knn_noise', False))
+        ll_src, ll_dst = build_knn_edges(lnc_feats, k=k_of_knn, noise=knn_noise)
+        mm_src, mm_dst = build_knn_edges(mi_feats, k=k_of_knn, noise=knn_noise)
+        ss_src, ss_dst = build_knn_edges(stress_feats, k=k_of_knn, noise=knn_noise)
 
         hetero_g = dgl.heterograph({
             ('lnc', 'l_s', 'stress'): (

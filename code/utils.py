@@ -4,110 +4,105 @@
 @Auth ： He Yu
 @File ：utils.py
 @IDE ：PyCharm
-@Function ：Function of the script
+
+Small helpers shared by the entry points and the analysis scripts.
+
+The numerical parts of the causal walk used to be duplicated here (a Python
+copy of the Cython ``c_utils`` functions).  They now live in ``causal_core.py``
+and the names below are thin, backward-compatible shims so that the analysis
+scripts (``draw_auc.py``, ``MetaRelationAttentionAnalysis.py``, ``CW_ays.py``)
+keep importing.  New code should call ``causal_core`` directly.
 """
-import os.path
-import numpy as np
 import json
+import os.path
+
+import numpy as np
+
+import causal_core
 
 
-def cal_conUs(num_nodes, seed):
-    np.random.seed(seed)
-    return np.random.randint(1, 3, num_nodes)
+def cal_conUs(num_nodes, seed=None, is_test=False, mode="random", adj=None, buckets=3):
+    """Context variable ``U`` for every node.
+
+    Parameters
+    ----------
+    num_nodes : int
+    seed : int or None
+    is_test : bool
+        Legacy flag used by the analysis scripts, where no seed was passed.
+        Treated as ``seed = 1`` so the draw stays reproducible.
+    mode : {'random', 'structural', 'perturb'}
+        See :func:`causal_core.make_contexts`.  ``'random'`` is the legacy
+        behaviour kept for the analysis scripts; the training entry points pass
+        the mode explicitly.
+    adj : ndarray or None
+        Required by ``mode='structural'``.
+    buckets : int
+        Number of degree buckets for ``mode='structural'``.
+
+    Returns
+    -------
+    ndarray[int64], shape (num_nodes,), values >= 1
+    """
+    if is_test and seed is None:
+        seed = 1
+    if mode == "structural" and adj is None:
+        raise ValueError("mode='structural' needs the training adjacency `adj`")
+    if adj is None:
+        adj = np.zeros((int(num_nodes), int(num_nodes)), dtype=np.float64)
+    contexts, _ = causal_core.make_contexts(adj, mode=mode, seed=seed, buckets=buckets)
+    return contexts
 
 
-def rand_cat_fast(p, N):
-    K = len(p)
-    u = np.random.rand(N, 1)
-    P = np.cumsum(p, axis=0)
-    U = np.tile(P.T, (N, 1))
-    c = np.tile(u, (1, K)) >= U
-    c = c + 0
-    x = np.sum(c, 1) + 1
-    return x
+def get_perturbation(con_Us, X, mode="dropout", drop_rate=0.3, noise_scale=1.0, seed=None):
+    """Perturb the features of the nodes with ``U == 1``.
+
+    Replaces the old binary 0/1 flip, which is a no-op on continuous CGRNA /
+    FastText features and reused one stale row buffer across nodes.  See
+    :func:`causal_core.perturb_features`; pass ``mode='none'`` to disable.
+    """
+    contexts = np.asarray(con_Us).ravel()
+    mask = contexts == 1
+    return causal_core.perturb_features(
+        X, mask, mode=mode, drop_rate=drop_rate, noise_scale=noise_scale, seed=seed
+    )
 
 
-def histcnd(Y, U, yr, ur, classes):
-    Nyu = np.zeros((classes, 2), dtype=int)
-    for index, i in enumerate(Y):
-        Nyu[i - 1][U[index] - 1] += 1
+# --------------------------------------------------------------------------- #
+# Backward-compatible shims for the old causal helpers
+# --------------------------------------------------------------------------- #
+def cb_backdoor(nodes, labels, contexts, smoothing=1.0):
+    """Deprecated: use :func:`causal_core.community_weights`.
 
-    return Nyu
-
-
-def cb_backdoor(X, Y, U, yr, ur, M, classes):
-    # X的数据类型维list， U的数据类型为list，
-    N = len(X)
-    K = yr.shape[0]
-    Nyu = histcnd(Y, U, yr, ur, classes)  # Y和U的联合频数矩阵
-    pyu = Nyu / N  # Y和U的联合概率分布
-    pu = np.sum(pyu, axis=0, keepdims=True).T  # U的边缘概率分布
-    py = np.sum(pyu, axis=1, keepdims=True)  # Y的边缘概率分布
-    py_u = pyu / pu.T  # 在Y条件下U的条件概率分布
-    Ns = np.sum(Nyu, axis=1)
-
-    v = np.zeros((M, 1), dtype=float)
-
-    for i in Y:
-        for index, j in enumerate(Y):
-            if j == i:
-                v[index][0] = j / (py_u[i - 1][U[index] - 1]).T / N
-    results_dict = {}
-    for i in range(N):
-        results_dict[X[i]] = v[i]
-    return results_dict
+    The old signature was ``cb_backdoor(X, Y, U, yr, ur, M, classes)`` and the
+    old formula multiplied the weight by the integer community id; both are
+    gone (see ``CHANGES.md``).
+    """
+    return causal_core.community_weights(nodes, labels, contexts, smoothing=smoothing)
 
 
-def get_perturbation(con_Us, X):
-    x_gauss = np.zeros_like(X)
-    obs = np.random.binomial(1, 0.7, X.shape[1])
-    obs_x = np.zeros((1, X.shape[1]))
-    for i, val in enumerate(con_Us):
-        if con_Us[i] == 1:
-            for j, val1 in enumerate(X[i, :]):
-                if obs[j] == 1:
-                    obs_x[0][j] = val1
-                elif obs[j] == 0:
-                    if val1 == 1:
-                        obs_x[0][j] = 0
-                    elif val1 == 0:
-                        obs_x[0][j] = 1
-            x_gauss[i] = obs_x
-        elif con_Us[i] == 2:
-            x_gauss[i] = X[i, :]
-    # xc = x_gauss / x_gauss.sum(1, keepdims=True)  # Normalize the data
-    return x_gauss
+def compute_transition_scores(neighbor_table, p, q, weights, prev_node=None):
+    """``(neighbors, scores)`` aligned pair - use this one."""
+    return causal_core.transition_scores(neighbor_table, p, q, weights, prev_node)
 
 
 def compute_transition_probs(neighbor_table, p, q, w, prev_node=None):
-    # neighbor_table的数据类型为字典，
-    probs = []
-    for neighbor, causal_w in w.items():
-        causal_w = w[neighbor]
-        if prev_node is None:
-            probs.append((1.0 * causal_w) + 1)
-        else:
-            if neighbor == prev_node:
-                probs.append((1.0 / p) + (1.0 / p) * causal_w)
-            elif neighbor in neighbor_table[prev_node]:
-                probs.append(1 + (1.0 * causal_w))
-            else:
-                probs.append((1.0 / q) + (1.0 / q) * causal_w)
+    """Deprecated: normalised scores in ``list(w.keys())`` order.
 
-    probs = np.array(probs)
-    return probs / np.sum(probs)
+    Kept for the analysis scripts.  The returned array is aligned with
+    ``list(w.keys())``; the old implementation appended from a ``prange`` loop
+    and did not guarantee that.
+    """
+    _, scores = causal_core.transition_scores(neighbor_table, p, q, w, prev_node)
+    if scores.size == 0:
+        return scores
+    total = scores.sum()
+    return scores if total <= 0 else scores / total
 
 
-def generate_context_pairs(walks, window_size):
-    pairs = []
-    for walk in walks:
-        for i, word in enumerate(walk):
-            for j in range(max(0, i - window_size), min(len(walk), i + window_size + 1)):
-                if i != j:
-                    pairs.append((int(word), int(walk[j])))
-    return np.array(pairs)
-
-
+# --------------------------------------------------------------------------- #
+# Miscellaneous
+# --------------------------------------------------------------------------- #
 class NumpyEncoder(json.JSONEncoder):
     def default(self, obj):
         if isinstance(obj, np.integer):
@@ -120,28 +115,21 @@ class NumpyEncoder(json.JSONEncoder):
 
 
 def save_causal_walks(savePath, walk_dict, walk_len, idx):
+    os.makedirs(savePath, exist_ok=True)
     with open(f"{savePath}/{idx}_saved_{walk_len}_walks.json", "w+", encoding='utf-8') as f:
         f.write(json.dumps(walk_dict, ensure_ascii=False, indent=4, cls=NumpyEncoder))
 
 
-def load_cache_walks(savePath, walk_satus, walk_len, idx):
-    if os.path.exists(savePath):
-        pass
-
-
 def check_duplicate_rows(array):
-    # Convert the array to a structured array with a single compound data type
-    structured_array = np.ascontiguousarray(array).view(np.dtype((np.void, array.dtype.itemsize * array.shape[1])))
-
-    # Find duplicates by checking unique values
+    structured_array = np.ascontiguousarray(array).view(
+        np.dtype((np.void, array.dtype.itemsize * array.shape[1]))
+    )
     _, unique_indices = np.unique(structured_array, return_index=True)
     duplicate_indices = np.setdiff1d(np.arange(array.shape[0]), unique_indices)
-
     if len(duplicate_indices) > 0:
         return duplicate_indices
-    else:
-        print("No duplicate rows found.")
-        return False
+    print("No duplicate rows found.")
+    return False
 
 
 def attn_arr(meta_attn_scores, n_layers):
@@ -160,11 +148,6 @@ def attn_arr(meta_attn_scores, n_layers):
         meta_attn_arr[2, 2] = meta_attn_score[8]
         meta_attn_arrs[l] = meta_attn_arr
     return meta_attn_arrs
-
-
-def read_causal_walks(file_path):
-    with open(file_path, 'r') as file:
-        pass
 
 
 if __name__ == '__main__':

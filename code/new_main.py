@@ -9,6 +9,7 @@
 import utils
 import set_params
 from utils import *
+from causal_core import make_contexts, perturb_features
 import scipy.io
 from torch.optim import Adam
 from tqdm.contrib import tzip
@@ -99,17 +100,36 @@ def cv_train(pos_tr_gs, pos_te_gs, neg_tr_gs, neg_te_gs,
         adj = data.get_adj(tr_hg)
         neg_adj = data.get_adj(tr_neg_hg)
         num_nodes = adj.shape[0]
-        Con_Us = cal_conUs(num_nodes, seed=3047 - i)
+        # Context variable U and the matching perturbation mask.
+        #   causal_mode='structural' : U = degree bucket of THIS fold's training
+        #                              graph, no feature perturbation (default);
+        #   causal_mode='perturb'    : CG-faithful, U=1 marks perturbed nodes;
+        #   causal_mode='random'     : legacy random U, no perturbation.
+        Con_Us, perturb_mask = make_contexts(adj, mode=args.causal_mode,
+                                             seed=3047 - i,
+                                             buckets=args.context_buckets)
         if args.DataClass == 'lnc_mi_stress_graphs':
             Con_Us_dict = {
                 'lnc': Con_Us[:num_lnc], 'mi': Con_Us[num_lnc:num_lnc + num_mi], 'stress': Con_Us[num_lnc + num_mi:]}
+            mask_dict = {
+                'lnc': perturb_mask[:num_lnc], 'mi': perturb_mask[num_lnc:num_lnc + num_mi],
+                'stress': perturb_mask[num_lnc + num_mi:]}
         elif args.DataClass == 'lnc_stress_graphs':
             Con_Us_dict = {'lnc': Con_Us[:num_lnc], 'stress': Con_Us[num_lnc:]}
+            mask_dict = {'lnc': perturb_mask[:num_lnc], 'stress': perturb_mask[num_lnc:]}
         else:
             Con_Us_dict = {'mi': Con_Us[:num_mi], 'stress': Con_Us[num_mi:]}
-        # 构建扰动后的X，并返回到hg中
+            mask_dict = {'mi': perturb_mask[:num_mi], 'stress': perturb_mask[num_mi:]}
+        # 构建扰动后的X，并返回到hg中 (perturb_mode='none' -> identical to Xs)
         Xs = hg.ndata['h']
-        perturbed_Xs = {k: torch.from_numpy(get_perturbation(Con_Us_dict[k], v)) for k, v in Xs.items()}
+        perturbed_Xs = {
+            k: torch.from_numpy(
+                perturb_features(v.numpy(), mask_dict[k], mode=args.perturb_mode,
+                                 drop_rate=args.perturb_drop_rate,
+                                 noise_scale=args.perturb_noise,
+                                 seed=3047 - i)
+            ) for k, v in Xs.items()
+        }
         perturbed_hg = copy.deepcopy(tr_hg)
         perturbed_hg.ndata['h'] = perturbed_Xs
         # 模型定义参数in_feats, h_feats, out_feats, adj, Con_Us, p, q, walk_length, window_size
@@ -149,7 +169,10 @@ def cv_train(pos_tr_gs, pos_te_gs, neg_tr_gs, neg_te_gs,
         # 对测试集进行测试
         model.eval()
         with torch.no_grad():
-            te_pos_score, te_neg_score, causal_walks_dict = model(adj, neg_adj, node_feats, te_hg,
+            # Same features as training (identical to node_feats when
+            # perturb_mode='none'); te_hg only supplies the pairs to score, the
+            # CW subgraph and message passing use the training adjacency `adj`.
+            te_pos_score, te_neg_score, causal_walks_dict = model(adj, neg_adj, perturbed_Xs, te_hg,
                                                                   te_neg_hg, ('lnc', 'l_s', 'stress'))
             # te_pos_score, te_neg_score, causal_walks_dict = model(adj, neg_adj, node_feats, te_hg,
             #                                                       te_neg_hg, ('mi', 'm_s', 'stress'))

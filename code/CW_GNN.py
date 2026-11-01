@@ -15,6 +15,7 @@ import torch.nn as nn
 import torch.nn.functional as F
 import dgl.function as fn
 from CausalWalk import MultiCausalWalk, N2V_RandomWalk, RandomWalk
+from causal_core import build_walk_adjacency
 import GNNs
 import set_params
 from dgl.dataloading import negative_sampler
@@ -31,6 +32,9 @@ args = set_params.get_args()
 
 
 def temp_Hetero_G(ls, ms, lm, ll, mm, ss):
+    # Node counts are pinned explicitly: a subgraph whose edges happen to skip a
+    # node (possible for the random-pruning control) would otherwise come out with
+    # fewer nodes than the feature matrices.
     hetero_g = dgl.heterograph({
         ('lnc', 'l_s', 'stress'): (
             ls[0], ls[1]
@@ -59,6 +63,8 @@ def temp_Hetero_G(ls, ms, lm, ll, mm, ss):
         ('stress', 's_s', 'stress'): (
             ss
         )
+    }, num_nodes_dict={
+        'lnc': args.num_lnc, 'mi': args.num_mi, 'stress': args.num_stress,
     })
     return hetero_g
 
@@ -77,7 +83,7 @@ def temp_Hetero_G1(ls, ll, ss):
         ('stress', 's_s', 'stress'): (
             ss
         )
-    })
+    }, num_nodes_dict={'lnc': args.num_lnc, 'stress': args.num_stress})
     return hetero_g
 
 
@@ -165,7 +171,7 @@ def temp_Hetero_G2(ms, mm, ss):
         ('stress', 's_s', 'stress'): (
             ss
         )
-    })
+    }, num_nodes_dict={'mi': args.num_mi, 'stress': args.num_stress})
     return hetero_g
 
 
@@ -275,20 +281,42 @@ class CW_GNN(nn.Module):
         self.n_headers = n_headers
         self.is_hetero = is_hetero
         self.multi_n = multi_n
+        # Manuscript protocol: one walk from every node in the training graph.
+        # Type-specific start sets remain available for historical comparisons.
+        self.start_nodes = self._resolve_start_nodes()
+        self.walk_target_nodes = self._resolve_target_nodes()
+        self.walk_edge_weights = {}
         # self.causal_walker = MultiCausalWalk(p, q, walk_length, window_size, multi_n)
         # 基于CW
         if args.walk_type == 'CW':
-            self.causal_walker = MultiCausalWalk(p, q, walk_length, window_size, multi_n)
+            self.causal_walker = MultiCausalWalk(
+                p, q, walk_length, window_size, multi_n,
+                smoothing=float(getattr(args, "weight_smoothing", 1.0)),
+                backend=str(getattr(args, "walk_backend", "python")),
+                n_workers=int(getattr(args, "n_workers", 1)),
+                weight_mode=str(getattr(args, "weight_mode", "inverse_conditional")),
+                selection=str(getattr(args, "selection", "greedy")),
+                seed=int(getattr(args, "seed", 3047)),
+                start_nodes=self.start_nodes,
+                epsilon=float(getattr(args, "epsilon", 0.1)),
+                top_p=float(getattr(args, "top_p", 0.9)),
+                target_bonus=float(getattr(args, "target_bonus", 1.0)),
+                target_nodes=self.walk_target_nodes,
+            )
             self.causal_walks_list, self.causal_walks_dict = self.causal_walker(adj, Con_Us)
+            self.walk_edge_weights = getattr(self.causal_walker, "last_edge_weights", {})
         # 基于RW
         elif args.walk_type == 'RW':
             n_nodes = adj.shape[0]
-            self.causal_walks_list, self.causal_walks_dict = RandomWalk(adj, n_nodes, self.walk_length).random_walks()
+            self.causal_walks_list, self.causal_walks_dict = RandomWalk(
+                adj, n_nodes, self.walk_length, start_nodes=self.start_nodes,
+                multi_n=multi_n).random_walks()
         # 基于N2VRW
         elif args.walk_type == 'N2VRW':
             n_nodes = adj.shape[0]
-            self.causal_walks_list, self.causal_walks_dict = \
-                N2V_RandomWalk(adj, n_nodes, self.p, self.q, self.walk_length).node2vec_random_walks()
+            self.causal_walks_list, self.causal_walks_dict = N2V_RandomWalk(
+                adj, n_nodes, self.p, self.q, self.walk_length,
+                start_nodes=self.start_nodes, multi_n=multi_n).node2vec_random_walks()
         else:
             self.causal_walks_list, self.causal_walks_dict = None, None
 
@@ -305,10 +333,102 @@ class CW_GNN(nn.Module):
         self.hadmard = Hadmard()
         self.concatenate = Concatenate()
         self.mlp_predictor = MLP_Predictor(out_feats)
+        # the CW subgraph does not depend on the epoch, see forward()
+        self._custom_g = None
         self.init_params()
+
+    def _resolve_start_nodes(self):
+        """Which nodes sample a walk; all/auto follow the manuscript protocol."""
+        mode = str(getattr(args, "walk_start_type", "all")).lower()
+        if mode == "auto":
+            mode = "all"
+        n_lnc, n_mi = int(args.num_lnc), int(args.num_mi)
+        if mode == "lnc":
+            return list(range(n_lnc))
+        if mode == "mi":
+            return list(range(n_lnc, n_lnc + n_mi))
+        if mode == "all":
+            return list(range(self.adj.shape[0]))
+        raise ValueError(f"unknown walk_start_type {mode!r}; expected auto/lnc/mi/all")
+
+    def _resolve_target_nodes(self):
+        """Nodes of the prediction target (the stress side), for target-aware walks."""
+        if str(getattr(args, "walk_target", "none")).lower() in ("none", "off", "false"):
+            return None
+        n_lnc, n_mi, n_stress = int(args.num_lnc), int(args.num_mi), int(args.num_stress)
+        if getattr(args, "pre_edge_type", "l_s") in ("l_s", "m_s"):
+            return list(range(n_lnc + n_mi, n_lnc + n_mi + n_stress))
+        return list(range(n_lnc + n_mi, n_lnc + n_mi + n_stress))
+
+    def _apply_subgraph_budget(self, cus_adj):
+        """Cap the walk-derived subgraph to a fixed number of edges.
+
+        Every walk-based variant uses the same budget, so a method cannot win by
+        keeping more edges than another one.
+        """
+        budget = int(getattr(args, "subgraph_budget", 0))
+        edges = np.argwhere(cus_adj != 0)
+        if budget <= 0 or len(edges) <= budget:
+            return cus_adj
+        rng = np.random.default_rng(int(getattr(args, "seed", 3047)))
+        keep = rng.choice(len(edges), size=budget, replace=False)
+        out = np.zeros_like(cus_adj)
+        rows, cols = edges[keep, 0], edges[keep, 1]
+        out[rows, cols] = cus_adj[rows, cols]
+        return out
+
+    def _attach_edge_weights(self, graph):
+        """Put the causal weight of each path edge into ``edata['w']``.
+
+        The HGT layer adds ``edge_weight_scale * log(w)`` to the attention logits,
+        so the re-weighting that chose the path also reaches message passing.
+        Edges that come from the full l_s / m_s blocks carry w = 1.
+        """
+        import torch
+
+        cus = self.cus_adj
+        n_lnc, n_mi = int(args.num_lnc), int(args.num_mi)
+        offset = {"lnc": 0, "mi": n_lnc, "stress": n_lnc + n_mi}
+        for etype in graph.canonical_etypes:
+            src, dst = graph.edges(etype=etype)
+            # node ids inside a heterograph are per type; cus_adj is packed
+            rows = src.cpu().numpy() + offset[etype[0]]
+            cols = dst.cpu().numpy() + offset[etype[2]]
+            values = np.asarray(cus[rows, cols], dtype=np.float64).reshape(-1)
+            values = np.where(values > 0, values, 1.0)
+            graph.edges[etype].data["w"] = torch.tensor(values, dtype=torch.float32)
+        return graph
 
     def return_walk_dict(self):
         return self.causal_walks_dict
+
+    def _random_prune_like(self, reference_adj):
+        """Random subgraph with the per-block edge count of ``reference_adj``.
+
+        Sparsification control for the ablation: the CW subgraph is replaced by
+        a uniformly random subset of the **training** graph's edges, drawn per
+        node-type block so that the edge-type mix is identical.  If CW-HGT does
+        not outperform this control, its gain comes from subgraph sparsity
+        rather than from which edges the walk kept.
+        """
+        rng = np.random.default_rng(int(getattr(args, "seed", 3047)))
+        n_lnc, n_mi, n_stress = args.num_lnc, args.num_mi, args.num_stress
+        bounds = [(0, n_lnc), (n_lnc, n_lnc + n_mi), (n_lnc + n_mi, n_lnc + n_mi + n_stress)]
+        out = np.zeros_like(reference_adj)
+        for r0, r1 in bounds:
+            for c0, c1 in bounds:
+                target = int(np.count_nonzero(reference_adj[r0:r1, c0:c1]))
+                if target == 0:
+                    continue
+                candidates = np.argwhere(self.adj[r0:r1, c0:c1] != 0)
+                if len(candidates) == 0:
+                    continue
+                take = min(target, len(candidates))
+                picked = rng.choice(len(candidates), size=take, replace=False)
+                rows = candidates[picked, 0] + r0
+                cols = candidates[picked, 1] + c0
+                out[rows, cols] = 1
+        return out
 
     def build_custom_graph(self, neighbor_list, is_hetero=True):
         n_nodes = self.adj.shape[0]
@@ -340,19 +460,23 @@ class CW_GNN(nn.Module):
                 graph = dgl.graph((src, dst), num_nodes=n_nodes)
                 graph = dgl.add_self_loop(graph)
         else:
-            if type(neighbor_list) is list:  # 多重路径的情况
-                for i in range(len(neighbor_list)):
-                    multi_neighbors = neighbor_list[i]
-                    src = multi_neighbors[0][0]
-                    for j in range(len(multi_neighbors)):
-                        dst = multi_neighbors[j][1:]
-                        self.cus_adj[src, dst] = 1
-            else:
-                for row in range(neighbor_list.shape[0]):
-                    src = neighbor_list[row][0]
-                    dsts = neighbor_list[row][1:]
-                    for dst in dsts:
-                        self.cus_adj[src, dst] = 1
+            # CW subgraph = consecutive edges of the sampled paths.
+            # The previous version connected the path's start node to every later
+            # node (A->B, A->C, A->D for the path A->B->C->D), which turns a path
+            # into a star and can create pairs absent from the network.
+            edge_values = getattr(self, "walk_edge_weights", None)
+            self.cus_adj = build_walk_adjacency(
+                neighbor_list, self.adj,
+                symmetrize=bool(getattr(args, "walk_symmetrize", False)),
+                edge_values=edge_values,
+            )
+            # Control for "is it the selection or just the sparsity?": keep the
+            # same number of edges per block, but draw them uniformly at random
+            # from the training graph instead of from the sampled paths.
+            if str(getattr(args, "subgraph_mode", "walk")) == "random_prune":
+                self.cus_adj = self._random_prune_like(self.cus_adj)
+            # Equal edge budget for every walk variant (item 7 of the revision plan)
+            self.cus_adj = self._apply_subgraph_budget(self.cus_adj)
             if is_hetero:
                 if args.DataClass == 'lnc_mi_stress_graphs':
                     lm_arr = np.nonzero(self.cus_adj[:n_lnc, n_lnc:n_lnc + n_mi])
@@ -362,6 +486,9 @@ class CW_GNN(nn.Module):
                     mm_arr = np.nonzero(self.cus_adj[n_lnc:n_lnc + n_mi, n_lnc:n_lnc + n_mi])
                     ss_arr = np.nonzero(self.cus_adj[n_lnc + n_mi:, n_lnc + n_mi:])
                     graph = temp_Hetero_G(ls_arr, ms_arr, lm_arr, ll_arr, mm_arr, ss_arr)
+                    # Put the causal re-weighting into message passing (item 1).
+                    if str(getattr(args, "edge_weight_mode", "none")).lower() == "causal":
+                        graph = self._attach_edge_weights(graph)
                     # graph = Hetero_abG1(ls_arr, ms_arr, lm_arr, mm_arr, ss_arr)
                     # graph = Hetero_abG1(ls_arr, ms_arr, lm_arr, ll_arr, ss_arr)
                     # graph = Hetero_abG1(ls_arr, ms_arr, lm_arr, ll_arr, mm_arr)
@@ -420,21 +547,14 @@ class CW_GNN(nn.Module):
         # else:
         #     self.causal_walks_list, self.causal_walks_dict = None, None
         # 构建因果采样图
+        # The walks are sampled once in __init__, so the subgraph is identical
+        # for every epoch; rebuilding and re-uploading it per epoch was pure
+        # overhead (~0.9 s/epoch on the 725-node graph).
         n_lnc, n_mi, n_stress = args.num_lnc, args.num_mi, args.num_stress
-        if pre_etype and self.is_hetero:
-            causal_custom_g = self.build_custom_graph(self.causal_walks_list, is_hetero=self.is_hetero)
-            causal_custom_g = causal_custom_g.to(device)
-            # node_dict = {}
-            # edge_dict = {}
-            # for ntype in my_pos_g.ntypes:
-            #     node_dict[ntype] = len(node_dict)
-            # for etype in my_pos_g.etypes:
-            #     edge_dict[etype] = len(edge_dict)
-            #     eids = torch.ones(causal_custom_g.num_edges(etype), dtype=torch.long).to(device)
-            #     causal_custom_g.edges[etype].data["id"] = (eids * edge_dict[etype])
-        else:
-            causal_custom_g = self.build_custom_graph(self.causal_walks_list, is_hetero=self.is_hetero)
-            causal_custom_g = causal_custom_g.to(device)
+        if self._custom_g is None:
+            self._custom_g = self.build_custom_graph(self.causal_walks_list,
+                                                     is_hetero=self.is_hetero).to(device)
+        causal_custom_g = self._custom_g
 
         projected_emb = {}
         for j, (k, v) in enumerate(X.items()):

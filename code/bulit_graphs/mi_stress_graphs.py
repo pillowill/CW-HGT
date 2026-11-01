@@ -29,6 +29,9 @@ parent_dir = os.path.dirname(current_dir)
 
 # 将父目录添加到 Python 搜索路径
 sys.path.append(parent_dir)
+
+import set_params  # noqa: E402
+from knn_graphs import build_knn_edges  # noqa: E402
 import set_params
 
 
@@ -212,11 +215,9 @@ class MYdataset(DGLDataset):
         }
         args = set_params.get_args()
         k_of_knn = args.kNN
-        knn_mi_g = dgl.knn_graph(mi_feats, k=k_of_knn, dist='cosine')
-        mm_src, mm_dst = knn_mi_g.edges()
-
-        knn_stress_g = dgl.knn_graph(stress_feats, k=k_of_knn, dist='cosine')
-        ss_src, ss_dst = knn_stress_g.edges()
+        knn_noise = bool(getattr(args, 'knn_noise', False))
+        mm_src, mm_dst = build_knn_edges(mi_feats, k=k_of_knn, noise=knn_noise)
+        ss_src, ss_dst = build_knn_edges(stress_feats, k=k_of_knn, noise=knn_noise)
 
         hetero_g = dgl.heterograph({
             ('mi', 'm_s', 'stress'): (

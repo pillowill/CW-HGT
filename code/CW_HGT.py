@@ -14,6 +14,7 @@ import torch.nn as nn
 import torch.nn.functional as F
 import dgl.function as fn
 from CausalWalk import MultiCausalWalk, N2V_RandomWalk, RandomWalk
+from causal_core import build_walk_adjacency
 import GNNs
 import set_params
 
@@ -121,7 +122,12 @@ class CW_GNN(nn.Module):
         self.cus_adj = np.zeros_like(self.adj)
         # 基于CW
         if args.walk_type == 'CW':
-            self.causal_walker = MultiCausalWalk(p, q, walk_length, window_size, multi_n)
+            self.causal_walker = MultiCausalWalk(
+                p, q, walk_length, window_size, multi_n,
+                smoothing=float(getattr(args, "weight_smoothing", 1.0)),
+                backend=str(getattr(args, "walk_backend", "python")),
+                n_workers=int(getattr(args, "n_workers", 1)),
+            )
             self.causal_walks_list, self.causal_walks_dict = self.causal_walker(adj, Con_Us)
             self.built_cw_adj()
         # 基于RW
@@ -148,19 +154,12 @@ class CW_GNN(nn.Module):
         self.init_params()
 
     def built_cw_adj(self):
-        if type(self.causal_walks_list) is list:  # 多重路径的情况
-            for i in range(len(self.causal_walks_list)):
-                multi_neighbors = self.causal_walks_list[i]
-                src = multi_neighbors[0][0]
-                for j in range(len(multi_neighbors)):
-                    dst = multi_neighbors[j][1:]
-                    self.cus_adj[src, dst] = 1
-        else:
-            for row in range(self.causal_walks_list.shape[0]):
-                src = self.causal_walks_list[row][0]
-                dsts = self.causal_walks_list[row][1:]
-                for dst in dsts:
-                    self.cus_adj[src, dst] = 1
+        # CW subgraph = consecutive edges of the sampled paths (see causal_core).
+        # The previous version built a star from the path's start node, which can
+        # create pairs the network does not contain.
+        self.cus_adj = build_walk_adjacency(
+            self.causal_walks_list, self.adj, symmetrize=bool(getattr(args, "walk_symmetrize", False))
+        )
 
     def return_walk_dict(self):
         return self.causal_walks_dict

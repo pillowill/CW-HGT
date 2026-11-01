@@ -120,6 +120,11 @@ class HGTLayer(nn.Module):
             torch.Tensor(self.num_relations, n_heads, self.d_k, self.d_k)
         )
         self.skip = nn.Parameter(torch.ones(self.num_types))
+        # Bias on the attention logits from the causal edge weight (item 1 of the
+        # revision plan).  A graph without 'w' edata skips the term entirely, so
+        # runs with --edge_weight_mode none are bit-identical to before; when the
+        # weights are present the bias starts at full strength and is learnable.
+        self.edge_weight_scale = nn.Parameter(torch.ones(1))
         self.drop = nn.Dropout(dropout)
 
         nn.init.xavier_uniform_(self.relation_att)
@@ -160,6 +165,11 @@ class HGTLayer(nn.Module):
                         * relation_pri
                         / self.sqrt_dk
                 )
+                # causal re-weighting reaches message passing here:
+                # logits += scale * log(w_edge)
+                if "w" in sub_graph.edata.keys():
+                    edge_w = sub_graph.edata["w"].view(-1, 1).clamp_min(1e-6)
+                    attn_score = attn_score + self.edge_weight_scale * torch.log(edge_w)
                 # self.att_edge_score.append(attn_score)
                 attn_score = edge_softmax(sub_graph, attn_score, norm_by="dst")
                 # self.msg_edge_score[etype] = v.clone()
