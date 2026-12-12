@@ -1,0 +1,111 @@
+{
+  "name": "E5_loso",
+  "pairs": 252,
+  "pairs_sha256": "54e72867dc7e4847ab7e894dbbdd5424",
+  "folds": [
+    {
+      "tag": "repeat0_fold0",
+      "protocol": "loso",
+      "repeat": 0,
+      "fold": 0,
+      "group": "Arabidopsis thaliana",
+      "n_train_pos": 74,
+      "n_val_pos": 8,
+      "n_test_pos": 170,
+      "seeds": {
+        "holdout": 3000
+      }
+    },
+    {
+      "tag": "repeat0_fold1",
+      "protocol": "loso",
+      "repeat": 0,
+      "fold": 1,
+      "group": "Gossypium hirsutum",
+      "n_train_pos": 216,
+      "n_val_pos": 24,
+      "n_test_pos": 12,
+      "seeds": {
+        "holdout": 3001
+      }
+    },
+    {
+      "tag": "repeat0_fold2",
+      "protocol": "loso",
+      "repeat": 0,
+      "fold": 2,
+      "group": "Hordeum vulgare",
+      "n_train_pos": 226,
+      "n_val_pos": 25,
+      "n_test_pos": 1,
+      "seeds": {
+        "holdout": 3002
+      }
+    },
+    {
+      "tag": "repeat0_fold3",
+      "protocol": "loso",
+      "repeat": 0,
+      "fold": 3,
+      "group": "Medicago truncatula",
+      "n_train_pos": 221,
+      "n_val_pos": 25,
+      "n_test_pos": 6,
+      "seeds": {
+        "holdout": 3003
+      }
+    },
+    {
+      "tag": "repeat0_fold4",
+      "protocol": "loso",
+      "repeat": 0,
+      "fold": 4,
+      "group": "Oryza sativa",
+      "n_train_pos": 209,
+      "n_val_pos": 23,
+      "n_test_pos": 20,
+      "seeds": {
+        "holdout": 3004
+      }
+    },
+    {
+      "tag": "repeat0_fold5",
+      "protocol": "loso",
+      "repeat": 0,
+      "fold": 5,
+      "group": "Populus trichocarpa",
+      "n_train_pos": 203,
+      "n_val_pos": 22,
+      "n_test_pos": 27,
+      "seeds": {
+        "holdout": 3005
+      }
+    },
+    {
+      "tag": "repeat0_fold6",
+      "protocol": "loso",
+      "repeat": 0,
+      "fold": 6,
+      "group": "Triticum aestivum",
+      "n_train_pos": 225,
+      "n_val_pos": 25,
+      "n_test_pos": 2,
+      "seeds": {
+        "holdout": 3006
+      }
+    },
+    {
+      "tag": "repeat0_fold7",
+      "protocol": "loso",
+      "repeat": 0,
+      "fold": 7,
+      "group": "Zea mays",
+      "n_train_pos": 214,
+      "n_val_pos": 24,
+      "n_test_pos": 14,
+      "seeds": {
+        "holdout": 3007
+      }
+    }
+  ]
+}

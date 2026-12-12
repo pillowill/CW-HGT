@@ -1,0 +1,124 @@
+{
+  "name": "E5_stress_cold",
+  "pairs": 252,
+  "pairs_sha256": "54e72867dc7e4847ab7e894dbbdd5424",
+  "folds": [
+    {
+      "tag": "repeat0_fold0",
+      "protocol": "stress_cold",
+      "repeat": 0,
+      "fold": 0,
+      "group": "0",
+      "n_train_pos": 220,
+      "n_val_pos": 24,
+      "n_test_pos": 8,
+      "seeds": {
+        "holdout": 3000
+      }
+    },
+    {
+      "tag": "repeat0_fold1",
+      "protocol": "stress_cold",
+      "repeat": 0,
+      "fold": 1,
+      "group": "1",
+      "n_train_pos": 183,
+      "n_val_pos": 20,
+      "n_test_pos": 49,
+      "seeds": {
+        "holdout": 3001
+      }
+    },
+    {
+      "tag": "repeat0_fold2",
+      "protocol": "stress_cold",
+      "repeat": 0,
+      "fold": 2,
+      "group": "2",
+      "n_train_pos": 223,
+      "n_val_pos": 25,
+      "n_test_pos": 4,
+      "seeds": {
+        "holdout": 3002
+      }
+    },
+    {
+      "tag": "repeat0_fold3",
+      "protocol": "stress_cold",
+      "repeat": 0,
+      "fold": 3,
+      "group": "4",
+      "n_train_pos": 201,
+      "n_val_pos": 22,
+      "n_test_pos": 29,
+      "seeds": {
+        "holdout": 3003
+      }
+    },
+    {
+      "tag": "repeat0_fold4",
+      "protocol": "stress_cold",
+      "repeat": 0,
+      "fold": 4,
+      "group": "5",
+      "n_train_pos": 222,
+      "n_val_pos": 25,
+      "n_test_pos": 5,
+      "seeds": {
+        "holdout": 3004
+      }
+    },
+    {
+      "tag": "repeat0_fold5",
+      "protocol": "stress_cold",
+      "repeat": 0,
+      "fold": 5,
+      "group": "6",
+      "n_train_pos": 132,
+      "n_val_pos": 15,
+      "n_test_pos": 105,
+      "seeds": {
+        "holdout": 3005
+      }
+    },
+    {
+      "tag": "repeat0_fold6",
+      "protocol": "stress_cold",
+      "repeat": 0,
+      "fold": 6,
+      "group": "7",
+      "n_train_pos": 224,
+      "n_val_pos": 25,
+      "n_test_pos": 3,
+      "seeds": {
+        "holdout": 3006
+      }
+    },
+    {
+      "tag": "repeat0_fold7",
+      "protocol": "stress_cold",
+      "repeat": 0,
+      "fold": 7,
+      "group": "8",
+      "n_train_pos": 189,
+      "n_val_pos": 21,
+      "n_test_pos": 42,
+      "seeds": {
+        "holdout": 3007
+      }
+    },
+    {
+      "tag": "repeat0_fold8",
+      "protocol": "stress_cold",
+      "repeat": 0,
+      "fold": 8,
+      "group": "9",
+      "n_train_pos": 221,
+      "n_val_pos": 24,
+      "n_test_pos": 7,
+      "seeds": {
+        "holdout": 3008
+      }
+    }
+  ]
+}

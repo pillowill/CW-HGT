@@ -1,22 +1,31 @@
-﻿# Python bytecode caches
+# Python
 __pycache__/
-*.py[co]
-
-# Cython build intermediates (c_utils.c is kept in the repo for reference)
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.c
 build/
+dist/
 *.egg-info/
+.pytest_cache/
 
 # Environments
 .venv/
 venv/
-.env
+env/
 
-# Editors / OS
+# IDE & OS
 .idea/
 .vscode/
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Run artifacts
-trained_models/
+# Logs & checkpoints
 *.log
+*.pt
+*.pth
+*.ckpt
+*.tar.gz
+*.zip

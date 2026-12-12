@@ -1,0 +1,61 @@
+﻿fold,species,n_test_positive,model,kind,auc,auc_sd,aupr,aupr_sd,f1,f1_mean_threshold
+2,Arabidopsis thaliana,170,MFGNN,mean of 3 seeds,0.743922,0.007326,0.751014,0.001148,0.68512,0.6566
+2,Arabidopsis thaliana,170,GCLMTP-RF,mean of 3 seeds,0.723033,0.000721,0.767039,0.005093,0.707006,0.707006
+2,Arabidopsis thaliana,170,CSGLMD,mean of 3 seeds,0.707111,0.005913,0.712966,0.014581,0.665866,0.658132
+2,Arabidopsis thaliana,170,MHRWR,deterministic,0.658927,,0.655464,,0.698718,0.704762
+3,Gossypium hirsutum,12,MFGNN,mean of 3 seeds,0.914352,0.014456,0.91223,0.016412,0.815385,0.823188
+3,Gossypium hirsutum,12,GCLMTP-RF,mean of 3 seeds,0.960648,0.016038,0.95246,0.023044,0.929855,0.96
+3,Gossypium hirsutum,12,CSGLMD,mean of 3 seeds,0.960648,0.008019,0.954036,0.012887,0.947692,0.96
+3,Gossypium hirsutum,12,MHRWR,deterministic,0.819444,,0.716544,,0.814815,0.857143
+4,Hordeum vulgare,1,MFGNN,mean of 3 seeds,1.0,0.0,1.0,0.0,0.666667,1.0
+4,Hordeum vulgare,1,GCLMTP-RF,mean of 3 seeds,1.0,0.0,1.0,0.0,1.0,1.0
+4,Hordeum vulgare,1,CSGLMD,mean of 3 seeds,1.0,0.0,1.0,0.0,0.0,1.0
+4,Hordeum vulgare,1,MHRWR,deterministic,1.0,,1.0,,1.0,1.0
+5,Medicago truncatula,6,MFGNN,mean of 3 seeds,0.601852,0.169725,0.732045,0.125637,0.495238,0.495238
+5,Medicago truncatula,6,GCLMTP-RF,mean of 3 seeds,0.731481,0.016038,0.807562,0.006682,0.666667,0.545455
+5,Medicago truncatula,6,CSGLMD,mean of 3 seeds,0.694444,0.048113,0.803816,0.02255,0.666667,0.6
+5,Medicago truncatula,6,MHRWR,deterministic,0.666667,,0.620833,,0.545455,0.545455
+6,Oryza sativa,20,MFGNN,mean of 3 seeds,0.441667,0.032628,0.503099,0.025494,0.332097,0.365143
+6,Oryza sativa,20,GCLMTP-RF,mean of 3 seeds,0.569167,0.022512,0.561759,0.006072,0.166667,0.467048
+6,Oryza sativa,20,CSGLMD,mean of 3 seeds,0.643333,0.018428,0.603971,0.003697,0.24,0.398813
+6,Oryza sativa,20,MHRWR,deterministic,0.4725,,0.526577,,0.411765,0.5
+7,Populus trichocarpa,27,MFGNN,mean of 3 seeds,0.780979,0.029495,0.746887,0.016192,0.727496,0.747253
+7,Populus trichocarpa,27,GCLMTP-RF,mean of 3 seeds,0.838592,0.01511,0.778204,0.007425,0.857143,0.842105
+7,Populus trichocarpa,27,CSGLMD,mean of 3 seeds,0.833105,0.010111,0.811355,0.016368,0.847118,0.847118
+7,Populus trichocarpa,27,MHRWR,deterministic,0.753086,,0.770347,,0.8,0.8
+8,Triticum aestivum,2,MFGNN,mean of 3 seeds,0.416667,0.520416,0.666667,0.288675,0.433333,0.5
+8,Triticum aestivum,2,GCLMTP-RF,mean of 3 seeds,1.0,0.0,1.0,0.0,0.8,0.8
+8,Triticum aestivum,2,CSGLMD,mean of 3 seeds,1.0,0.0,1.0,0.0,0.8,0.8
+8,Triticum aestivum,2,MHRWR,deterministic,0.5,,0.583333,,0.8,0.8
+9,Zea mays,14,MFGNN,mean of 3 seeds,0.931973,0.030754,0.897393,0.061417,0.864834,0.893678
+9,Zea mays,14,GCLMTP-RF,mean of 3 seeds,1.0,0.0,1.0,0.0,0.965517,0.965517
+9,Zea mays,14,CSGLMD,mean of 3 seeds,1.0,0.0,1.0,0.0,0.944061,0.954789
+9,Zea mays,14,MHRWR,deterministic,0.795918,,0.69695,,0.4,0.875
+2,Arabidopsis thaliana,170,CW-HGT,reference seed3047 (existing run),0.669446,,0.646603,,0.62614,
+3,Gossypium hirsutum,12,CW-HGT,reference seed3047 (existing run),0.888889,,0.893221,,0.857143,
+4,Hordeum vulgare,1,CW-HGT,reference seed3047 (existing run),1.0,,1.0,,0.0,
+5,Medicago truncatula,6,CW-HGT,reference seed3047 (existing run),0.638889,,0.737073,,0.6,
+6,Oryza sativa,20,CW-HGT,reference seed3047 (existing run),0.5025,,0.502298,,0.230769,
+7,Populus trichocarpa,27,CW-HGT,reference seed3047 (existing run),0.812071,,0.706183,,0.785714,
+8,Triticum aestivum,2,CW-HGT,reference seed3047 (existing run),1.0,,1.0,,0.8,
+9,Zea mays,14,CW-HGT,reference seed3047 (existing run),0.989796,,0.990136,,0.875,
+2,Arabidopsis thaliana,170,Similarity,reference deterministic (existing run),0.553356,,0.550167,,0.262136,
+3,Gossypium hirsutum,12,Similarity,reference deterministic (existing run),0.909722,,0.916667,,0.869565,
+4,Hordeum vulgare,1,Similarity,reference deterministic (existing run),0.5,,0.5,,0.0,
+5,Medicago truncatula,6,Similarity,reference deterministic (existing run),0.75,,0.75,,0.666667,
+6,Oryza sativa,20,Similarity,reference deterministic (existing run),0.485,,0.538333,,0.275862,
+7,Populus trichocarpa,27,Similarity,reference deterministic (existing run),0.788752,,0.738991,,0.821429,
+8,Triticum aestivum,2,Similarity,reference deterministic (existing run),1.0,,1.0,,1.0,
+9,Zea mays,14,Similarity,reference deterministic (existing run),0.994898,,0.995238,,0.965517,
+species_macro,eight-species aggregate,252,MFGNN,aggregate,0.728926,,0.776167,,0.627521,
+species_weighted,eight-species aggregate,252,MFGNN,aggregate,0.737503,,0.746572,,0.671237,
+species_macro,eight-species aggregate,252,GCLMTP-RF,aggregate,0.852865,,0.858378,,0.761607,
+species_weighted,eight-species aggregate,252,GCLMTP-RF,aggregate,0.753403,,0.777453,,0.706122,
+species_macro,eight-species aggregate,252,CSGLMD,aggregate,0.85483,,0.860768,,0.638926,
+species_weighted,eight-species aggregate,252,CSGLMD,aggregate,0.747078,,0.747863,,0.678804,
+species_macro,eight-species aggregate,252,MHRWR,aggregate,0.708318,,0.696256,,0.683844,
+species_weighted,eight-species aggregate,252,MHRWR,aggregate,0.669751,,0.662727,,0.674079,
+species_macro,eight-species aggregate,252,CW-HGT,aggregate,0.812699,,0.809439,,0.596846,
+species_weighted,eight-species aggregate,252,CW-HGT,aggregate,0.702932,,0.678724,,0.634957,
+species_macro,eight-species aggregate,252,Similarity,aggregate,0.747716,,0.748675,,0.607647,
+species_weighted,eight-species aggregate,252,Similarity,aggregate,0.622667,,0.619767,,0.405599,

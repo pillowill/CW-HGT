@@ -49,6 +49,7 @@ __all__ = [
     "num_classes",
     "community_weights",
     "community_frequency_weights",
+    "matched_marginal_weights",
     "uniform_weights",
     "weights_for",
     "transition_scores",
@@ -70,7 +71,8 @@ __all__ = [
 
 CONTEXT_MODES = ("structural", "perturb", "random")
 PERTURB_MODES = ("none", "dropout", "gaussian")
-WEIGHT_MODES = ("inverse_conditional", "community_frequency", "uniform")
+WEIGHT_MODES = ("inverse_conditional", "community_frequency", "matched_marginal",
+                "uniform", "edge_effects")
 SELECTION_MODES = ("greedy", "prob", "epsilon_greedy", "top_p")
 
 
@@ -196,6 +198,33 @@ def community_frequency_weights(nodes, labels, smoothing=1.0):
     return {int(node): float(w) for node, w in zip(nodes, weights)}
 
 
+def matched_marginal_weights(nodes, labels, contexts, smoothing=1.0):
+    """Marginalize the SAME Laplace-smoothed joint Y,U table as Conditional.
+
+    The Conditional cells use pseudocount ``s`` per (y,u). Summing over the
+    K context values observed in the current candidate neighborhood gives
+    p_M(Y=y)=(n(y)+s*K)/(N+s*C*K), where C is the number of community labels
+    observed in that candidate neighborhood. Do NOT hard-code K=buckets=3:
+    for mode='perturb', U has values 1 and 2, and a neighborhood may have K=1.
+    """
+    nodes = list(nodes)
+    n = len(nodes)
+    if n == 0:
+        return {}
+    labels = np.asarray(labels).ravel()
+    contexts = np.asarray(contexts).ravel()
+    if labels.size != n or contexts.size != n:
+        raise ValueError(f"length mismatch: nodes={n}, labels={labels.size}, contexts={contexts.size}")
+    _, y_idx = np.unique(labels, return_inverse=True)
+    n_classes = int(y_idx.max()) + 1
+    n_contexts = int(np.unique(contexts).size)
+    counts = np.bincount(y_idx, minlength=n_classes).astype(np.float64)
+    pseudo = float(smoothing) * n_contexts
+    marg = (counts + pseudo) / (n + pseudo * n_classes)
+    weights = 1.0 / (n * marg[y_idx])
+    return {int(node): float(weight) for node, weight in zip(nodes, weights)}
+
+
 def uniform_weights(nodes):
     """No weighting at all (``w == 1``): isolates the Node2Vec bias."""
     return {int(node): 1.0 for node in nodes}
@@ -208,6 +237,8 @@ def weights_for(nodes, labels, contexts, mode="inverse_conditional", smoothing=1
         return community_weights(nodes, labels, contexts, smoothing=smoothing)
     if mode == "community_frequency":
         return community_frequency_weights(nodes, labels, smoothing=smoothing)
+    if mode == "matched_marginal":
+        return matched_marginal_weights(nodes, labels, contexts, smoothing=smoothing)
     if mode in ("uniform", "none"):
         return uniform_weights(nodes)
     raise ValueError(f"unknown weight mode {mode!r}; expected {WEIGHT_MODES}")
@@ -360,7 +391,8 @@ def set_backend(name="python"):
 def walk_sequence(start, neighbor_table, labels, contexts, p, q, walk_length,
                   smoothing=1.0, weight_mode="inverse_conditional",
                   selection="greedy", rng=None, epsilon=0.1, top_p=0.9,
-                  target_mask=None, target_bonus=1.0, return_weights=False):
+                  target_mask=None, target_bonus=1.0, return_weights=False,
+                  edge_weights=None):
     """One CW path.
 
     ``walk_length`` counts *nodes*: the returned path has at most
@@ -375,9 +407,14 @@ def walk_sequence(start, neighbor_table, labels, contexts, p, q, walk_length,
 
     Parameters
     ----------
-    weight_mode : {'inverse_conditional', 'community_frequency', 'uniform'}
+    weight_mode : {'inverse_conditional', 'community_frequency', 'matched_marginal', 'uniform', 'edge_effects'}
         Which re-weighting to apply (the E3 ablation knob).  The compiled
         backend only implements the default ``inverse_conditional``.
+        ``'edge_effects'`` is the IG-CW intervention arm: the per-step weight
+        of a candidate ``c`` is read from a pre-computed ``edge_weights``
+        mapping ``{(current, c): w}`` (default ``1.0`` for unmapped pairs), so
+        the walk policy is ``pi`` re-weighted by the effect predictor instead
+        of by community statistics.
     selection : {'greedy', 'prob'}
         ``greedy`` = argmax of the transition score (the proposed rule);
         ``prob`` = sample from the normalised scores, which is what turns
@@ -401,6 +438,8 @@ def walk_sequence(start, neighbor_table, labels, contexts, p, q, walk_length,
         Also return the per-step causal weight of the chosen node, normalised by
         the mean weight of that step's candidate set.  The message-passing graph
         uses these as edge weights.
+    edge_weights : dict[(int, int), float] or None
+        Required when ``weight_mode='edge_effects'``; ignored otherwise.
     """
     walk_length = int(walk_length)
     if walk_length <= 0:
@@ -428,7 +467,15 @@ def walk_sequence(start, neighbor_table, labels, contexts, p, q, walk_length,
         candidates = [int(c) for c in candidates]
         candidate_labels = np.asarray(labels[candidates])
         candidate_contexts = np.asarray(contexts[candidates])
-        if weight_mode == "inverse_conditional":
+        if weight_mode == "edge_effects":
+            if edge_weights is None:
+                raise ValueError(
+                    "weight_mode='edge_effects' requires an edge_weights "
+                    "mapping {(u, v): w}"
+                )
+            weights = {int(c): float(edge_weights.get((int(current), int(c)), 1.0))
+                       for c in candidates}
+        elif weight_mode == "inverse_conditional":
             weights = _IMPL["community_weights"](
                 candidates, candidate_labels, candidate_contexts, smoothing=smoothing
             )

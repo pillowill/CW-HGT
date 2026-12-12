@@ -47,6 +47,7 @@ class RunConfig:
     perturb_drop_rate: float = 0.3 # fixed feature masking rate when dropout is enabled
     weight_mode: str = "inverse_conditional"  # inverse_conditional | community_frequency | uniform
     walk_start_type: str = "all"   # one walk from every node, as specified in the manuscript
+    walk_domain: str = "full"      # full | restricted (IG-CW: mask l_s/s_l/m_s/s_m in the walk INPUT only)
     selection: str = "greedy"      # greedy | prob | epsilon_greedy | top_p
     epsilon: float = 0.1
     top_p: float = 0.9
@@ -261,12 +262,25 @@ def subgraph_report(model, ds, test_pairs, train_pairs, adj=None, injected=None)
 
 
 def train_model(ds, cfg: RunConfig, train_pairs, val_pairs, val_neg, train_neg=None,
-                base_hg=None, test_pairs=None, epoch_observer=None):
+                base_hg=None, test_pairs=None, epoch_observer=None,
+                adj_walk=None, labels=None, edge_weights=None):
     """Fit one model on ``train_pairs`` and return everything needed to score.
 
     The returned bundle lets E6 rank arbitrary candidate pairs without
     retraining; :func:`run_fold` uses the same code path for the metric-based
     experiments, so both report numbers from an identical training procedure.
+
+    IG-CW hooks (protocol v1.1 §1.1/§2.1):
+    * ``cfg.walk_domain`` selects the walk-INPUT domain.  ``'full'`` (default)
+      keeps walks on the training adjacency, bit-identical to the audited
+      pipeline; ``'restricted'`` masks the cross-stress blocks (l_s/s_l/m_s/s_m)
+      in the walk input only - message passing keeps the full training graph.
+    * ``labels`` freezes the pre-treatment community labels Y across the paired
+      arms (``None`` = Louvain on each arm's graph, the historical behaviour).
+      The context variable U stays computed on the training adjacency either
+      way, so the walk-domain intervention is the only thing that varies.
+    * ``adj_walk`` / ``edge_weights`` let the paired-arm evaluator inject an
+      intervention-arm graph / per-edge walk weights directly.
     """
     started = time.time()
     apply_config(cfg)
@@ -287,6 +301,22 @@ def train_model(ds, cfg: RunConfig, train_pairs, val_pairs, val_neg, train_neg=N
 
     task_hg = build_task_graph(ds, train_pairs, base_hg=base_hg)
     adj = ds.data.get_adj(task_hg)
+
+    # ---- IG-CW walk-domain plumbing ------------------------------------- #
+    # The walk-INPUT graph.  ``cfg.walk_domain='restricted'`` derives the mask
+    # from the training adjacency (an explicitly passed ``adj_walk`` is then
+    # ignored, so the enum stays the single source of truth); ``'full'`` keeps
+    # walks on the training adjacency unless the caller injects an arm graph.
+    walk_domain = str(getattr(cfg, "walk_domain", "full")).lower()
+    if walk_domain not in ("full", "restricted"):
+        raise ValueError(f"unknown walk_domain {walk_domain!r}; expected full|restricted")
+    if walk_domain == "restricted":
+        from causal.walk_domain import restricted_walk_domain_mask
+        adj_walk = restricted_walk_domain_mask(adj, ds.num_nodes["lnc"], ds.num_nodes["mi"])
+    elif adj_walk is None:
+        adj_walk = adj
+    if adj_walk.shape != adj.shape:
+        raise ValueError(f"adj_walk shape {adj_walk.shape} != adj shape {adj.shape}")
 
     leak = {
         "l_s_edges_in_training_graph": int(task_hg.num_edges(LS)),
@@ -331,7 +361,9 @@ def train_model(ds, cfg: RunConfig, train_pairs, val_pairs, val_neg, train_neg=N
     model = CW_GNN(in_dims, cfg.hid_dim, cfg.out_dim, adj, contexts, cfg.p, cfg.q,
                    cfg.walk_length, int(0.4 * cfg.walk_length), node_dict, edge_dict,
                    n_layers=cfg.n_layers, n_headers=cfg.n_headers,
-                   multi_n=cfg.multi_walk, is_hetero=cfg.is_hetero).to(DEVICE)
+                   multi_n=cfg.multi_walk, is_hetero=cfg.is_hetero,
+                   adj_walk=adj_walk, labels=labels,
+                   edge_weights=edge_weights).to(DEVICE)
     optimizer = Ranger(model.parameters(), lr=cfg.lr, weight_decay=cfg.weight_decay)
 
     if train_neg is None:
@@ -363,7 +395,9 @@ def train_model(ds, cfg: RunConfig, train_pairs, val_pairs, val_neg, train_neg=N
     threshold, val_f1 = best_threshold(val_y, val_scores)
 
     return {
-        "model": model, "adj": adj, "feats": feats, "train_feats": train_feats,
+        "model": model, "adj": adj, "adj_walk": adj_walk,
+        "walk_domain": walk_domain, "walk_labels": labels,
+        "feats": feats, "train_feats": train_feats,
         "contexts": contexts, "perturb_mask": perturb_mask,
         "threshold": float(threshold), "val_f1": float(val_f1),
         "leak": leak, "losses": losses, "started": started,

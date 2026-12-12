@@ -1,0 +1,21 @@
+﻿rank_within_species,lnc_id,lncRNA,species,stress_id,stress,score_ph,rank_all_lnc_ph,status,in_training_associations,in_validation_associations,external_validation
+1,141,chr03G0008,Oryza sativa,14,Drought,0.7197046279907227,33,unobserved_candidate,False,False,not_claimed
+2,131,XLOC_048220,Oryza sativa,14,Drought,0.6913644075393677,65,unobserved_candidate,False,False,not_claimed
+3,146,chr11G0185,Oryza sativa,14,Drought,0.6865091919898987,67,unobserved_candidate,False,False,not_claimed
+4,143,chr04G0017,Oryza sativa,14,Drought,0.6799349784851074,70,unobserved_candidate,False,False,not_claimed
+5,145,chr07G0166,Oryza sativa,14,Drought,0.6744956374168396,73,unobserved_candidate,False,False,not_claimed
+1,57,AT3G27884,Arabidopsis thaliana,24,Light,0.7295242547988892,1,unobserved_candidate,False,False,not_claimed
+2,47,AT2G44798,Arabidopsis thaliana,24,Light,0.7293078303337097,2,unobserved_candidate,False,False,not_claimed
+3,54,AT3G06125,Arabidopsis thaliana,24,Light,0.7282379865646362,3,unobserved_candidate,False,False,not_claimed
+4,48,AT2G44995,Arabidopsis thaliana,24,Light,0.725904643535614,4,unobserved_candidate,False,False,not_claimed
+5,63,AT3G52072,Arabidopsis thaliana,24,Light,0.7257775068283081,5,unobserved_candidate,False,False,not_claimed
+1,57,AT3G27884,Arabidopsis thaliana,40,Salt,0.7542147040367126,1,unobserved_candidate,False,False,not_claimed
+2,47,AT2G44798,Arabidopsis thaliana,40,Salt,0.7524438500404358,2,unobserved_candidate,False,False,not_claimed
+3,54,AT3G06125,Arabidopsis thaliana,40,Salt,0.7515162825584412,3,unobserved_candidate,False,False,not_claimed
+4,63,AT3G52072,Arabidopsis thaliana,40,Salt,0.7493937015533447,4,unobserved_candidate,False,False,not_claimed
+5,7,AT1G15175,Arabidopsis thaliana,40,Salt,0.7489326596260071,5,unobserved_candidate,False,False,not_claimed
+1,141,chr03G0008,Oryza sativa,40,Salt,0.7317373752593994,32,unobserved_candidate,False,False,not_claimed
+2,131,XLOC_048220,Oryza sativa,40,Salt,0.7037909626960754,61,unobserved_candidate,False,False,not_claimed
+3,146,chr11G0185,Oryza sativa,40,Salt,0.6944111585617065,67,unobserved_candidate,False,False,not_claimed
+4,143,chr04G0017,Oryza sativa,40,Salt,0.6904813051223755,70,unobserved_candidate,False,False,not_claimed
+5,145,chr07G0166,Oryza sativa,40,Salt,0.6797175407409668,75,unobserved_candidate,False,False,not_claimed

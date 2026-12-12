@@ -270,9 +270,19 @@ class MLP_Predictor(nn.Module):
 
 class CW_GNN(nn.Module):
     def __init__(self, in_feats, h_feats, out_feats, adj, Con_Us, p, q, walk_length, window_size,
-                 node_dict, edge_dict, n_layers, n_headers, is_hetero, multi_n=1):
+                 node_dict, edge_dict, n_layers, n_headers, is_hetero, multi_n=1,
+                 adj_walk=None, labels=None, edge_weights=None):
         super(CW_GNN, self).__init__()
         self.adj = adj
+        # Walk-INPUT graph (IG-CW ``walk_domain`` plumbing).  ``None`` keeps
+        # the historical behaviour: walks sample on the training adjacency
+        # itself (full domain), bit-identical to the audited pipeline.  A
+        # restricted walk domain passes a masked copy here; the MP graph still
+        # splices l_s / m_s from ``self.adj`` (see build_custom_graph).
+        self.adj_walk = adj if adj_walk is None else adj_walk
+        self.walk_labels = labels
+        self.walk_edge_weights_input = (None if edge_weights is None
+                                        else dict(edge_weights))
         self.Con_Us = Con_Us
         self.walk_length = walk_length
         self.p = p
@@ -302,8 +312,11 @@ class CW_GNN(nn.Module):
                 top_p=float(getattr(args, "top_p", 0.9)),
                 target_bonus=float(getattr(args, "target_bonus", 1.0)),
                 target_nodes=self.walk_target_nodes,
+                labels=self.walk_labels,
+                edge_weights=self.walk_edge_weights_input,
             )
-            self.causal_walks_list, self.causal_walks_dict = self.causal_walker(adj, Con_Us)
+            self.causal_walks_list, self.causal_walks_dict = self.causal_walker(
+                self.adj_walk, Con_Us)
             self.walk_edge_weights = getattr(self.causal_walker, "last_edge_weights", {})
         # 基于RW
         elif args.walk_type == 'RW':
@@ -464,9 +477,13 @@ class CW_GNN(nn.Module):
             # The previous version connected the path's start node to every later
             # node (A->B, A->C, A->D for the path A->B->C->D), which turns a path
             # into a star and can create pairs absent from the network.
+            # The allowed-edge mask is the WALK-INPUT adjacency: walked edges are
+            # a subset of it by construction, so this equals the training
+            # adjacency for the full domain and correctly forbids any edge the
+            # restricted domain masked out.
             edge_values = getattr(self, "walk_edge_weights", None)
             self.cus_adj = build_walk_adjacency(
-                neighbor_list, self.adj,
+                neighbor_list, self.adj_walk,
                 symmetrize=bool(getattr(args, "walk_symmetrize", False)),
                 edge_values=edge_values,
             )
@@ -477,9 +494,13 @@ class CW_GNN(nn.Module):
                 self.cus_adj = self._random_prune_like(self.cus_adj)
             # Equal edge budget for every walk variant (item 7 of the revision plan)
             self.cus_adj = self._apply_subgraph_budget(self.cus_adj)
+            # E0-05 (protocol v1.1): ONLY the same-type similarity relations
+            # ll/mm/ss are replaced by the walk-derived subgraph; lm/ml and
+            # ls/sl/ms/sm keep the legal TRAINING blocks verbatim.  The
+            # walk-edge weighting therefore stays neutral (w=1) on lm/ml.
             if is_hetero:
                 if args.DataClass == 'lnc_mi_stress_graphs':
-                    lm_arr = np.nonzero(self.cus_adj[:n_lnc, n_lnc:n_lnc + n_mi])
+                    lm_arr = np.nonzero(self.adj[:n_lnc, n_lnc:n_lnc + n_mi])
                     ls_arr = np.nonzero(self.adj[:n_lnc, n_lnc + n_mi:])
                     ms_arr = np.nonzero(self.adj[n_lnc:n_lnc + n_mi, n_lnc + n_mi:])
                     ll_arr = np.nonzero(self.cus_adj[:n_lnc, :n_lnc])
@@ -509,7 +530,7 @@ class CW_GNN(nn.Module):
                     ss_arr = np.nonzero(self.cus_adj[n_mi:, n_mi:])
                     graph = temp_Hetero_G2(ms_arr, mm_arr, ss_arr)
             else:
-                lm_arr = np.nonzero(self.cus_adj[:n_lnc, n_lnc:n_lnc + n_mi])
+                lm_arr = np.nonzero(self.adj[:n_lnc, n_lnc:n_lnc + n_mi])
                 ls_arr = np.nonzero(self.adj[:n_lnc, n_lnc + n_mi:])
                 ms_arr = np.nonzero(self.adj[n_lnc:n_lnc + n_mi, n_lnc + n_mi:])
                 ll_arr = np.nonzero(self.cus_adj[:n_lnc, :n_lnc])

@@ -141,7 +141,7 @@ class CausalWalk(object):
     def __init__(self, net, con, p=1, q=1, walk_length=100, smoothing=1.0,
                  weight_mode="inverse_conditional", selection="greedy", seed=None,
                  start_nodes=None, epsilon=0.1, top_p=0.9, target_bonus=1.0,
-                 target_nodes=None):
+                 target_nodes=None, labels=None, edge_weights=None):
         self._net = net
         self._walk_length = int(walk_length)
         self.p = p
@@ -161,8 +161,19 @@ class CausalWalk(object):
         if target_nodes is not None:
             self.target_mask = np.zeros(self.num_node, dtype=bool)
             self.target_mask[[int(n) for n in target_nodes]] = True
-        self.Y = self.get_community_labels(self._net)
+        # Community labels are a PRE-TREATMENT variable (protocol §2.1): the
+        # paired arms of an IG-CW intervention must share one frozen Y, so an
+        # explicit label vector is used verbatim.  ``labels=None`` keeps the
+        # historical behaviour (Louvain on this arm's graph) and is
+        # bit-identical to the audited pipeline.
+        if labels is None:
+            self.Y = self.get_community_labels(self._net)
+        else:
+            self.Y = encode_labels(labels)
         self.num_classes = num_classes(self.Y)
+        # Per-edge walk weights for weight_mode='edge_effects' (IG-CW arm);
+        # keys are (u, v) in the packed node indexing.  Ignored otherwise.
+        self.edge_weights = None if edge_weights is None else dict(edge_weights)
         self.neighbor_table = {
             i: np.nonzero(self._net[i])[0].astype(np.int64) for i in range(self.num_node)
         }
@@ -217,6 +228,7 @@ class CausalWalk(object):
             target_mask=self.target_mask,
             target_bonus=self.target_bonus,
             return_weights=return_weights,
+            edge_weights=self.edge_weights,
         )
 
     def causal_path(self):
@@ -271,7 +283,8 @@ class MultiCausalWalk(nn.Module):
     def __init__(self, p, q, walk_length, window_size, multi_n=1, smoothing=1.0,
                  backend="python", n_workers=1, weight_mode="inverse_conditional",
                  selection="greedy", seed=None, start_nodes=None, epsilon=0.1,
-                 top_p=0.9, target_bonus=1.0, target_nodes=None):
+                 top_p=0.9, target_bonus=1.0, target_nodes=None,
+                 labels=None, edge_weights=None):
         super(MultiCausalWalk, self).__init__()
         self.p = p
         self.q = q
@@ -289,6 +302,9 @@ class MultiCausalWalk(nn.Module):
         self.top_p = float(top_p)
         self.target_bonus = float(target_bonus)
         self.target_nodes = target_nodes
+        # Frozen pre-treatment labels / per-edge weights (IG-CW arms).
+        self.labels = labels
+        self.edge_weights = None if edge_weights is None else dict(edge_weights)
         # filled by forward(): per-edge causal weight of the sampled paths
         self.last_edge_weights = {}
 
@@ -300,7 +316,9 @@ class MultiCausalWalk(nn.Module):
                               seed=self.seed, start_nodes=self.start_nodes,
                               epsilon=self.epsilon, top_p=self.top_p,
                               target_bonus=self.target_bonus,
-                              target_nodes=self.target_nodes)
+                              target_nodes=self.target_nodes,
+                              labels=self.labels,
+                              edge_weights=self.edge_weights)
         c_walker.n_workers = self.n_workers
         multi_paths, edge_weights = c_walker.multi_causal_path(self.multi_n)
         self.last_edge_weights = edge_weights

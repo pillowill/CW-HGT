@@ -1,0 +1,31 @@
+{
+  "positive_counts": {
+    "train": 202,
+    "val": 25,
+    "test": 25
+  },
+  "positive_to_negative_ratio": "1:1",
+  "walk_start_type": "all",
+  "model_selection": "early_stopping",
+  "criterion": "validation_composite_loss",
+  "patience": 20,
+  "min_delta": 0.0,
+  "max_epochs": 200,
+  "restore_best": true,
+  "seed": 1000,
+  "sample_overlap": 0,
+  "training_completed": true,
+  "completed_models": [
+    "CW-HGT",
+    "HGT",
+    "RW-HGT",
+    "N2VRW-HGT"
+  ],
+  "results_directory": "results_fixed_811_perturb_earlystop",
+  "causal_mode": "perturb",
+  "perturb_mode": "dropout",
+  "perturb_drop_rate": 0.3,
+  "context_seed": 3047,
+  "training_features": "fixed_mask_on_u1",
+  "validation_test_features": "original"
+}
