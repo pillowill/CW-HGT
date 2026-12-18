@@ -6,6 +6,7 @@ scikit-network>=0.31
 networkx>=3.0
 matplotlib>=3.7
 torch>=2.0
-dgl>=1.1
+torch-geometric>=2.5
+# External baseline training additionally requires DGL (see README).
 pyyaml>=6.0
 tqdm>=4.65

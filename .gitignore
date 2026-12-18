@@ -27,5 +27,6 @@ desktop.ini
 *.pt
 *.pth
 *.ckpt
+*.joblib
 *.tar.gz
 *.zip

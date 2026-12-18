@@ -1,9 +1,6 @@
 """PyTorch Geometric CW-HGT encoder and pair-level decoder.
 
-The model classes are taken from the reviewed implementation archived as
-``code/pyg_cw.py`` in the earlier review-data source. The old data-specific
-``graph()`` helper is intentionally omitted; v5.5 graph construction and
-frozen inputs are defined under ``../graph/``.
+Graph construction and frozen inputs are defined under ``../graph/``.
 """
 import torch
 from torch import nn

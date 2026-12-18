@@ -1,4 +1,4 @@
-"""Training primitives for the v5.5 frozen-graph experiments."""
+"""Training primitives for the frozen-graph experiments."""
 from __future__ import annotations
 
 import numpy as np

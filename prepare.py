@@ -1,4 +1,4 @@
-"""Validate the frozen v5.5 release inputs and exported graph artifacts.
+"""Validate the frozen inputs and exported graph artifacts.
 
 The source sequence/structure and association tables are already included under
 pnc_input/. To regenerate graph/split artifacts, run graph/build.py in the
@@ -25,4 +25,4 @@ with np.load(root / "graph/relations.npz") as rel:
     assert int(rel["MS"].sum()) == len(mi) == 689
 assert len(nodes) == 564  # 157 lncRNAs + 407 miRNAs; stress nodes are separate.
 assert len(rows(root / "psrna/mi_lnc.csv")) == 198
-print("v5.5 frozen inputs validated: 157 lncRNAs, 407 miRNAs, 46 stresses; 226 L-S, 689 M-S, 198 L-M associations")
+print("Frozen inputs validated: 157 lncRNAs, 407 miRNAs, 46 stresses; 226 L-S, 689 M-S, 198 L-M associations")
