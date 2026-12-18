@@ -1,0 +1,690 @@
+﻿ID,胁迫ID,胁迫
+M0001,7,Brassinosteroid
+M0002,10,Cold
+M0002,22,Hypoxic stress
+M0003,18,Heat
+M0003,35,Ozone
+M0004,10,Cold
+M0005,22,Hypoxic stress
+M0006,15,Ferrum deficiency
+M0006,22,Hypoxic stress
+M0007,0,Abscisic acid
+M0007,15,Ferrum deficiency
+M0007,22,Hypoxic stress
+M0007,35,Ozone
+M0008,38,SO2
+M0009,14,Drought
+M0010,10,Cold
+M0011,15,Ferrum deficiency
+M0011,28,Methyl jasmonate
+M0011,36,Phosphate-deficiency
+M0011,39,Salicylic acid
+M0011,40,Salt
+M0013,6,Auxin
+M0013,10,Cold
+M0013,14,Drought
+M0014,16,Gamma-irradiated
+M0015,40,Salt
+M0016,35,Ozone
+M0017,35,Ozone
+M0017,40,Salt
+M0018,40,Salt
+M0019,10,Cold
+M0020,7,Brassinosteroid
+M0020,33,Osmotic stress
+M0020,35,Ozone
+M0021,33,Osmotic stress
+M0022,10,Cold
+M0023,14,Drought
+M0024,14,Drought
+M0025,0,Abscisic acid
+M0025,7,Brassinosteroid
+M0025,10,Cold
+M0025,14,Drought
+M0026,10,Cold
+M0026,15,Ferrum deficiency
+M0027,15,Ferrum deficiency
+M0028,10,Cold
+M0028,16,Gamma-irradiated
+M0029,16,Gamma-irradiated
+M0030,14,Drought
+M0031,10,Cold
+M0032,10,Cold
+M0033,10,Cold
+M0034,14,Drought
+M0036,10,Cold
+M0036,22,Hypoxic stress
+M0038,15,Ferrum deficiency
+M0039,15,Ferrum deficiency
+M0040,15,Ferrum deficiency
+M0041,38,SO2
+M0042,10,Cold
+M0043,0,Abscisic acid
+M0043,10,Cold
+M0043,14,Drought
+M0043,40,Salt
+M0044,35,Ozone
+M0045,18,Heat
+M0045,36,Phosphate-deficiency
+M0047,7,Brassinosteroid
+M0047,38,SO2
+M0047,40,Salt
+M0048,6,Auxin
+M0048,10,Cold
+M0048,40,Salt
+M0049,14,Drought
+M0049,15,Ferrum deficiency
+M0049,38,SO2
+M0050,10,Cold
+M0050,15,Ferrum deficiency
+M0052,38,SO2
+M0053,38,SO2
+M0054,14,Drought
+M0054,38,SO2
+M0054,40,Salt
+M0055,38,SO2
+M0056,14,Drought
+M0056,38,SO2
+M0056,40,Salt
+M0057,38,SO2
+M0058,8,Cadmium
+M0058,12,Copper(Cu)
+M0058,35,Ozone
+M0059,8,Cadmium
+M0059,10,Cold
+M0059,12,Copper(Cu)
+M0060,12,Copper(Cu)
+M0061,10,Cold
+M0061,36,Phosphate-deficiency
+M0062,10,Cold
+M0063,36,Phosphate-deficiency
+M0064,36,Phosphate-deficiency
+M0064,40,Salt
+M0065,10,Cold
+M0065,40,Salt
+M0067,10,Cold
+M0067,12,Copper(Cu)
+M0067,14,Drought
+M0067,25,Lipopolysaccharide
+M0067,33,Osmotic stress
+M0067,34,Oxidative stress
+M0067,40,Salt
+M0067,42,Sucrose
+M0068,0,Abscisic acid
+M0068,10,Cold
+M0068,14,Drought
+M0068,40,Salt
+M0069,30,Nitrate
+M0070,22,Hypoxic stress
+M0071,36,Phosphate-deficiency
+M0072,31,Nitrogen-deficiency
+M0073,16,Gamma-irradiated
+M0073,31,Nitrogen-deficiency
+M0073,36,Phosphate-deficiency
+M0074,40,Salt
+M0076,31,Nitrogen-deficiency
+M0077,38,SO2
+M0078,31,Nitrogen-deficiency
+M0079,31,Nitrogen-deficiency
+M0080,18,Heat
+M0081,12,Copper(Cu)
+M0081,31,Nitrogen-deficiency
+M0082,31,Nitrogen-deficiency
+M0083,36,Phosphate-deficiency
+M0084,40,Salt
+M0086,14,Drought
+M0086,40,Salt
+M0087,14,Drought
+M0087,40,Salt
+M0088,14,Drought
+M0088,40,Salt
+M0089,14,Drought
+M0089,40,Salt
+M0090,40,Salt
+M0092,14,Drought
+M0092,40,Salt
+M0093,14,Drought
+M0093,40,Salt
+M0096,40,Salt
+M0097,40,Salt
+M0098,18,Heat
+M0099,14,Drought
+M0100,13,Dehydration
+M0100,21,High light
+M0102,14,Drought
+M0102,21,High light
+M0104,14,Drought
+M0105,14,Drought
+M0106,21,High light
+M0107,40,Salt
+M0109,14,Drought
+M0113,3,Aluminum excess
+M0114,14,Drought
+M0115,1,Alkalinity
+M0115,40,Salt
+M0116,1,Alkalinity
+M0116,40,Salt
+M0117,14,Drought
+M0118,14,Drought
+M0119,14,Drought
+M0120,14,Drought
+M0121,14,Drought
+M0122,40,Salt
+M0123,1,Alkalinity
+M0123,40,Salt
+M0124,14,Drought
+M0125,14,Drought
+M0126,14,Drought
+M0127,2,Aluminum
+M0127,8,Cadmium
+M0127,20,Hg-stress
+M0128,14,Drought
+M0129,3,Aluminum excess
+M0130,3,Aluminum excess
+M0130,14,Drought
+M0131,14,Drought
+M0132,14,Drought
+M0133,14,Drought
+M0134,14,Drought
+M0135,14,Drought
+M0136,14,Drought
+M0137,14,Drought
+M0138,14,Drought
+M0139,14,Drought
+M0140,14,Drought
+M0141,14,Drought
+M0142,14,Drought
+M0143,14,Drought
+M0144,14,Drought
+M0145,14,Drought
+M0146,14,Drought
+M0146,27,Metal toxicity
+M0147,3,Aluminum excess
+M0148,3,Aluminum excess
+M0149,1,Alkalinity
+M0149,40,Salt
+M0150,2,Aluminum
+M0150,8,Cadmium
+M0151,1,Alkalinity
+M0151,3,Aluminum excess
+M0151,40,Salt
+M0152,1,Alkalinity
+M0152,40,Salt
+M0153,14,Drought
+M0155,14,Drought
+M0156,14,Drought
+M0156,40,Salt
+M0157,14,Drought
+M0158,14,Drought
+M0160,14,Drought
+M0161,1,Alkalinity
+M0161,40,Salt
+M0162,40,Salt
+M0163,14,Drought
+M0164,14,Drought
+M0165,14,Drought
+M0166,14,Drought
+M0167,14,Drought
+M0170,10,Cold
+M0170,26,Low-Energy N+ Ion Irradiation
+M0171,26,Low-Energy N+ Ion Irradiation
+M0173,0,Abscisic acid
+M0173,14,Drought
+M0173,35,Ozone
+M0175,14,Drought
+M0176,8,Cadmium
+M0176,31,Nitrogen-deficiency
+M0177,10,Cold
+M0178,4,Arsenic
+M0179,8,Cadmium
+M0179,26,Low-Energy N+ Ion Irradiation
+M0180,14,Drought
+M0180,26,Low-Energy N+ Ion Irradiation
+M0181,26,Low-Energy N+ Ion Irradiation
+M0182,26,Low-Energy N+ Ion Irradiation
+M0183,14,Drought
+M0185,26,Low-Energy N+ Ion Irradiation
+M0186,4,Arsenic
+M0187,8,Cadmium
+M0187,10,Cold
+M0187,19,Heavy metal
+M0187,26,Low-Energy N+ Ion Irradiation
+M0187,31,Nitrogen-deficiency
+M0188,3,Aluminum excess
+M0188,8,Cadmium
+M0188,14,Drought
+M0188,31,Nitrogen-deficiency
+M0190,14,Drought
+M0191,14,Drought
+M0191,18,Heat
+M0192,14,Drought
+M0192,18,Heat
+M0193,14,Drought
+M0194,3,Aluminum excess
+M0195,18,Heat
+M0195,26,Low-Energy N+ Ion Irradiation
+M0196,4,Arsenic
+M0196,8,Cadmium
+M0196,18,Heat
+M0197,0,Abscisic acid
+M0197,18,Heat
+M0198,14,Drought
+M0198,18,Heat
+M0199,14,Drought
+M0200,31,Nitrogen-deficiency
+M0201,18,Heat
+M0201,31,Nitrogen-deficiency
+M0202,31,Nitrogen-deficiency
+M0202,40,Salt
+M0203,14,Drought
+M0204,14,Drought
+M0209,8,Cadmium
+M0210,14,Drought
+M0210,18,Heat
+M0211,8,Cadmium
+M0213,8,Cadmium
+M0213,18,Heat
+M0215,8,Cadmium
+M0215,26,Low-Energy N+ Ion Irradiation
+M0218,8,Cadmium
+M0218,10,Cold
+M0218,19,Heavy metal
+M0219,0,Abscisic acid
+M0219,10,Cold
+M0219,31,Nitrogen-deficiency
+M0220,0,Abscisic acid
+M0220,10,Cold
+M0220,31,Nitrogen-deficiency
+M0221,0,Abscisic acid
+M0221,10,Cold
+M0221,31,Nitrogen-deficiency
+M0222,0,Abscisic acid
+M0222,19,Heavy metal
+M0222,31,Nitrogen-deficiency
+M0223,0,Abscisic acid
+M0223,19,Heavy metal
+M0223,31,Nitrogen-deficiency
+M0224,0,Abscisic acid
+M0224,19,Heavy metal
+M0224,31,Nitrogen-deficiency
+M0225,0,Abscisic acid
+M0225,19,Heavy metal
+M0226,0,Abscisic acid
+M0226,19,Heavy metal
+M0226,31,Nitrogen-deficiency
+M0228,0,Abscisic acid
+M0228,19,Heavy metal
+M0228,31,Nitrogen-deficiency
+M0229,0,Abscisic acid
+M0229,19,Heavy metal
+M0230,10,Cold
+M0231,3,Aluminum excess
+M0231,4,Arsenic
+M0231,8,Cadmium
+M0231,18,Heat
+M0231,31,Nitrogen-deficiency
+M0232,8,Cadmium
+M0232,10,Cold
+M0232,19,Heavy metal
+M0233,0,Abscisic acid
+M0233,14,Drought
+M0233,31,Nitrogen-deficiency
+M0234,31,Nitrogen-deficiency
+M0235,10,Cold
+M0237,3,Aluminum excess
+M0237,14,Drought
+M0237,19,Heavy metal
+M0238,10,Cold
+M0238,18,Heat
+M0239,0,Abscisic acid
+M0239,18,Heat
+M0241,8,Cadmium
+M0241,10,Cold
+M0241,19,Heavy metal
+M0242,8,Cadmium
+M0242,14,Drought
+M0242,18,Heat
+M0247,14,Drought
+M0248,8,Cadmium
+M0249,3,Aluminum excess
+M0250,31,Nitrogen-deficiency
+M0252,18,Heat
+M0253,18,Heat
+M0254,14,Drought
+M0254,26,Low-Energy N+ Ion Irradiation
+M0254,31,Nitrogen-deficiency
+M0255,10,Cold
+M0255,14,Drought
+M0257,18,Heat
+M0258,14,Drought
+M0259,14,Drought
+M0260,14,Drought
+M0261,10,Cold
+M0261,14,Drought
+M0261,40,Salt
+M0263,10,Cold
+M0264,14,Drought
+M0265,4,Arsenic
+M0265,5,Arsenic+Selenium
+M0265,41,Selenium
+M0266,10,Cold
+M0266,31,Nitrogen-deficiency
+M0267,18,Heat
+M0269,18,Heat
+M0270,4,Arsenic
+M0274,31,Nitrogen-deficiency
+M0275,10,Cold
+M0275,14,Drought
+M0276,18,Heat
+M0277,14,Drought
+M0279,4,Arsenic
+M0281,18,Heat
+M0282,18,Heat
+M0282,40,Salt
+M0283,3,Aluminum excess
+M0284,4,Arsenic
+M0285,3,Aluminum excess
+M0287,8,Cadmium
+M0287,14,Drought
+M0291,14,Drought
+M0292,14,Drought
+M0293,0,Abscisic acid
+M0293,14,Drought
+M0294,0,Abscisic acid
+M0294,10,Cold
+M0294,14,Drought
+M0294,18,Heat
+M0295,3,Aluminum excess
+M0296,3,Aluminum excess
+M0296,10,Cold
+M0296,14,Drought
+M0296,18,Heat
+M0296,26,Low-Energy N+ Ion Irradiation
+M0297,9,Calcium starvation
+M0297,15,Ferrum deficiency
+M0297,23,K deficiency
+M0297,29,Na starvation
+M0297,36,Phosphate-deficiency
+M0298,3,Aluminum excess
+M0298,9,Calcium starvation
+M0298,15,Ferrum deficiency
+M0298,18,Heat
+M0298,23,K deficiency
+M0298,26,Low-Energy N+ Ion Irradiation
+M0298,29,Na starvation
+M0298,36,Phosphate-deficiency
+M0299,9,Calcium starvation
+M0299,15,Ferrum deficiency
+M0299,23,K deficiency
+M0299,29,Na starvation
+M0299,36,Phosphate-deficiency
+M0300,9,Calcium starvation
+M0300,15,Ferrum deficiency
+M0300,23,K deficiency
+M0300,29,Na starvation
+M0300,36,Phosphate-deficiency
+M0301,9,Calcium starvation
+M0301,15,Ferrum deficiency
+M0301,23,K deficiency
+M0301,29,Na starvation
+M0301,36,Phosphate-deficiency
+M0302,9,Calcium starvation
+M0302,15,Ferrum deficiency
+M0302,23,K deficiency
+M0302,29,Na starvation
+M0302,36,Phosphate-deficiency
+M0304,9,Calcium starvation
+M0304,14,Drought
+M0304,15,Ferrum deficiency
+M0304,23,K deficiency
+M0304,29,Na starvation
+M0304,36,Phosphate-deficiency
+M0306,10,Cold
+M0306,14,Drought
+M0307,40,Salt
+M0308,3,Aluminum excess
+M0308,4,Arsenic
+M0308,5,Arsenic+Selenium
+M0308,41,Selenium
+M0309,3,Aluminum excess
+M0310,14,Drought
+M0311,10,Cold
+M0312,8,Cadmium
+M0312,14,Drought
+M0315,4,Arsenic
+M0315,5,Arsenic+Selenium
+M0315,18,Heat
+M0315,41,Selenium
+M0316,4,Arsenic
+M0316,5,Arsenic+Selenium
+M0316,18,Heat
+M0316,41,Selenium
+M0318,10,Cold
+M0319,18,Heat
+M0319,34,Oxidative stress
+M0320,14,Drought
+M0321,14,Drought
+M0322,18,Heat
+M0323,14,Drought
+M0324,4,Arsenic
+M0324,10,Cold
+M0324,14,Drought
+M0324,31,Nitrogen-deficiency
+M0328,18,Heat
+M0329,18,Heat
+M0330,18,Heat
+M0331,18,Heat
+M0332,18,Heat
+M0333,18,Heat
+M0334,4,Arsenic
+M0335,4,Arsenic
+M0336,4,Arsenic
+M0336,26,Low-Energy N+ Ion Irradiation
+M0337,4,Arsenic
+M0338,4,Arsenic
+M0339,4,Arsenic
+M0340,14,Drought
+M0341,31,Nitrogen-deficiency
+M0342,31,Nitrogen-deficiency
+M0343,4,Arsenic
+M0343,31,Nitrogen-deficiency
+M0344,31,Nitrogen-deficiency
+M0345,31,Nitrogen-deficiency
+M0346,31,Nitrogen-deficiency
+M0347,35,Ozone
+M0348,12,Copper(Cu)
+M0348,14,Drought
+M0348,18,Heat
+M0349,11,Compression
+M0349,40,Salt
+M0349,44,Tension
+M0350,14,Drought
+M0350,18,Heat
+M0350,40,Salt
+M0351,14,Drought
+M0351,18,Heat
+M0351,40,Salt
+M0352,14,Drought
+M0352,18,Heat
+M0352,40,Salt
+M0353,11,Compression
+M0353,14,Drought
+M0353,18,Heat
+M0354,10,Cold
+M0354,11,Compression
+M0354,44,Tension
+M0355,40,Salt
+M0356,40,Salt
+M0357,40,Salt
+M0358,40,Salt
+M0359,40,Salt
+M0360,40,Salt
+M0361,40,Salt
+M0362,11,Compression
+M0363,10,Cold
+M0363,11,Compression
+M0364,40,Salt
+M0365,40,Salt
+M0366,40,Salt
+M0367,40,Salt
+M0368,40,Salt
+M0370,10,Cold
+M0370,11,Compression
+M0370,44,Tension
+M0371,40,Salt
+M0372,40,Salt
+M0373,40,Salt
+M0374,40,Salt
+M0375,40,Salt
+M0376,44,Tension
+M0377,10,Cold
+M0378,10,Cold
+M0379,10,Cold
+M0381,40,Salt
+M0382,40,Salt
+M0383,40,Salt
+M0385,40,Salt
+M0386,40,Salt
+M0387,40,Salt
+M0388,40,Salt
+M0389,10,Cold
+M0390,10,Cold
+M0391,40,Salt
+M0392,40,Salt
+M0393,40,Salt
+M0395,10,Cold
+M0395,40,Salt
+M0396,10,Cold
+M0396,40,Salt
+M0397,10,Cold
+M0397,40,Salt
+M0398,40,Salt
+M0399,40,Salt
+M0400,40,Salt
+M0401,40,Salt
+M0402,40,Salt
+M0403,40,Salt
+M0404,40,Salt
+M0405,40,Salt
+M0406,10,Cold
+M0407,12,Copper(Cu)
+M0408,12,Copper(Cu)
+M0410,10,Cold
+M0411,10,Cold
+M0412,11,Compression
+M0412,44,Tension
+M0416,10,Cold
+M0417,10,Cold
+M0418,10,Cold
+M0420,11,Compression
+M0420,44,Tension
+M0421,11,Compression
+M0421,44,Tension
+M0423,11,Compression
+M0423,14,Drought
+M0423,18,Heat
+M0423,40,Salt
+M0424,11,Compression
+M0424,14,Drought
+M0424,18,Heat
+M0425,18,Heat
+M0426,40,Salt
+M0428,40,Salt
+M0429,36,Phosphate-deficiency
+M0430,10,Cold
+M0430,18,Heat
+M0431,10,Cold
+M0431,18,Heat
+M0431,46,Wounding
+M0432,1,Alkalinity
+M0432,10,Cold
+M0432,18,Heat
+M0432,33,Osmotic stress
+M0432,40,Salt
+M0433,18,Heat
+M0433,40,Salt
+M0434,18,Heat
+M0434,33,Osmotic stress
+M0434,46,Wounding
+M0435,1,Alkalinity
+M0435,40,Salt
+M0435,46,Wounding
+M0437,18,Heat
+M0438,10,Cold
+M0439,10,Cold
+M0439,18,Heat
+M0440,10,Cold
+M0441,1,Alkalinity
+M0441,10,Cold
+M0441,18,Heat
+M0441,40,Salt
+M0443,10,Cold
+M0443,18,Heat
+M0443,33,Osmotic stress
+M0443,46,Wounding
+M0444,40,Salt
+M0444,46,Wounding
+M0445,36,Phosphate-deficiency
+M0445,40,Salt
+M0446,14,Drought
+M0447,14,Drought
+M0448,14,Drought
+M0449,1,Alkalinity
+M0449,40,Salt
+M0450,14,Drought
+M0451,8,Cadmium
+M0452,18,Heat
+M0453,8,Cadmium
+M0454,36,Phosphate-deficiency
+M0455,36,Phosphate-deficiency
+M0456,8,Cadmium
+M0456,45,Waterlogging
+M0465,10,Cold
+M0465,45,Waterlogging
+M0466,10,Cold
+M0467,10,Cold
+M0468,10,Cold
+M0468,14,Drought
+M0469,8,Cadmium
+M0470,14,Drought
+M0470,31,Nitrogen-deficiency
+M0470,40,Salt
+M0471,36,Phosphate-deficiency
+M0471,45,Waterlogging
+M0472,18,Heat
+M0472,31,Nitrogen-deficiency
+M0473,0,Abscisic acid
+M0473,14,Drought
+M0473,40,Salt
+M0474,0,Abscisic acid
+M0474,14,Drought
+M0474,36,Phosphate-deficiency
+M0474,40,Salt
+M0475,0,Abscisic acid
+M0475,14,Drought
+M0475,40,Salt
+M0476,36,Phosphate-deficiency
+M0477,0,Abscisic acid
+M0477,14,Drought
+M0477,40,Salt
+M0478,0,Abscisic acid
+M0478,8,Cadmium
+M0478,14,Drought
+M0478,40,Salt
+M0479,0,Abscisic acid
+M0479,14,Drought
+M0479,40,Salt
+M0480,0,Abscisic acid
+M0480,14,Drought
+M0480,40,Salt
+M0481,0,Abscisic acid
+M0481,14,Drought
+M0481,40,Salt
+M0488,8,Cadmium
+M0490,36,Phosphate-deficiency
+M0491,36,Phosphate-deficiency
+M0492,40,Salt
+M0493,31,Nitrogen-deficiency
+M0494,31,Nitrogen-deficiency
+M0495,31,Nitrogen-deficiency
+M0500,18,Heat

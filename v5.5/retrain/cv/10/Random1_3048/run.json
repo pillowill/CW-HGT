@@ -1,0 +1,23 @@
+{
+  "arm": "Random1",
+  "seed": 3048,
+  "init": "b33bec1b7b26bb8bfb133fdfc6464623666a270d094c57ef685ced58ea3b954e",
+  "best_epoch": 39,
+  "epochs": 59,
+  "best_loss": 0.2995436191558838,
+  "seconds": 26.36,
+  "test_auc": 0.981404958677686,
+  "split": "cv/10",
+  "neg": "A2",
+  "edge_counts": {
+    "l_l": 61,
+    "l_m": 198,
+    "l_s": 181,
+    "m_l": 198,
+    "m_m": 169,
+    "m_s": 689,
+    "s_l": 181,
+    "s_m": 689,
+    "s_s": 17
+  }
+}

@@ -1,0 +1,227 @@
+﻿ID,胁迫ID,胁迫
+L0001,6,Auxin
+L0002,18,Heat
+L0002,21,High light
+L0003,18,Heat
+L0003,21,High light
+L0004,10,Cold
+L0004,40,Salt
+L0005,14,Drought
+L0005,40,Salt
+L0006,10,Cold
+L0006,21,High light
+L0006,40,Salt
+L0007,10,Cold
+L0007,18,Heat
+L0008,10,Cold
+L0008,18,Heat
+L0008,21,High light
+L0009,21,High light
+L0009,40,Salt
+L0010,40,Salt
+L0011,10,Cold
+L0011,21,High light
+L0012,21,High light
+L0013,18,Heat
+L0014,18,Heat
+L0014,40,Salt
+L0015,21,High light
+L0016,18,Heat
+L0016,21,High light
+L0017,18,Heat
+L0018,14,Drought
+L0019,14,Drought
+L0019,18,Heat
+L0020,21,High light
+L0021,18,Heat
+L0021,40,Salt
+L0022,21,High light
+L0023,14,Drought
+L0023,21,High light
+L0024,14,Drought
+L0024,18,Heat
+L0024,40,Salt
+L0025,21,High light
+L0026,18,Heat
+L0027,10,Cold
+L0027,14,Drought
+L0027,18,Heat
+L0028,24,Light
+L0029,24,Light
+L0030,21,High light
+L0031,10,Cold
+L0031,14,Drought
+L0031,18,Heat
+L0031,21,High light
+L0031,40,Salt
+L0032,18,Heat
+L0032,40,Salt
+L0033,21,High light
+L0034,18,Heat
+L0034,40,Salt
+L0035,14,Drought
+L0035,21,High light
+L0036,18,Heat
+L0036,40,Salt
+L0037,18,Heat
+L0038,21,High light
+L0039,21,High light
+L0040,14,Drought
+L0041,10,Cold
+L0041,40,Salt
+L0042,10,Cold
+L0042,14,Drought
+L0042,21,High light
+L0043,21,High light
+L0044,10,Cold
+L0044,18,Heat
+L0045,21,High light
+L0046,18,Heat
+L0047,21,High light
+L0047,40,Salt
+L0048,14,Drought
+L0048,21,High light
+L0049,21,High light
+L0050,14,Drought
+L0050,18,Heat
+L0050,21,High light
+L0051,18,Heat
+L0052,21,High light
+L0053,24,Light
+L0054,14,Drought
+L0054,18,Heat
+L0054,40,Salt
+L0055,18,Heat
+L0056,18,Heat
+L0057,10,Cold
+L0057,21,High light
+L0058,21,High light
+L0059,18,Heat
+L0059,40,Salt
+L0060,21,High light
+L0060,40,Salt
+L0061,40,Salt
+L0062,10,Cold
+L0063,21,High light
+L0064,18,Heat
+L0065,10,Cold
+L0065,14,Drought
+L0065,21,High light
+L0066,40,Salt
+L0067,21,High light
+L0068,18,Heat
+L0068,21,High light
+L0069,14,Drought
+L0069,18,Heat
+L0069,21,High light
+L0070,14,Drought
+L0071,10,Cold
+L0072,21,High light
+L0073,10,Cold
+L0073,18,Heat
+L0074,40,Salt
+L0075,40,Salt
+L0076,21,High light
+L0077,18,Heat
+L0078,18,Heat
+L0078,21,High light
+L0078,40,Salt
+L0079,14,Drought
+L0079,40,Salt
+L0080,21,High light
+L0081,40,Salt
+L0082,18,Heat
+L0083,10,Cold
+L0083,21,High light
+L0083,40,Salt
+L0084,18,Heat
+L0084,21,High light
+L0085,24,Light
+L0086,24,Light
+L0087,10,Cold
+L0088,10,Cold
+L0088,18,Heat
+L0089,21,High light
+L0090,14,Drought
+L0090,21,High light
+L0091,21,High light
+L0092,14,Drought
+L0092,18,Heat
+L0093,21,High light
+L0094,21,High light
+L0094,40,Salt
+L0095,14,Drought
+L0095,21,High light
+L0096,18,Heat
+L0096,40,Salt
+L0097,14,Drought
+L0097,40,Salt
+L0098,21,High light
+L0099,24,Light
+L0100,47,cytokinins
+L0101,36,Phosphate-deficiency
+L0102,22,Hypoxic stress
+L0103,10,Cold
+L0104,10,Cold
+L0105,48,red light
+L0106,0,Abscisic acid
+L0107,18,Heat
+L0108,14,Drought
+L0109,40,Salt
+L0110,40,Salt
+L0111,10,Cold
+L0112,14,Drought
+L0112,40,Salt
+L0113,18,Heat
+L0114,10,Cold
+L0114,14,Drought
+L0114,40,Salt
+L0115,10,Cold
+L0118,36,Phosphate-deficiency
+L0119,33,Osmotic stress
+L0119,40,Salt
+L0120,33,Osmotic stress
+L0120,40,Salt
+L0121,33,Osmotic stress
+L0121,40,Salt
+L0122,31,Nitrogen-deficiency
+L0123,10,Cold
+L0123,31,Nitrogen-deficiency
+L0124,31,Nitrogen-deficiency
+L0125,31,Nitrogen-deficiency
+L0125,36,Phosphate-deficiency
+L0126,31,Nitrogen-deficiency
+L0127,31,Nitrogen-deficiency
+L0127,36,Phosphate-deficiency
+L0128,31,Nitrogen-deficiency
+L0129,37,Photoperiod
+L0130,37,Photoperiod
+L0131,40,Salt
+L0132,14,Drought
+L0133,8,Cadmium
+L0134,8,Cadmium
+L0135,8,Cadmium
+L0136,8,Cadmium
+L0137,8,Cadmium
+L0138,36,Phosphate-deficiency
+L0139,10,Cold
+L0139,14,Drought
+L0140,14,Drought
+L0141,10,Cold
+L0142,14,Drought
+L0144,14,Drought
+L0145,10,Cold
+L0145,14,Drought
+L0146,10,Cold
+L0146,14,Drought
+L0147,14,Drought
+L0148,14,Drought
+L0149,14,Drought
+L0152,14,Drought
+L0153,14,Drought
+L0154,14,Drought
+L0155,18,Heat
+L0156,18,Heat
+L0157,14,Drought
+L0158,14,Drought
+L0159,14,Drought

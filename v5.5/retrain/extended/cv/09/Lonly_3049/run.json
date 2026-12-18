@@ -1,0 +1,23 @@
+{
+  "arm": "Lonly",
+  "seed": 3049,
+  "init": "b475dd2208f3de4488170c0487e5ceb2f56185cac982dd21d886d834b18dbb81",
+  "best_epoch": 36,
+  "epochs": 56,
+  "best_loss": 0.23044143617153168,
+  "seconds": 24.25,
+  "test_auc": 0.8884297520661157,
+  "split": "cv/09",
+  "neg": "A2",
+  "edge_counts": {
+    "l_l": 65,
+    "l_m": 198,
+    "l_s": 182,
+    "m_l": 198,
+    "m_m": 169,
+    "m_s": 689,
+    "s_l": 182,
+    "s_m": 689,
+    "s_s": 19
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "arm": "FullDot",
+  "seed": 3048,
+  "init": "b33bec1b7b26bb8bfb133fdfc6464623666a270d094c57ef685ced58ea3b954e",
+  "best_epoch": 1,
+  "epochs": 21,
+  "best_loss": 1.032052993774414,
+  "seconds": 17.02,
+  "test_auc": 0.8714555765595463,
+  "split": "primary",
+  "neg": "A0",
+  "edge_counts": {
+    "l_l": 2355,
+    "l_m": 198,
+    "l_s": 181,
+    "m_l": 198,
+    "m_m": 6105,
+    "m_s": 689,
+    "s_l": 181,
+    "s_m": 689,
+    "s_s": 690
+  }
+}

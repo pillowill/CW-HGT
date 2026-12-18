@@ -1,0 +1,23 @@
+{
+  "arm": "noMM",
+  "seed": 3048,
+  "init": "b33bec1b7b26bb8bfb133fdfc6464623666a270d094c57ef685ced58ea3b954e",
+  "best_epoch": 20,
+  "epochs": 40,
+  "best_loss": 0.565081000328064,
+  "seconds": 20.51,
+  "test_auc": 0.8979206049149339,
+  "split": "primary",
+  "neg": "A0",
+  "edge_counts": {
+    "l_l": 65,
+    "l_m": 198,
+    "l_s": 181,
+    "m_l": 198,
+    "m_m": 0,
+    "m_s": 689,
+    "s_l": 181,
+    "s_m": 689,
+    "s_s": 19
+  }
+}

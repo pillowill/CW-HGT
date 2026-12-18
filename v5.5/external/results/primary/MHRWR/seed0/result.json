@@ -1,0 +1,8 @@
+{
+  "split": "primary",
+  "model": "MHRWR",
+  "seed": 0,
+  "iterations": 10,
+  "max_delta": 2.7884630924635523e-07,
+  "seconds": 1.01
+}

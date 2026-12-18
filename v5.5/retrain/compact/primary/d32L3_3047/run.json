@@ -1,0 +1,23 @@
+{
+  "arm": "d32L3",
+  "seed": 3047,
+  "init": "8ed17b58eaf7b19191664a7cf0e02fc6208cbb09d804d23f83ecf40b4e9f570b",
+  "best_epoch": 46,
+  "epochs": 66,
+  "best_loss": 0.5111757516860962,
+  "seconds": 9.1,
+  "test_auc": 0.9319470699432892,
+  "split": "primary",
+  "neg": "A0",
+  "edge_counts": {
+    "l_l": 65,
+    "l_m": 198,
+    "l_s": 181,
+    "m_l": 198,
+    "m_m": 169,
+    "m_s": 689,
+    "s_l": 181,
+    "s_m": 689,
+    "s_s": 19
+  }
+}

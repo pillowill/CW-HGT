@@ -1,0 +1,23 @@
+{
+  "arm": "RW10",
+  "seed": 3047,
+  "init": "5f6c7ea6c84c05672915e68e8f86c3d81c65e70f1205740f7e15c71be31422cb",
+  "best_epoch": 21,
+  "epochs": 41,
+  "best_loss": 0.5463720560073853,
+  "seconds": 23.65,
+  "test_auc": 0.9262759924385633,
+  "split": "primary",
+  "neg": "ratio",
+  "edge_counts": {
+    "l_l": 444,
+    "l_m": 198,
+    "l_s": 181,
+    "m_l": 198,
+    "m_m": 1207,
+    "m_s": 689,
+    "s_l": 181,
+    "s_m": 689,
+    "s_s": 114
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arm": "p8",
+  "seed": 3048,
+  "init": "87522912e9a38bc73e99e8f05cef95cf4f763ebad5bec627cbe25c787b33ec75",
+  "best_epoch": 53,
+  "epochs": 73,
+  "best_loss": 0.2889000475406647,
+  "seconds": 12.76,
+  "test_auc": 0.9855371900826446,
+  "split": "cv/10",
+  "neg": "A2",
+  "edge_counts": {
+    "l_l": 65,
+    "l_m": 198,
+    "l_s": 181,
+    "m_l": 198,
+    "m_m": 181,
+    "m_s": 689,
+    "s_l": 181,
+    "s_m": 689,
+    "s_s": 17
+  },
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "torch_version": "2.1.2+cu118",
+  "dropout": [
+    0.1,
+    0.1
+  ],
+  "parameters": 265963
+}

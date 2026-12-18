@@ -1,0 +1,47 @@
+﻿id,label,all_L,train_L,val_L,test_L,all_M
+0,Abscisic acid,1,1,0,0,28
+1,Alkalinity,0,0,0,0,11
+2,Aluminum,0,0,0,0,2
+3,Aluminum excess,0,0,0,0,18
+4,Arsenic,0,0,0,0,19
+5,Arsenic+Selenium,0,0,0,0,4
+6,Auxin,1,1,0,0,2
+7,Brassinosteroid,0,0,0,0,4
+8,Cadmium,5,4,0,1,27
+9,Calcium starvation,0,0,0,0,7
+10,Cold,28,23,0,5,75
+11,Compression,0,0,0,0,11
+12,Copper(Cu),0,0,0,0,8
+13,Dehydration,0,0,0,0,1
+14,Drought,40,31,4,5,125
+15,Ferrum deficiency,0,0,0,0,17
+16,Gamma-irradiated,0,0,0,0,4
+17,Heat,41,32,6,3,58
+18,Heavy metal,0,0,0,0,12
+19,Hg-stress,0,0,0,0,1
+20,High light,48,38,5,5,3
+21,Hypoxic stress,1,1,0,0,6
+22,K deficiency,0,0,0,0,7
+23,Light,6,6,0,0,0
+24,Lipopolysaccharide,0,0,0,0,1
+25,Low-Energy N+ Ion Irradiation,0,0,0,0,14
+26,Metal toxicity,0,0,0,0,1
+27,Methyl jasmonate,0,0,0,0,1
+28,Na starvation,0,0,0,0,7
+29,Nitrate,0,0,0,0,1
+30,Nitrogen-deficiency,7,6,1,0,40
+31,Osmotic stress,3,0,2,1,6
+32,Oxidative stress,0,0,0,0,2
+33,Ozone,0,0,0,0,9
+34,Phosphate-deficiency,5,5,0,0,24
+35,Photoperiod,2,2,0,0,0
+36,SO2,0,0,0,0,11
+37,Salicylic acid,0,0,0,0,1
+38,Salt,36,30,3,3,101
+39,Selenium,0,0,0,0,4
+40,Sucrose,0,0,0,0,1
+41,Tension,0,0,0,0,7
+42,Waterlogging,0,0,0,0,3
+43,Wounding,0,0,0,0,5
+44,cytokinins,1,0,1,0,0
+45,red light,1,1,0,0,0

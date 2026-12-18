@@ -1,0 +1,23 @@
+{
+  "arm": "d64L3H4",
+  "seed": 3047,
+  "init": "1360e1462605947feaeba71f8a522321f92f13ca530c89ba717d8dfa7d18af89",
+  "best_epoch": 53,
+  "epochs": 73,
+  "best_loss": 0.21015796065330505,
+  "seconds": 12.54,
+  "test_auc": 0.994328922495274,
+  "split": "cv/06",
+  "neg": "A2",
+  "edge_counts": {
+    "l_l": 64,
+    "l_m": 198,
+    "l_s": 181,
+    "m_l": 198,
+    "m_m": 169,
+    "m_s": 689,
+    "s_l": 181,
+    "s_m": 689,
+    "s_s": 18
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "arm": "Sonly",
+  "seed": 3049,
+  "init": "b475dd2208f3de4488170c0487e5ceb2f56185cac982dd21d886d834b18dbb81",
+  "best_epoch": 23,
+  "epochs": 43,
+  "best_loss": 0.3353824019432068,
+  "seconds": 18.7,
+  "test_auc": 0.8147448015122873,
+  "split": "cv/02",
+  "neg": "A2",
+  "edge_counts": {
+    "l_l": 69,
+    "l_m": 198,
+    "l_s": 180,
+    "m_l": 198,
+    "m_m": 169,
+    "m_s": 689,
+    "s_l": 180,
+    "s_m": 689,
+    "s_s": 19
+  }
+}

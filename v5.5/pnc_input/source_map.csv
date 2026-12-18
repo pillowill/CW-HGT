@@ -1,0 +1,1173 @@
+﻿ID,物种,原名,来源记录号,总表行,文献,胁迫,保留关联,序列ID,来源层保留,序列层保留,原始胁迫
+L0001,Arabidopsis thaliana,APOLO,2,A3624,25018019,Auxin,True,L0001,True,True,Auxin
+L0002,Arabidopsis thaliana,AT1G04425,4,A3626,25256571,Heat,True,L0002,True,True,Heat
+L0002,Arabidopsis thaliana,AT1G04425,5,A3627,25256571,High light,True,L0002,True,True,High light
+L0003,Arabidopsis thaliana,AT1G10682,6,A3628,25256571,Heat,True,L0003,True,True,Heat
+L0003,Arabidopsis thaliana,AT1G10682,7,A3629,25256571,High light,True,L0003,True,True,High light
+L0004,Arabidopsis thaliana,AT1G11175,8,A3630,25256571,Cold,True,L0004,True,True,Cold
+L0004,Arabidopsis thaliana,AT1G11175,9,A3631,25256571,Salt,True,L0004,True,True,Salt
+L0005,Arabidopsis thaliana,AT1G11185,10,A3632,25256571,Drought,True,L0005,True,True,Drought
+L0005,Arabidopsis thaliana,AT1G11185,11,A3633,25256571,Salt,True,L0005,True,True,Salt
+L0006,Arabidopsis thaliana,AT1G13448,12,A3634,25256571,Cold,True,L0006,True,True,Cold
+L0006,Arabidopsis thaliana,AT1G13448,13,A3635,25256571,High light,True,L0006,True,True,High light
+L0006,Arabidopsis thaliana,AT1G13448,14,A3636,25256571,Salt,True,L0006,True,True,Salt
+L0007,Arabidopsis thaliana,AT1G15002,15,A3637,25256571,Cold,True,L0007,True,True,Cold
+L0007,Arabidopsis thaliana,AT1G15002,16,A3638,25256571,Heat,True,L0007,True,True,Heat
+L0008,Arabidopsis thaliana,AT1G15175,17,A3639,25256571,Cold,True,L0008,True,True,Cold
+L0008,Arabidopsis thaliana,AT1G15175,18,A3640,25256571,Heat,True,L0008,True,True,Heat
+L0008,Arabidopsis thaliana,AT1G15175,19,A3641,25256571,High light,True,L0008,True,True,High light
+L0009,Arabidopsis thaliana,AT1G15405,20,A3642;A3643,25256571,High light,True,L0009,True,True,High light
+L0009,Arabidopsis thaliana,AT1G15405,21,A3642;A3643,25256571,High light,True,L0009,True,True,High light
+L0009,Arabidopsis thaliana,AT1G15405,22,A3644,25256571,Salt,True,L0009,True,True,Salt
+L0010,Arabidopsis thaliana,AT1G15406,23,A3645,25256572,Salt,True,L0010,True,True,Salt
+L0011,Arabidopsis thaliana,AT1G16635,24,A3646,25256571,Cold,True,L0011,True,True,Cold
+L0011,Arabidopsis thaliana,AT1G16635,25,A3647,25256571,High light,True,L0011,True,True,High light
+L0012,Arabidopsis thaliana,AT1G18745,26,A3648,25256571,High light,True,L0012,True,True,High light
+L0013,Arabidopsis thaliana,AT1G21529,27,A3649,25256571,Heat,True,L0013,True,True,Heat
+L0014,Arabidopsis thaliana,AT1G26208,28,A3650,25256571,Heat,True,L0014,True,True,Heat
+L0014,Arabidopsis thaliana,AT1G26208,29,A3651,25256571,Salt,True,L0014,True,True,Salt
+L0015,Arabidopsis thaliana,AT1G26558,30,A3652,25256571,High light,True,L0015,True,True,High light
+L0016,Arabidopsis thaliana,AT1G31935,31,A3653,25256571,Heat,True,L0016,True,True,Heat
+L0016,Arabidopsis thaliana,AT1G31935,32,A3654,25256571,High light,True,L0016,True,True,High light
+L0017,Arabidopsis thaliana,AT1G34418,33,A3655,25256571,Heat,True,L0017,True,True,Heat
+L0018,Arabidopsis thaliana,AT1G43765,34,A3656,25256571,Drought,True,L0018,True,True,Drought
+L0019,Arabidopsis thaliana,AT1G46554,35,A3657,25256571,Drought,True,L0019,True,True,Drought
+L0019,Arabidopsis thaliana,AT1G46554,36,A3658,25256571,Heat,True,L0019,True,True,Heat
+L0020,Arabidopsis thaliana,AT1G57835,37,A3659,25256571,High light,True,L0020,True,True,High light
+L0021,Arabidopsis thaliana,AT1G58590,38,A3660,25256571,Heat,True,L0021,True,True,Heat
+L0021,Arabidopsis thaliana,AT1G58590,39,A3661,25256571,Salt,True,L0021,True,True,Salt
+L0022,Arabidopsis thaliana,AT1G64618,40,A3662,25256571,High light,True,L0022,True,True,High light
+L0023,Arabidopsis thaliana,AT1G67105,41,A3663,25256571,Drought,True,L0023,True,True,Drought
+L0023,Arabidopsis thaliana,AT1G67105,42,A3664,25256571,High light,True,L0023,True,True,High light
+L0024,Arabidopsis thaliana,AT1G67365,43,A3665,25256571,Drought,True,L0024,True,True,Drought
+L0024,Arabidopsis thaliana,AT1G67365,44,A3666,25256571,Heat,True,L0024,True,True,Heat
+L0024,Arabidopsis thaliana,AT1G67365,45,A3667,25256571,Salt,True,L0024,True,True,Salt
+L0025,Arabidopsis thaliana,AT1G69252,46,A3668,25256571,High light,True,L0025,True,True,High light
+L0026,Arabidopsis thaliana,AT1G70518,47,A3669,25256571,Heat,True,L0026,True,True,Heat
+L0027,Arabidopsis thaliana,AT1G74205,48,A3670,25256571,Cold,True,L0027,True,True,Cold
+L0027,Arabidopsis thaliana,AT1G74205,49,A3671,25256571,Drought,True,L0027,True,True,Drought
+L0027,Arabidopsis thaliana,AT1G74205,50,A3672,25256571,Heat,True,L0027,True,True,Heat
+L0028,Arabidopsis thaliana,AT1TU075330,51,A3673,24402519,Light,True,L0028,True,True,Light
+L0029,Arabidopsis thaliana,AT1TU099900,52,A3674,24402519,Light,True,L0029,True,True,Light
+L0030,Arabidopsis thaliana,AT2G01422,53,A3675,25256571,High light,True,L0030,True,True,High light
+L0031,Arabidopsis thaliana,AT2G06002,54,A3676,25256571,Cold,True,L0031,True,True,Cold
+L0031,Arabidopsis thaliana,AT2G06002,55,A3677,25256571,Drought,True,L0031,True,True,Drought
+L0031,Arabidopsis thaliana,AT2G06002,56,A3678,25256571,Heat,True,L0031,True,True,Heat
+L0031,Arabidopsis thaliana,AT2G06002,57,A3679,25256571,High light,True,L0031,True,True,High light
+L0031,Arabidopsis thaliana,AT2G06002,58,A3680,25256571,Salt,True,L0031,True,True,Salt
+L0032,Arabidopsis thaliana,AT2G09795,59,A3681,25256571,Heat,True,L0032,True,True,Heat
+L0032,Arabidopsis thaliana,AT2G09795,60,A3682,25256571,Salt,True,L0032,True,True,Salt
+L0033,Arabidopsis thaliana,AT2G14878,61,A3683,25256571,High light,True,L0033,True,True,High light
+L0034,Arabidopsis thaliana,AT2G15292,62,A3684,25256571,Heat,True,L0034,True,True,Heat
+L0034,Arabidopsis thaliana,AT2G15292,63,A3685,25256571,Salt,True,L0034,True,True,Salt
+L0035,Arabidopsis thaliana,AT2G15555,64,A3686,25256571,Drought,True,L0035,True,True,Drought
+L0035,Arabidopsis thaliana,AT2G15555,65,A3687,25256571,High light,True,L0035,True,True,High light
+L0036,Arabidopsis thaliana,AT2G18440,66,A3688,25256571,Heat,True,L0036,True,True,Heat
+L0036,Arabidopsis thaliana,AT2G18440,67,A3689,25256571,Salt,True,L0036,True,True,Salt
+L0037,Arabidopsis thaliana,AT2G18735,68,A3690,25256571,Heat,True,L0037,True,True,Heat
+L0038,Arabidopsis thaliana,AT2G26355,69,A3691,25256571,High light,True,L0038,True,True,High light
+L0039,Arabidopsis thaliana,AT2G31585,70,A3692,25256571,High light,True,L0039,True,True,High light
+L0040,Arabidopsis thaliana,AT2G32315,71,A3693,25256571,Drought,True,L0040,True,True,Drought
+L0041,Arabidopsis thaliana,AT2G32795,72,A3694,25256571,Cold,True,L0041,True,True,Cold
+L0041,Arabidopsis thaliana,AT2G32795,73,A3695,25256571,Salt,True,L0041,True,True,Salt
+L0042,Arabidopsis thaliana,AT2G36307,74,A3696,25256571,Cold,True,L0042,True,True,Cold
+L0042,Arabidopsis thaliana,AT2G36307,75,A3697,25256571,Drought,True,L0042,True,True,Drought
+L0042,Arabidopsis thaliana,AT2G36307,76,A3698,25256571,High light,True,L0042,True,True,High light
+L0043,Arabidopsis thaliana,AT2G41178,77,A3699,25256571,High light,True,L0043,True,True,High light
+L0044,Arabidopsis thaliana,AT2G41312,78,A3700,25256571,Cold,True,L0044,True,True,Cold
+L0044,Arabidopsis thaliana,AT2G41312,79,A3701,25256571,Heat,True,L0044,True,True,Heat
+L0045,Arabidopsis thaliana,AT2G42388,80,A3702,25256571,High light,True,L0045,True,True,High light
+L0046,Arabidopsis thaliana,AT2G42485,81,A3703,25256571,Heat,True,L0046,True,True,Heat
+L0047,Arabidopsis thaliana,AT2G43375,82,A3704,25256571,High light,True,L0047,True,True,High light
+L0047,Arabidopsis thaliana,AT2G43375,83,A3705,25256571,Salt,True,L0047,True,True,Salt
+L0048,Arabidopsis thaliana,AT2G44798,84,A3706,25256571,Drought,True,L0048,True,True,Drought
+L0048,Arabidopsis thaliana,AT2G44798,85,A3707,25256571,High light,True,L0048,True,True,High light
+L0049,Arabidopsis thaliana,AT2G44995,86,A3708,25256571,High light,True,L0049,True,True,High light
+L0050,Arabidopsis thaliana,AT2G45023,87,A3709,25256571,Drought,True,L0050,True,True,Drought
+L0050,Arabidopsis thaliana,AT2G45023,88,A3710,25256571,Heat,True,L0050,True,True,Heat
+L0050,Arabidopsis thaliana,AT2G45023,89,A3711,25256571,High light,True,L0050,True,True,High light
+L0051,Arabidopsis thaliana,AT2G45245,90,A3712,25256571,Heat,True,L0051,True,True,Heat
+L0052,Arabidopsis thaliana,AT2G46192,91,A3713,25256571,High light,True,L0052,True,True,High light
+L0053,Arabidopsis thaliana,AT2TU077810,92,A3714,24402519,Light,True,L0053,True,True,Light
+L0054,Arabidopsis thaliana,AT3G04485,93,A3715,25256571,Drought,True,L0054,True,True,Drought
+L0054,Arabidopsis thaliana,AT3G04485,94,A3716,25256571,Heat,True,L0054,True,True,Heat
+L0054,Arabidopsis thaliana,AT3G04485,95,A3717,25256571,Salt,True,L0054,True,True,Salt
+L0055,Arabidopsis thaliana,AT3G06125,96,A3718,25256571,Heat,True,L0055,True,True,Heat
+L0056,Arabidopsis thaliana,AT3G07215,97,A3719,25256571,Heat,True,L0056,True,True,Heat
+L0057,Arabidopsis thaliana,AT3G13277,98,A3720,25256571,Cold,True,L0057,True,True,Cold
+L0057,Arabidopsis thaliana,AT3G13277,99,A3721,25256571,High light,True,L0057,True,True,High light
+L0058,Arabidopsis thaliana,AT3G27884,100,A3722,25256571,High light,True,L0058,True,True,High light
+L0059,Arabidopsis thaliana,AT3G27990,101,A3723,25256571,Heat,True,L0059,True,True,Heat
+L0059,Arabidopsis thaliana,AT3G27990,102,A3724,25256571,Salt,True,L0059,True,True,Salt
+L0060,Arabidopsis thaliana,AT3G29644,103,A3725,25256571,High light,True,L0060,True,True,High light
+L0060,Arabidopsis thaliana,AT3G29644,104,A3726,25256571,Salt,True,L0060,True,True,Salt
+L0061,Arabidopsis thaliana,AT3G44798,105,A3727,25256571,Salt,True,L0061,True,True,Salt
+L0062,Arabidopsis thaliana,AT3G45638,106,A3728,25256571,Cold,True,L0062,True,True,Cold
+L0063,Arabidopsis thaliana,AT3G48115,107,A3729,25256571,High light,True,L0063,True,True,High light
+L0064,Arabidopsis thaliana,AT3G52072,108,A3730,25256571,Heat,True,L0064,True,True,Heat
+L0065,Arabidopsis thaliana,AT3G52742,109,A3731,25256571,Cold,True,L0065,True,True,Cold
+L0065,Arabidopsis thaliana,AT3G52742,110,A3732,25256571,Drought,True,L0065,True,True,Drought
+L0065,Arabidopsis thaliana,AT3G52742,111,A3733,25256571,High light,True,L0065,True,True,High light
+L0066,Arabidopsis thaliana,AT3G52748,112,A3734,25256571,Salt,True,L0066,True,True,Salt
+L0067,Arabidopsis thaliana,AT3G54366,113,A3735,25256571,High light,True,L0067,True,True,High light
+L0068,Arabidopsis thaliana,AT3G57157,114,A3736,25256571,Heat,True,L0068,True,True,Heat
+L0068,Arabidopsis thaliana,AT3G57157,115,A3737,25256571,High light,True,L0068,True,True,High light
+L0069,Arabidopsis thaliana,AT3G59765,116,A3738,25256571,Drought,True,L0069,True,True,Drought
+L0069,Arabidopsis thaliana,AT3G59765,117,A3739,25256571,Heat,True,L0069,True,True,Heat
+L0069,Arabidopsis thaliana,AT3G59765,118,A3740,25256571,High light,True,L0069,True,True,High light
+L0070,Arabidopsis thaliana,AT3G60972,119,A3741,25256571,Drought,True,L0070,True,True,Drought
+L0071,Arabidopsis thaliana,AT3G61198,120,A3742,25256571,Cold,True,L0071,True,True,Cold
+L0072,Arabidopsis thaliana,AT4G01533,121,A3743,25256571,High light,True,L0072,True,True,High light
+L0073,Arabidopsis thaliana,AT4G01593,122,A3744,25256571,Cold,True,L0073,True,True,Cold
+L0073,Arabidopsis thaliana,AT4G01593,123,A3745,25256571,Heat,True,L0073,True,True,Heat
+L0074,Arabidopsis thaliana,AT4G02005,124,A3746,25256571,Salt,True,L0074,True,True,Salt
+L0075,Arabidopsis thaliana,AT4G03811,125,A3747,25256571,Salt,True,L0075,True,True,Salt
+L0076,Arabidopsis thaliana,AT4G06701,126,A3748,25256571,High light,True,L0076,True,True,High light
+L0077,Arabidopsis thaliana,AT4G08035,127,A3749,25256571,Heat,True,L0077,True,True,Heat
+L0078,Arabidopsis thaliana,AT4G13495,128,A3750,25256571,Heat,True,L0078,True,True,Heat
+L0078,Arabidopsis thaliana,AT4G13495,129,A3751,25256571,High light,True,L0078,True,True,High light
+L0078,Arabidopsis thaliana,AT4G13495,130,A3752,25256571,Salt,True,L0078,True,True,Salt
+L0079,Arabidopsis thaliana,AT4G14548,131,A3753,25256571,Drought,True,L0079,True,True,Drought
+L0079,Arabidopsis thaliana,AT4G14548,132,A3754,25256571,Salt,True,L0079,True,True,Salt
+L0080,Arabidopsis thaliana,AT4G15242,133,A3755,25256571,High light,True,L0080,True,True,High light
+L0081,Arabidopsis thaliana,AT4G30975,134,A3756,25256571,Salt,True,L0081,True,True,Salt
+L0082,Arabidopsis thaliana,AT4G36648,135,A3757,25256571,Heat,True,L0082,True,True,Heat
+L0083,Arabidopsis thaliana,AT4G38932,136,A3758,25256571,Cold,True,L0083,True,True,Cold
+L0083,Arabidopsis thaliana,AT4G38932,137,A3759,25256571,High light,True,L0083,True,True,High light
+L0083,Arabidopsis thaliana,AT4G38932,138,A3760,25256571,Salt,True,L0083,True,True,Salt
+L0084,Arabidopsis thaliana,AT4G40065,139,A3761,25256571,Heat,True,L0084,True,True,Heat
+L0084,Arabidopsis thaliana,AT4G40065,140,A3762,25256571,High light,True,L0084,True,True,High light
+L0085,Arabidopsis thaliana,AT4TU030900,141,A3763,24402519,Light,True,L0085,True,True,Light
+L0086,Arabidopsis thaliana,AT4TU034830,142,A3764,24402519,Light,True,L0086,True,True,Light
+L0087,Arabidopsis thaliana,AT5G01175,143,A3765,25256571,Cold,True,L0087,True,True,Cold
+L0088,Arabidopsis thaliana,AT5G03285,144,A3766,25256571,Cold,True,L0088,True,True,Cold
+L0088,Arabidopsis thaliana,AT5G03285,145,A3767,25256571,Heat,True,L0088,True,True,Heat
+L0089,Arabidopsis thaliana,AT5G06165,146,A3768,25256571,High light,True,L0089,True,True,High light
+L0090,Arabidopsis thaliana,AT5G07322,147,A3769,25256571,Drought,True,L0090,True,True,Drought
+L0090,Arabidopsis thaliana,AT5G07322,148,A3770,25256571,High light,True,L0090,True,True,High light
+L0091,Arabidopsis thaliana,AT5G15022,149,A3771,25256571,High light,True,L0091,True,True,High light
+L0092,Arabidopsis thaliana,AT5G23410,150,A3772,25256571,Drought,True,L0092,True,True,Drought
+L0092,Arabidopsis thaliana,AT5G23410,151,A3773,25256571,Heat,True,L0092,True,True,Heat
+L0093,Arabidopsis thaliana,AT5G24735,152,A3774,25256571,High light,True,L0093,True,True,High light
+L0094,Arabidopsis thaliana,AT5G40316,153,A3775,25256571,High light,True,L0094,True,True,High light
+L0094,Arabidopsis thaliana,AT5G40316,154,A3776,25256571,Salt,True,L0094,True,True,Salt
+L0095,Arabidopsis thaliana,AT5G43403,155,A3777,25256571,Drought,True,L0095,True,True,Drought
+L0095,Arabidopsis thaliana,AT5G43403,156,A3778,25256571,High light,True,L0095,True,True,High light
+L0096,Arabidopsis thaliana,AT5G43725,157,A3779,25256571,Heat,True,L0096,True,True,Heat
+L0096,Arabidopsis thaliana,AT5G43725,158,A3780,25256571,Salt,True,L0096,True,True,Salt
+L0097,Arabidopsis thaliana,AT5G44569,159,A3781,25256571,Drought,True,L0097,True,True,Drought
+L0097,Arabidopsis thaliana,AT5G44569,160,A3782,25256571,Salt,True,L0097,True,True,Salt
+L0098,Arabidopsis thaliana,AT5G48412,161,A3783,25256571,High light,True,L0098,True,True,High light
+L0099,Arabidopsis thaliana,AT5TU062110,162,A3789,24402519,Light,True,L0099,True,True,Light
+L0100,Arabidopsis thaliana,AtCR20-1,163,A3790,11706161,cytokinins,True,L0100,True,True,cytokinins
+L0101,Arabidopsis thaliana,AtIPS1,164,A3791,11123795,Phosphate-deficiency,True,L0101,True,True,Phosphate-deficiency
+L0102,Arabidopsis thaliana,AtR18,165,A3792,22336715,Hypoxic stress,True,L0102,True,True,Hypoxic stress
+L0103,Arabidopsis thaliana,COOLAIR,167,A3808,25349421,Cold,True,L0103,True,True,Cold
+L0103,Arabidopsis thaliana,COOLAIR,168,A3809,20010688,Cold,True,L0103,True,True,Cold
+L0104,Arabidopsis thaliana,ColdAIR,166,A3807,21127216,Cold,True,L0104,True,True,Cold
+L0105,Arabidopsis thaliana,HID1,169,A3813,24982146,red light,True,L0105,True,True,red light
+L0106,Arabidopsis thaliana,TE-lincRNA11195,173,A4122,28106309,Abscisic acid,True,L0106,True,True,Abscisic acid
+L0107,Arabidopsis thaliana,asHSFB2a,3,A3625,24874772,Heat,True,L0107,True,True,Heat
+L0108,Arabidopsis thaliana,npc536,170,A3974,18997003,Drought,True,L0108,True,True,Drought
+L0109,Arabidopsis thaliana,npc60(AT4G12735),171,A3975,18997003,Salt,True,L0109,True,True,Salt
+L0110,Arabidopsis thaliana,npc82,172,A3976,18997003,Salt,True,L0110,True,True,Salt
+L0111,Gossypium hirsutum,LNC_000512,2,A3874,30671083,Cold,True,L0111,True,True,Cold
+L0112,Gossypium hirsutum,LNC_001977,3,A3886,30671083,Drought,True,L0112,True,True,Drought
+L0112,Gossypium hirsutum,LNC_001977,4,A3887,30671083,Salt,True,L0112,True,True,Salt
+L0113,Gossypium hirsutum,LNC_004696,5,A3893,30671083,Heat,True,L0113,True,True,Heat
+L0114,Gossypium hirsutum,LNC_004698,6,A3894,30671083,Cold,True,L0114,True,True,Cold
+L0114,Gossypium hirsutum,LNC_004698,7,A3895,30671083,Drought,True,L0114,True,True,Drought
+L0114,Gossypium hirsutum,LNC_004698,8,A3896,30671083,Salt,True,L0114,True,True,Salt
+L0115,Gossypium hirsutum,LNC_005100,9,A3897,30671083,Cold,True,L0115,True,True,Cold
+L0116,Gossypium hirsutum,LNC_006174,10,A3898,30671083,Drought,True,,True,False,Drought
+L0116,Gossypium hirsutum,LNC_006174,11,A3899,30671083,Heat,True,,True,False,Heat
+L0116,Gossypium hirsutum,LNC_006174,12,A3900,30671083,Salt,True,,True,False,Salt
+L0117,Gossypium hirsutum,LNC_007115,13,A3901,30671083,Cold,True,,True,False,Cold
+L0118,Hordeum vulgare,HvISP1,2,A3814,21606317,Phosphate-deficiency,True,L0118,True,True,Phosphate-deficiency
+L0119,Medicago truncatula,TCONS_00046739,2,A4074,26048392,Osmotic stress,True,L0119,True,True,Osmotic stress
+L0119,Medicago truncatula,TCONS_00046739,3,A4075,26048392,Salt,True,L0119,True,True,Salt
+L0120,Medicago truncatula,TCONS_00100258,4,A4096,26048392,Osmotic stress,True,L0120,True,True,Osmotic stress
+L0120,Medicago truncatula,TCONS_00100258,5,A4097,26048392,Salt,True,L0120,True,True,Salt
+L0121,Medicago truncatula,TCONS_00118328,6,A4102,26048392,Osmotic stress,True,L0121,True,True,Osmotic stress
+L0121,Medicago truncatula,TCONS_00118328,7,A4103,26048392,Salt,True,L0121,True,True,Salt
+L0122,Oryza sativa,chr01G0100,2,A3795,30005603,Nitrogen-deficiency,True,L0122,True,True,Nitrogen-deficiency
+L0123,Oryza sativa,chr03G0008,3,A3796,30005603,Cold,True,L0123,True,True,Cold
+L0123,Oryza sativa,chr03G0008,4,A3797,30005603,Nitrogen-deficiency,True,L0123,True,True,Nitrogen-deficiency
+L0124,Oryza sativa,chr03G0086,5,A3798,30005603,Nitrogen-deficiency,True,L0124,True,True,Nitrogen-deficiency
+L0125,Oryza sativa,Chr04G0017,6,A3799;A3800,30005603,Nitrogen-deficiency,True,L0125,True,True,Nitrogen-deficiency
+L0125,Oryza sativa,Chr04G0017,7,A3799;A3800,30005603,Nitrogen-deficiency,True,L0125,True,True,Nitrogen-deficiency
+L0125,Oryza sativa,chr04G0017,8,A3801,30005603,Phosphate-deficiency,True,L0125,True,True,Phosphate-deficiency
+L0126,Oryza sativa,chr04G0169,9,A3802,30005603,Nitrogen-deficiency,True,L0126,True,True,Nitrogen-deficiency
+L0127,Oryza sativa,chr07G0166,10,A3803,30005603,Nitrogen-deficiency,True,L0127,True,True,Nitrogen-deficiency
+L0127,Oryza sativa,chr07G0166,11,A3804,30005603,Phosphate-deficiency,True,L0127,True,True,Phosphate-deficiency
+L0128,Oryza sativa,chr11G0185,12,A3805,30005603,Nitrogen-deficiency,True,L0128,True,True,Nitrogen-deficiency
+L0129,Oryza sativa,LDMAR,14,A3815,23024213,Photoperiod,True,L0129,True,True,Photoperiod
+L0130,Oryza sativa,PMS1T,15,A3978,27965387,Photoperiod,True,L0130,True,True,Photoperiod
+L0131,Oryza sativa,RICEG_050237,16,A4022,29265542,Salt,True,L0131,True,True,Salt
+L0132,Oryza sativa,RICEG_065111,17,A4023,29265542,Drought,True,L0132,True,True,Drought
+L0133,Oryza sativa,XLOC_001126,18,A4134,26734039,Cadmium,True,L0133,True,True,Cadmium
+L0134,Oryza sativa,XLOC_011965,19,A4137,26734039,Cadmium,True,L0134,True,True,Cadmium
+L0135,Oryza sativa,XLOC_029597,20,A4140,26734039,Cadmium,True,L0135,True,True,Cadmium
+L0136,Oryza sativa,XLOC_033045,21,A4142;A4143,29902991,Cadmium,True,L0136,True,True,Cadmium
+L0136,Oryza sativa,XLOC_033045,22,A4142;A4143,29902991,Cadmium,True,L0136,True,True,Cadmium
+L0137,Oryza sativa,XLOC_048220,23,A4148,26734039,Cadmium,True,L0137,True,True,Cadmium
+L0138,Oryza sativa,cis-NATPHO1;2,13,A3806,24096344,Phosphate-deficiency,True,L0138,True,True,Phosphate-deficiency
+L0139,Populus trichocarpa,lincRNA1039,2,A3818,24948679,Cold,True,L0139,True,True,Cold
+L0139,Populus trichocarpa,lincRNA1039,3,A3819,24948679,Drought,True,L0139,True,True,Drought
+L0139,Populus trichocarpa,lincrna1039,4,A3820,24948679,Drought,True,L0139,True,True,Drought
+L0140,Populus trichocarpa,lincRNA1085,5,A3823,24948679,Drought,True,L0140,True,True,Drought
+L0140,Populus trichocarpa,lincrna1085,6,A3824,24948679,Drought,True,L0140,True,True,Drought
+L0141,Populus trichocarpa,lincRNA1128,7,A3825,24948679,Cold,True,L0141,True,True,Cold
+L0142,Populus trichocarpa,lincRNA1129,8,A3826,24948680,Drought,True,L0142,True,True,Drought
+L0143,Populus trichocarpa,lincRNA1310,9,A3827,24948679,stress treatments,False,L0143,False,False,stress treatments
+L0144,Populus trichocarpa,lincRNA1534,10,A3830,24948679,Drought,True,L0144,True,True,Drought
+L0144,Populus trichocarpa,lincrna1534,11,A3831,24948679,Drought,True,L0144,True,True,Drought
+L0145,Populus trichocarpa,lincRNA1828,12,A3836,24948679,Cold,True,L0145,True,True,Cold
+L0145,Populus trichocarpa,lincRNA1828,13,A3837,24948679,Drought,True,L0145,True,True,Drought
+L0146,Populus trichocarpa,lincRNA20,14,A3839,24948679,Cold,True,L0146,True,True,Cold
+L0146,Populus trichocarpa,lincRNA20,15,A3840,24948679,Drought,True,L0146,True,True,Drought
+L0147,Populus trichocarpa,lincRNA2085,16,A3842,24948679,Drought,True,L0147,True,True,Drought
+L0147,Populus trichocarpa,lincrna2085,17,A3843,24948679,Drought,True,L0147,True,True,Drought
+L0148,Populus trichocarpa,lincRNA2131,18,A3844,24948679,Drought,True,L0148,True,True,Drought
+L0148,Populus trichocarpa,lincrna2131,19,A3845,24948679,Drought,True,L0148,True,True,Drought
+L0149,Populus trichocarpa,lincRNA2198,20,A3846,24948679,Drought,True,L0149,True,True,Drought
+L0149,Populus trichocarpa,lincrna2198,21,A3847,24948679,Drought,True,L0149,True,True,Drought
+L0150,Populus trichocarpa,lincRNA262,22,A3849,24948679,stress treatments,False,L0150,False,False,stress treatments
+L0151,Populus trichocarpa,lincRNA2623,23,A3850,24948679,stress treatments,False,L0151,False,False,stress treatments
+L0152,Populus trichocarpa,lincRNA2752,24,A3851,24948679,Drought,True,L0152,True,True,Drought
+L0153,Populus trichocarpa,lincRNA2962,25,A3855,24948679,Drought,True,L0153,True,True,Drought
+L0153,Populus trichocarpa,lincrna2962,26,A3856,24948679,Drought,True,L0153,True,True,Drought
+L0154,Populus trichocarpa,lincRNA3241,27,A3857,24948679,Drought,True,L0154,True,True,Drought
+L0154,Populus trichocarpa,lincrna3241,28,A3858,24948679,Drought,True,L0154,True,True,Drought
+L0155,Triticum aestivum,TahlnRNA27,2,A4042,21473757,Heat,True,L0155,True,True,Heat
+L0156,Triticum aestivum,TalnRNA5,3,A4047,21473757,Heat,True,L0156,True,True,Heat
+L0157,Zea mays,GRMZM2G420571_T01,2,A3812,24892290,Drought,True,L0157,True,True,Drought
+L0158,Zea mays,MSTRG.6838.1,3,A3966,30781862,Drought,True,L0158,True,True,Drought
+L0159,Zea mays,TCONS_00054544,4,A4078,24892290,Drought,True,L0159,True,True,Drought
+L0160,Zea mays,Zm-18,5,A4166,30286715,Drought,True,,False,False,Drought
+L0160,Zea mays,Zm-18,6,A4167,30286715,Salt,True,,False,False,Salt
+L0161,Zea mays,Zm-21,7,A4168,30286715,Drought,True,,False,False,Drought
+L0162,Zea mays,Zm-3,8,A4169,30286715,Drought,True,,False,False,Drought
+L0162,Zea mays,Zm-3,9,A4170,30286715,Salt,True,,False,False,Salt
+L0163,Zea mays,Zm-48,10,A4171,30286715,Salt,True,,False,False,Salt
+L0164,Zea mays,Zm-73,11,A4172,30286715,Drought,True,,False,False,Drought
+L0164,Zea mays,Zm-73,12,A4173,30286715,Salt,True,,False,False,Salt
+L0165,Zea mays,Zm-8,13,A4174,30286715,Drought,True,,False,False,Drought
+L0165,Zea mays,Zm-8,14,A4175,30286715,Salt,True,,False,False,Salt
+L0166,Zea mays,Zm-81,15,A4176,30286715,Salt,True,,False,False,Salt
+M0001,Arabidopsis thaliana,ath-miR156f,157,A3377,30783808,Brassinosteroid,True,M0001,True,True,Brassinosteroid
+M0002,Arabidopsis thaliana,ath-miR156g,35,A269,19815687,Hypoxic stress,True,M0002,True,True,Hypoxic stress
+M0002,Arabidopsis thaliana,ath-miR156g,54,A317,20110261,Cold,True,M0002,True,True,Cold
+M0003,Arabidopsis thaliana,ath-miR156h,81,A828,22499183,Ozone,True,M0003,True,True,Ozone
+M0003,Arabidopsis thaliana,ath-miR156h,115,A1286,24769482,Heat,True,M0003,True,True,Heat
+M0004,Arabidopsis thaliana,ath-miR157a,25,A198,19252924,Cold,True,M0004,True,True,Cold
+M0005,Arabidopsis thaliana,ath-miR157d,36,A270,19815687,Hypoxic stress,True,M0005,True,True,Hypoxic stress
+M0006,Arabidopsis thaliana,ath-miR158a,37,A271,19815687,Hypoxic stress,True,M0006,True,True,Hypoxic stress
+M0006,Arabidopsis thaliana,ath-miR158a,94,A934,22962679,Ferrum deficiency,True,M0006,True,True,Ferrum deficiency
+M0007,Arabidopsis thaliana,ath-miR159a,53,A316,20097571,Ferrum deficiency,True,M0007,True,True,Ferrum deficiency
+M0007,Arabidopsis thaliana,ath-miR159a,68,A410,20573268,Hypoxic stress,True,M0007,True,True,Hypoxic stress
+M0007,Arabidopsis thaliana,ath-miR159a,82,A829,22499183,Ozone,True,M0007,True,True,Ozone
+M0007,Arabidopsis thaliana,ath-miR159a,108,A1108,23814278,Abscisic acid,True,M0007,True,True,Abscisic acid
+M0008,Arabidopsis thaliana,ath-miR160b,127,A2273,27232729,SO2,True,M0008,True,True,SO2
+M0009,Arabidopsis thaliana,ath-miR161,88,A928,22938544,Drought,True,M0009,True,True,Drought
+M0010,Arabidopsis thaliana,ath-miR162a,26,A199,19252924,Cold,True,M0010,True,True,Cold
+M0011,Arabidopsis thaliana,ath-miR163,63,A383,20487378,Phosphate-deficiency,True,M0011,True,True,Phosphate-deficiency
+M0011,Arabidopsis thaliana,ath-miR163,95,A935,22962679,Ferrum deficiency,True,M0011,True,True,Ferrum deficiency
+M0011,Arabidopsis thaliana,ath-miR163,133,A2399,27385819,Salt,True,M0011,True,True,Salt
+M0011,Arabidopsis thaliana,ath-miR163,150,A3041,29196849,Methyl jasmonate,True,M0011,True,True,Methyl jasmonate
+M0011,Arabidopsis thaliana,ath-miR163,151,A3042,29196849,Salicylic acid,True,M0011,True,True,Salicylic acid
+M0012,Arabidopsis thaliana,ath-miR163a,27,A200,19252924,Cold,True,,True,False,Cold
+M0012,Arabidopsis thaliana,ath-miR163a,55,A318,20110261,Cold,True,,True,False,Cold
+M0013,Arabidopsis thaliana,ath-miR164,16,A134,18471443,Cold,True,M0013,True,True,Cold
+M0013,Arabidopsis thaliana,ath-miR164,106,A1043,23264558,Drought,True,M0013,True,True,Drought
+M0013,Arabidopsis thaliana,ath-miR164,111,A1195,24413694,Auxin,True,M0013,True,True,Auxin
+M0014,Arabidopsis thaliana,ath-miR164a,135,A2439,27525891,Gamma-irradiated,True,M0014,True,True,Gamma-irradiated
+M0015,Arabidopsis thaliana,ath-miR164b,19,A179,18997003,Salt,True,M0015,True,True,Salt
+M0016,Arabidopsis thaliana,ath-miR165a,83,A830,22499183,Ozone,True,M0016,True,True,Ozone
+M0017,Arabidopsis thaliana,ath-miR166a,20,A180,18997003,Salt,True,M0017,True,True,Salt
+M0017,Arabidopsis thaliana,ath-miR166a,84,A831,22499183,Ozone,True,M0017,True,True,Ozone
+M0018,Arabidopsis thaliana,ath-miR166b,21,A181,18997003,Salt,True,M0018,True,True,Salt
+M0019,Arabidopsis thaliana,ath-miR166f,28,A201,19252924,Cold,True,M0019,True,True,Cold
+M0020,Arabidopsis thaliana,ath-miR167a,85,A832,22499183,Ozone,True,M0020,True,True,Ozone
+M0020,Arabidopsis thaliana,ath-miR167a,92,A932,22960911,Osmotic stress,True,M0020,True,True,Osmotic stress
+M0020,Arabidopsis thaliana,ath-miR167a,158,A3379,30783808,Brassinosteroid,True,M0020,True,True,Brassinosteroid
+M0021,Arabidopsis thaliana,ath-miR167b,93,A933,22960911,Osmotic stress,True,M0021,True,True,Osmotic stress
+M0022,Arabidopsis thaliana,ath-miR167d,29,A202,19252924,Cold,True,M0022,True,True,Cold
+M0023,Arabidopsis thaliana,ath-miR168a,89,A929,22938544,Drought,True,M0023,True,True,Drought
+M0024,Arabidopsis thaliana,ath-miR168b,90,A930,22938544,Drought,True,M0024,True,True,Drought
+M0025,Arabidopsis thaliana,ath-miR169a,109,A1113,23814278,Abscisic acid,True,M0025,True,True,Abscisic acid
+M0025,Arabidopsis thaliana,ath-miR169a,110,A1114,23814278,Drought,True,M0025,True,True,Drought
+M0025,Arabidopsis thaliana,ath-miR169a,152,A3063,29270188,Cold,True,M0025,True,True,Cold
+M0025,Arabidopsis thaliana,ath-miR169a,159,A3380,30783808,Brassinosteroid,True,M0025,True,True,Brassinosteroid
+M0026,Arabidopsis thaliana,ath-miR169b ,51,A313;A315,20097571,Ferrum deficiency,True,M0026,True,True,Ferrum deficiency
+M0026,Arabidopsis thaliana,ath-miR169b,52,A313;A315,20097571,Ferrum deficiency,True,M0026,True,True,Ferrum deficiency
+M0026,Arabidopsis thaliana,ath-miR169b,56,A319,20110261,Cold,True,M0026,True,True,Cold
+M0027,Arabidopsis thaliana,ath-miR169c ,50,A312,20097571,Ferrum deficiency,True,M0027,True,True,Ferrum deficiency
+M0028,Arabidopsis thaliana,ath-miR169d,136,A2440,27525891,Gamma-irradiated,True,M0028,True,True,Gamma-irradiated
+M0028,Arabidopsis thaliana,ath-miR169d,153,A3064,29270188,Cold,True,M0028,True,True,Cold
+M0029,Arabidopsis thaliana,ath-miR169h,137,A2441,27525891,Gamma-irradiated,True,M0029,True,True,Gamma-irradiated
+M0030,Arabidopsis thaliana,ath-miR169j,107,A1045,23264558,Drought,True,M0030,True,True,Drought
+M0031,Arabidopsis thaliana,ath-miR169k,154,A3065,29270188,Cold,True,M0031,True,True,Cold
+M0032,Arabidopsis thaliana,ath-miR169l,155,A3066,29270188,Cold,True,M0032,True,True,Cold
+M0033,Arabidopsis thaliana,ath-miR169m,156,A3067,29270188,Cold,True,M0033,True,True,Cold
+M0034,Arabidopsis thaliana,ath-miR171a,91,A931,22938544,Drought,True,M0034,True,True,Drought
+M0035,Arabidopsis thaliana,ath-miR171c,128,A2274,27232729,SO2,True,,True,False,SO2
+M0036,Arabidopsis thaliana,ath-miR172a,38,A272,19815687,Hypoxic stress,True,M0036,True,True,Hypoxic stress
+M0036,Arabidopsis thaliana,ath-miR172a,57,A320,20110261,Cold,True,M0036,True,True,Cold
+M0037,Arabidopsis thaliana,ath-miR172b,39,A273,19815687,Hypoxic stress,True,,True,False,Hypoxic stress
+M0037,Arabidopsis thaliana,ath-miR172b,138,A2442,27525891,Gamma-irradiated,True,,True,False,Gamma-irradiated
+M0038,Arabidopsis thaliana,ath-miR172c,49,A311,20097571,Ferrum deficiency,True,M0038,True,True,Ferrum deficiency
+M0039,Arabidopsis thaliana,ath-miR172d,48,A310,20097571,Ferrum deficiency,True,M0039,True,True,Ferrum deficiency
+M0040,Arabidopsis thaliana,ath-miR173,47,A309,20097571,Ferrum deficiency,True,M0040,True,True,Ferrum deficiency
+M0041,Arabidopsis thaliana,ath-miR319a,129,A2275,27232729,SO2,True,M0041,True,True,SO2
+M0042,Arabidopsis thaliana,ath-miR319b,30,A203,19252924,Cold,True,M0042,True,True,Cold
+M0043,Arabidopsis thaliana,ath-miR319c,3,A6,15258262,Abscisic acid,True,M0043,True,True,Abscisic acid
+M0043,Arabidopsis thaliana,ath-miR319c,4,A7,15258262,Cold,True,M0043,True,True,Cold
+M0043,Arabidopsis thaliana,ath-miR319c,5,A8,15258262,Drought,True,M0043,True,True,Drought
+M0043,Arabidopsis thaliana,ath-miR319c,6,A9,15258262,Salt,True,M0043,True,True,Salt
+M0044,Arabidopsis thaliana,ath-miR390a,86,A833,22499183,Ozone,True,M0044,True,True,Ozone
+M0045,Arabidopsis thaliana,ath-miR391,64,A384,20487378,Phosphate-deficiency,True,M0045,True,True,Phosphate-deficiency
+M0045,Arabidopsis thaliana,ath-miR391,116,A1287,24769482,Heat,True,M0045,True,True,Heat
+M0046,Arabidopsis thaliana,ath-miR391a,40,A274,19815687,Hypoxic stress,True,,True,False,Hypoxic stress
+M0047,Arabidopsis thaliana,ath-miR393a,130,A2276,27232729,SO2,True,M0047,True,True,SO2
+M0047,Arabidopsis thaliana,ath-miR393a,160,A3381,30783808,Brassinosteroid,True,M0047,True,True,Brassinosteroid
+M0047,Arabidopsis thaliana,ath-miR393a,161,A3431,31021701,Salt,True,M0047,True,True,Salt
+M0048,Arabidopsis thaliana,ath-miR393b,31,A204,19252924,Cold,True,M0048,True,True,Cold
+M0048,Arabidopsis thaliana,ath-miR393b,79,A702,22042293,Auxin,True,M0048,True,True,Auxin
+M0048,Arabidopsis thaliana,ath-miR393b,162,A3432,31021701,Salt,True,M0048,True,True,Salt
+M0049,Arabidopsis thaliana,ath-miR394a,46,A308,20097571,Ferrum deficiency,True,M0049,True,True,Ferrum deficiency
+M0049,Arabidopsis thaliana,ath-miR394a,96,A942,23000164,Drought,True,M0049,True,True,Drought
+M0049,Arabidopsis thaliana,ath-miR394a,131,A2277,27232729,SO2,True,M0049,True,True,SO2
+M0050,Arabidopsis thaliana,ath-miR394b,32,A205,19252924,Cold,True,M0050,True,True,Cold
+M0050,Arabidopsis thaliana,ath-miR394b,45,A307,20097571,Ferrum deficiency,True,M0050,True,True,Ferrum deficiency
+M0051,Arabidopsis thaliana,ath-miR395,2,A3,15200956,Sulphur-deficiency,True,,True,False,Sulphur-deficiency
+M0051,Arabidopsis thaliana,ath-miR395,8,A44,17263777,Sulphur-deficiency,True,,True,False,Sulphur-deficiency
+M0051,Arabidopsis thaliana,ath-miR395,18,A171,18801012,Sulphur-deficiency,True,,True,False,Sulphur-deficiency
+M0051,Arabidopsis thaliana,ath-miR395,42,A282,19854858,Phosphate-deficiency,True,,True,False,Phosphate-deficiency
+M0051,Arabidopsis thaliana,ath-miR395,60,A353,20374528,Sulphur-deficiency,True,,True,False,Sulphur-deficiency
+M0051,Arabidopsis thaliana,ath-miR395,77,A566,21401744,Sulphur-deficiency,True,,True,False,Sulphur-deficiency
+M0051,Arabidopsis thaliana,ath-miR395,98,A970,23155433,Nitrogen-deficiency,True,,True,False,Nitrogen-deficiency
+M0051,Arabidopsis thaliana,ath-miR395,112,A1201,24413694,Sulphur-deficiency,True,,True,False,Sulphur-deficiency
+M0051,Arabidopsis thaliana,ath-miR395,113,A1219,24554839,Drought,True,,True,False,Drought
+M0051,Arabidopsis thaliana,ath-miR395,143,A2891,28819808,SO2,True,,True,False,SO2
+M0051,Arabidopsis thaliana,ath-miR395,163,B6,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12114,Sulphur-deficiency,True,,True,False,Sulphur-deficiency
+M0052,Arabidopsis thaliana,ath-miR395a,144,A2892,28819808,SO2,True,M0052,True,True,SO2
+M0053,Arabidopsis thaliana,ath-miR395b,145,A2893,28819808,SO2,True,M0053,True,True,SO2
+M0054,Arabidopsis thaliana,ath-miR395c,73,A506,20839006,Drought,True,M0054,True,True,Drought
+M0054,Arabidopsis thaliana,ath-miR395c,74,A507,20839006,Salt,True,M0054,True,True,Salt
+M0054,Arabidopsis thaliana,ath-miR395c,146,A2894,28819808,SO2,True,M0054,True,True,SO2
+M0055,Arabidopsis thaliana,ath-miR395d,147,A2895,28819808,SO2,True,M0055,True,True,SO2
+M0056,Arabidopsis thaliana,ath-miR395e,75,A508,20839006,Drought,True,M0056,True,True,Drought
+M0056,Arabidopsis thaliana,ath-miR395e,76,A509,20839006,Salt,True,M0056,True,True,Salt
+M0056,Arabidopsis thaliana,ath-miR395e,148,A2896,28819808,SO2,True,M0056,True,True,SO2
+M0057,Arabidopsis thaliana,ath-miR395f,149,A2897,28819808,SO2,True,M0057,True,True,SO2
+M0058,Arabidopsis thaliana,ath-miR398a,22,A187,19122104,Copper(Cu),True,M0058,True,True,Copper(Cu)
+M0058,Arabidopsis thaliana,ath-miR398a,61,A365,20400527,Copper(Cu),True,M0058,True,True,Copper(Cu)
+M0058,Arabidopsis thaliana,ath-miR398a,69,A502,20828869,Cadmium,True,M0058,True,True,Cadmium
+M0058,Arabidopsis thaliana,ath-miR398a,70,A503,20828869,Copper(Cu),True,M0058,True,True,Copper(Cu)
+M0058,Arabidopsis thaliana,ath-miR398a,87,A834,22499183,Ozone,True,M0058,True,True,Ozone
+M0058,Arabidopsis thaliana,ath-miR398a,164,B7,https://link.springer.com/chapter/10.1007/978-1-4020-6709-9_292,Copper(Cu),True,M0058,True,True,Copper(Cu)
+M0059,Arabidopsis thaliana,ath-miR398b,23,A188,19122104,Copper(Cu),True,M0059,True,True,Copper(Cu)
+M0059,Arabidopsis thaliana,ath-miR398b,58,A321,20110261,Cold,True,M0059,True,True,Cold
+M0059,Arabidopsis thaliana,ath-miR398b,71,A504,20828869,Cadmium,True,M0059,True,True,Cadmium
+M0059,Arabidopsis thaliana,ath-miR398b,72,A505,20828869,Copper(Cu),True,M0059,True,True,Copper(Cu)
+M0059,Arabidopsis thaliana,ath-miR398b,165,B8,https://link.springer.com/chapter/10.1007/978-1-4020-6709-9_292,Copper(Cu),True,M0059,True,True,Copper(Cu)
+M0060,Arabidopsis thaliana,ath-miR398c,24,A189,19122104,Copper(Cu),True,M0060,True,True,Copper(Cu)
+M0060,Arabidopsis thaliana,ath-miR398c,166,B9,https://link.springer.com/chapter/10.1007/978-1-4020-6709-9_292,Copper(Cu),True,M0060,True,True,Copper(Cu)
+M0061,Arabidopsis thaliana,ath-miR399a,59,A322,20110261,Cold,True,M0061,True,True,Cold
+M0061,Arabidopsis thaliana,ath-miR399a,169,B15,https://www.sciencedirect.com/science/article/pii/S0098847214001373,Phosphate-deficiency,True,M0061,True,True,Phosphate-deficiency
+M0062,Arabidopsis thaliana,ath-miR399b,78,A588,21533549,Cold,True,M0062,True,True,Cold
+M0063,Arabidopsis thaliana,ath-miR399d,65,A385,20487378,Phosphate-deficiency,True,M0063,True,True,Phosphate-deficiency
+M0063,Arabidopsis thaliana,ath-miR399d,141,A2712,28322489,Phosphate-deficiency,True,M0063,True,True,Phosphate-deficiency
+M0064,Arabidopsis thaliana,ath-miR399f,7,A35,16303564,Phosphate-deficiency,True,M0064,True,True,Phosphate-deficiency
+M0064,Arabidopsis thaliana,ath-miR399f,97,A968,23154535,Phosphate-deficiency,True,M0064,True,True,Phosphate-deficiency
+M0064,Arabidopsis thaliana,ath-miR399f,125,A2045,26674968,Salt,True,M0064,True,True,Salt
+M0065,Arabidopsis thaliana,ath-miR402,17,A145,18471443,Cold,True,M0065,True,True,Cold
+M0065,Arabidopsis thaliana,ath-miR402,62,A381,20460498,Salt,True,M0065,True,True,Salt
+M0066,Arabidopsis thaliana,ath-miR403,139,A2443,27525891,Gamma-irradiated,True,,True,False,Gamma-irradiated
+M0067,Arabidopsis thaliana,ath-miR408,13,A77,18356539,Cold,True,M0067,True,True,Cold
+M0067,Arabidopsis thaliana,ath-miR408,14,A130,18408011,Copper(Cu),True,M0067,True,True,Copper(Cu)
+M0067,Arabidopsis thaliana,ath-miR408,80,A808,22404833,Sucrose,True,M0067,True,True,Sucrose
+M0067,Arabidopsis thaliana,ath-miR408,114,A1223,24554839,Drought,True,M0067,True,True,Drought
+M0067,Arabidopsis thaliana,ath-miR408,118,A1630,25848807,Lipopolysaccharide,True,M0067,True,True,Lipopolysaccharide
+M0067,Arabidopsis thaliana,ath-miR408,119,A1899,26312768,Copper(Cu),True,M0067,True,True,Copper(Cu)
+M0067,Arabidopsis thaliana,ath-miR408,120,A1900,26312768,Cold,True,M0067,True,True,Cold
+M0067,Arabidopsis thaliana,ath-miR408,121,A1901,26312768,Salt,True,M0067,True,True,Salt
+M0067,Arabidopsis thaliana,ath-miR408,122,A1902,26312768,Oxidative stress,True,M0067,True,True,Oxidative stress
+M0067,Arabidopsis thaliana,ath-miR408,123,A1903,26312768,Osmotic stress,True,M0067,True,True,Osmotic stress
+M0067,Arabidopsis thaliana,ath-miR408,124,A1904,26312768,Drought,True,M0067,True,True,Drought
+M0068,Arabidopsis thaliana,ath-miR417,9,A50,17845858,Abscisic acid,True,M0068,True,True,Abscisic acid
+M0068,Arabidopsis thaliana,ath-miR417,10,A51,17845858,Cold,True,M0068,True,True,Cold
+M0068,Arabidopsis thaliana,ath-miR417,11,A52,17845858,Drought,True,M0068,True,True,Drought
+M0068,Arabidopsis thaliana,ath-miR417,12,A53,17845858,Salt,True,M0068,True,True,Salt
+M0069,Arabidopsis thaliana,ath-miR5640,167,B11,https://www.sciencedirect.com/science/article/pii/S0098847214001373,Nitrate,True,M0069,True,True,Nitrate
+M0070,Arabidopsis thaliana,ath-miR775,41,A275,19815687,Hypoxic stress,True,M0070,True,True,Hypoxic stress
+M0071,Arabidopsis thaliana,ath-miR778,33,A222,19465578,Phosphate-deficiency,True,M0071,True,True,Phosphate-deficiency
+M0071,Arabidopsis thaliana,ath-miR778,43,A285,19854858,Phosphate-deficiency,True,M0071,True,True,Phosphate-deficiency
+M0071,Arabidopsis thaliana,ath-miR778,142,A2713,28322489,Phosphate-deficiency,True,M0071,True,True,Phosphate-deficiency
+M0072,Arabidopsis thaliana,ath-miR826,99,A972,23155433,Nitrogen-deficiency,True,M0072,True,True,Nitrogen-deficiency
+M0072,Arabidopsis thaliana,ath-miR826,168,B13,https://www.sciencedirect.com/science/article/pii/S0098847214001373,Nitrogen-deficiency,True,M0072,True,True,Nitrogen-deficiency
+M0073,Arabidopsis thaliana,ath-miR827,34,A223,19465578,Phosphate-deficiency,True,M0073,True,True,Phosphate-deficiency
+M0073,Arabidopsis thaliana,ath-miR827,44,A286,19854858,Phosphate-deficiency,True,M0073,True,True,Phosphate-deficiency
+M0073,Arabidopsis thaliana,ath-miR827,66,A386,20487378,Phosphate-deficiency,True,M0073,True,True,Phosphate-deficiency
+M0073,Arabidopsis thaliana,ath-miR827,100,A973,23155433,Nitrogen-deficiency,True,M0073,True,True,Nitrogen-deficiency
+M0073,Arabidopsis thaliana,ath-miR827,140,A2444,27525891,Gamma-irradiated,True,M0073,True,True,Gamma-irradiated
+M0074,Arabidopsis thaliana,ath-miR828,134,A2402,27385819,Salt,True,M0074,True,True,Salt
+M0075,Arabidopsis thaliana,ath-miR831,117,A1288,24769482,Heat,True,,True,False,Heat
+M0076,Arabidopsis thaliana,ath-miR839,101,A974,23155433,Nitrogen-deficiency,True,M0076,True,True,Nitrogen-deficiency
+M0077,Arabidopsis thaliana,ath-miR843,132,A2279,27232729,SO2,True,M0077,True,True,SO2
+M0078,Arabidopsis thaliana,ath-miR846,102,A975,23155433,Nitrogen-deficiency,True,M0078,True,True,Nitrogen-deficiency
+M0079,Arabidopsis thaliana,ath-miR850,103,A976,23155433,Nitrogen-deficiency,True,M0079,True,True,Nitrogen-deficiency
+M0080,Arabidopsis thaliana,ath-miR854a,126,A2192,27037862,Heat,True,M0080,True,True,Heat
+M0081,Arabidopsis thaliana,ath-miR857,15,A131,18408011,Copper(Cu),True,M0081,True,True,Copper(Cu)
+M0081,Arabidopsis thaliana,ath-miR857,104,A977,23155433,Nitrogen-deficiency,True,M0081,True,True,Nitrogen-deficiency
+M0082,Arabidopsis thaliana,ath-miR863,105,A978,23155433,Nitrogen-deficiency,True,M0082,True,True,Nitrogen-deficiency
+M0083,Arabidopsis thaliana,ath-miR866,67,A387,20487378,Phosphate-deficiency,True,M0083,True,True,Phosphate-deficiency
+M0084,Gossypium hirsutum,ghr-miR156a,21,A3185,29925319,Salt,True,M0084,True,True,Salt
+M0085,Gossypium hirsutum,ghr-miR160b,2,A1295,25371507,Drought,True,,True,False,Drought
+M0085,Gossypium hirsutum,ghr-miR160b,3,A1296,25371507,Salt,True,,True,False,Salt
+M0086,Gossypium hirsutum,ghr-miR166b,4,A1301,25371507,Drought,True,M0086,True,True,Drought
+M0086,Gossypium hirsutum,ghr-miR166b,5,A1302,25371507,Salt,True,M0086,True,True,Salt
+M0087,Gossypium hirsutum,ghr-miR167a,6,A1319,25371507,Drought,True,M0087,True,True,Drought
+M0087,Gossypium hirsutum,ghr-miR167a,7,A1320,25371507,Salt,True,M0087,True,True,Salt
+M0088,Gossypium hirsutum,ghr-miR169a,8,A1321,25371507,Drought,True,M0088,True,True,Drought
+M0088,Gossypium hirsutum,ghr-miR169a,9,A1322,25371507,Salt,True,M0088,True,True,Salt
+M0089,Gossypium hirsutum,ghr-miR169b,10,A1323,25371507,Drought,True,M0089,True,True,Drought
+M0089,Gossypium hirsutum,ghr-miR169b,11,A1324,25371507,Salt,True,M0089,True,True,Salt
+M0090,Gossypium hirsutum,ghr-miR390a,18,A3055,29206160,Salt,True,M0090,True,True,Salt
+M0091,Gossypium hirsutum,ghr-miR393-3p,17,A2834,28635129,Heat,True,,True,False,Heat
+M0092,Gossypium hirsutum,ghr-miR394a,12,A1345,25371507,Drought,True,M0092,True,True,Drought
+M0092,Gossypium hirsutum,ghr-miR394a,13,A1346,25371507,Salt,True,M0092,True,True,Salt
+M0092,Gossypium hirsutum,ghr-miR394a,22,A3186,29925319,Salt,True,M0092,True,True,Salt
+M0093,Gossypium hirsutum,ghr-miR394b,14,A1347,25371507,Drought,True,M0093,True,True,Drought
+M0093,Gossypium hirsutum,ghr-miR394b,15,A1348,25371507,Salt,True,M0093,True,True,Salt
+M0093,Gossypium hirsutum,ghr-miR394b,23,A3187,29925319,Salt,True,M0093,True,True,Salt
+M0094,Gossypium hirsutum,ghr-miR396a-3p-3,16,A2532,27752116,Heat,True,,True,False,Heat
+M0095,Gossypium hirsutum,ghr-miR482,19,A3057,29206160,Salt,True,,True,False,Salt
+M0096,Gossypium hirsutum,ghr-miR482a,24,A3188,29925319,Salt,True,M0096,True,True,Salt
+M0097,Gossypium hirsutum,ghr-miR7505,20,A3058,29206160,Salt,True,M0097,True,True,Salt
+M0097,Gossypium hirsutum,ghr-miR7505,25,A3189,29925319,Salt,True,M0097,True,True,Salt
+M0098,Hordeum vulgare,hvu-miR1436,7,A2201,27037862,Heat,True,M0098,True,True,Heat
+M0099,Hordeum vulgare,hvu-miR156a,2,A468,20676715,Drought,True,M0099,True,True,Drought
+M0100,Hordeum vulgare,hvu-miR159a,5,A1526,25623724,Dehydration,True,M0100,True,True,Dehydration
+M0100,Hordeum vulgare,hvu-miR159a,15,A3191,29947287,High light,True,M0100,True,True,High light
+M0101,Hordeum vulgare,hvu-miR159b-3p,16,A3192,29947287,High light,True,,True,False,High light
+M0102,Hordeum vulgare,hvu-miR166,3,A469,20676715,Drought,True,M0102,True,True,Drought
+M0103,Hordeum vulgare,hvu-miR166a,17,A3194,29947287,High light,True,M0102,True,True,High light
+M0104,Hordeum vulgare,hvu-miR166b,8,A2216,27155357,Drought,True,M0104,True,True,Drought
+M0105,Hordeum vulgare,hvu-miR166c,9,A2217,27155357,Drought,True,M0105,True,True,Drought
+M0106,Hordeum vulgare,hvu-miR168-5p,18,A3195,29947287,High light,True,M0106,True,True,High light
+M0107,Hordeum vulgare,hvu-miR169,6,A1925,26372557,Salt,True,M0107,True,True,Salt
+M0108,Hordeum vulgare,hvu-miR171,4,A470,20676715,Drought,True,,True,False,Drought
+M0108,Hordeum vulgare,hvu-miR171,10,A2219,27155357,Drought,True,,True,False,Drought
+M0109,Hordeum vulgare,hvu-miR444b,11,A2221,27155357,Drought,True,M0109,True,True,Drought
+M0110,Hordeum vulgare,osa-miR1432,12,A2224,27155357,Drought,True,,True,False,Drought
+M0111,Hordeum vulgare,osa-miR169n,13,A2225,27155357,Drought,True,,True,False,Drought
+M0112,Hordeum vulgare,osa-miR393a,14,A2226,27155357,Drought,True,,True,False,Drought
+M0113,Medicago truncatula,mtr-miR1507,54,A691,21909758,Aluminum excess,True,M0113,True,True,Aluminum excess
+M0114,Medicago truncatula,mtr-miR1510a,45,A679,21762498,Drought,True,M0114,True,True,Drought
+M0115,Medicago truncatula,mtr-miR1510a-5p,59,A3301,30562933,Alkalinity,True,M0115,True,True,Alkalinity
+M0115,Medicago truncatula,mtr-miR1510a-5p,60,A3302,30562933,Salt,True,M0115,True,True,Salt
+M0116,Medicago truncatula,mtr-miR156a,61,A3303,30562933,Alkalinity,True,M0116,True,True,Alkalinity
+M0116,Medicago truncatula,mtr-miR156a,62,A3304,30562933,Salt,True,M0116,True,True,Salt
+M0117,Medicago truncatula,mtr-miR162,14,A590,21569262,Drought,True,M0117,True,True,Drought
+M0118,Medicago truncatula,mtr-miR164a,39,A673,21762498,Drought,True,M0118,True,True,Drought
+M0119,Medicago truncatula,mtr-miR164b,41,A675,21762498,Drought,True,M0119,True,True,Drought
+M0120,Medicago truncatula,mtr-miR164c,42,A676,21762498,Drought,True,M0120,True,True,Drought
+M0121,Medicago truncatula,mtr-miR166,55,A1118,23814278,Drought,True,M0121,True,True,Drought
+M0122,Medicago truncatula,mtr-miR166b,63,A3305,30562933,Salt,True,M0122,True,True,Salt
+M0123,Medicago truncatula,mtr-miR168c-3p,64,A3306,30562933,Alkalinity,True,M0123,True,True,Alkalinity
+M0123,Medicago truncatula,mtr-miR168c-3p,65,A3307,30562933,Salt,True,M0123,True,True,Salt
+M0124,Medicago truncatula,mtr-miR169,56,A1119,23814278,Drought,True,M0124,True,True,Drought
+M0125,Medicago truncatula,mtr-miR169g,46,A680,21762498,Drought,True,M0125,True,True,Drought
+M0126,Medicago truncatula,mtr-miR169j,47,A681,21762498,Drought,True,M0126,True,True,Drought
+M0127,Medicago truncatula,mtr-miR171b,3,A151,18662674,Hg-stress,True,M0127,True,True,Hg-stress
+M0127,Medicago truncatula,mtr-miR171b,5,A158,18662674,Cadmium,True,M0127,True,True,Cadmium
+M0127,Medicago truncatula,mtr-miR171b,7,A165,18662674,Aluminum,True,M0127,True,True,Aluminum
+M0128,Medicago truncatula,mtr-miR171c,36,A670,21762498,Drought,True,M0128,True,True,Drought
+M0129,Medicago truncatula,mtr-miR2088,53,A689,21909758,Aluminum excess,True,M0129,True,True,Aluminum excess
+M0130,Medicago truncatula,mtr-miR2089,32,A666,21762498,Drought,True,M0130,True,True,Drought
+M0130,Medicago truncatula,mtr-miR2089,52,A688,21909758,Aluminum excess,True,M0130,True,True,Aluminum excess
+M0131,Medicago truncatula,mtr-miR2111a,16,A644,21762498,Drought,True,M0131,True,True,Drought
+M0132,Medicago truncatula,mtr-miR2111b,17,A645,21762498,Drought,True,M0132,True,True,Drought
+M0133,Medicago truncatula,mtr-miR2111c,18,A646,21762498,Drought,True,M0133,True,True,Drought
+M0134,Medicago truncatula,mtr-miR2111d,19,A647,21762498,Drought,True,M0134,True,True,Drought
+M0135,Medicago truncatula,mtr-miR2111e,20,A648,21762498,Drought,True,M0135,True,True,Drought
+M0136,Medicago truncatula,mtr-miR2111f,21,A649,21762498,Drought,True,M0136,True,True,Drought
+M0137,Medicago truncatula,mtr-miR2111g,15,A643,21762498,Drought,True,M0137,True,True,Drought
+M0138,Medicago truncatula,mtr-miR2111h,22,A650,21762498,Drought,True,M0138,True,True,Drought
+M0139,Medicago truncatula,mtr-miR2111i,23,A651,21762498,Drought,True,M0139,True,True,Drought
+M0140,Medicago truncatula,mtr-miR2111j,24,A652,21762498,Drought,True,M0140,True,True,Drought
+M0141,Medicago truncatula,mtr-miR2111k,25,A653,21762498,Drought,True,M0141,True,True,Drought
+M0142,Medicago truncatula,mtr-miR2111l,26,A654,21762498,Drought,True,M0142,True,True,Drought
+M0143,Medicago truncatula,mtr-miR2111m,27,A655,21762498,Drought,True,M0143,True,True,Drought
+M0144,Medicago truncatula,mtr-miR2111n,28,A656,21762498,Drought,True,M0144,True,True,Drought
+M0145,Medicago truncatula,mtr-miR2111o,29,A657,21762498,Drought,True,M0145,True,True,Drought
+M0146,Medicago truncatula,mtr-miR2118,33,A667,21762498,Drought,True,M0146,True,True,Drought
+M0146,Medicago truncatula,mtr-miR2118,58,A1139,23975146,Metal toxicity,True,M0146,True,True,Metal toxicity
+M0147,Medicago truncatula,mtr-miR2597,51,A687,21909758,Aluminum excess,True,M0147,True,True,Aluminum excess
+M0148,Medicago truncatula,mtr-miR2668,50,A686,21909758,Aluminum excess,True,M0148,True,True,Aluminum excess
+M0149,Medicago truncatula,mtr-miR319a-3p,66,A3310,30562933,Alkalinity,True,M0149,True,True,Alkalinity
+M0149,Medicago truncatula,mtr-miR319a-3p,67,A3311,30562933,Salt,True,M0149,True,True,Salt
+M0150,Medicago truncatula,mtr-miR319b,4,A157,18662674,Cadmium,True,M0150,True,True,Cadmium
+M0150,Medicago truncatula,mtr-miR319b,6,A164,18662674,Aluminum,True,M0150,True,True,Aluminum
+M0151,Medicago truncatula,mtr-miR390,8,A254,19767456,Salt,True,M0151,True,True,Salt
+M0151,Medicago truncatula,mtr-miR390,9,A257,19767456,Alkalinity,True,M0151,True,True,Alkalinity
+M0151,Medicago truncatula,mtr-miR390 ,49,A684,21909758,Aluminum excess,True,M0151,True,True,Aluminum excess
+M0152,Medicago truncatula,mtr-miR395a,68,A3312,30562933,Alkalinity,True,M0152,True,True,Alkalinity
+M0152,Medicago truncatula,mtr-miR395a,69,A3313,30562933,Salt,True,M0152,True,True,Salt
+M0153,Medicago truncatula,mtr-miR396a,35,A669,21762498,Drought,True,M0153,True,True,Drought
+M0154,Medicago truncatula,mtr-miR398,57,A1120,23814278,Drought,True,,True,False,Drought
+M0155,Medicago truncatula,mtr-miR398a,10,A294,20012085,Drought,True,M0155,True,True,Drought
+M0156,Medicago truncatula,mtr-miR398b,11,A295,20012085,Drought,True,M0156,True,True,Drought
+M0156,Medicago truncatula,mtr-miR398b,37,A671,21762498,Drought,True,M0156,True,True,Drought
+M0156,Medicago truncatula,mtr-miR398b,70,A3314,30562933,Salt,True,M0156,True,True,Salt
+M0157,Medicago truncatula,mtr-miR398c,38,A672,21762498,Drought,True,M0157,True,True,Drought
+M0158,Medicago truncatula,mtr-miR399k,31,A665,21762498,Drought,True,M0158,True,True,Drought
+M0159,Medicago truncatula,mtr-miR408,2,A78,18356539,Drought,True,,True,False,Drought
+M0159,Medicago truncatula,mtr-miR408,12,A296,20012085,Drought,True,,True,False,Drought
+M0159,Medicago truncatula,mtr-miR408,13,A388,20521954,Drought,True,,True,False,Drought
+M0159,Medicago truncatula,mtr-miR408,71,A3315,30562933,Alkalinity,True,,True,False,Alkalinity
+M0159,Medicago truncatula,mtr-miR408,72,A3316,30562933,Salt,True,,True,False,Salt
+M0160,Medicago truncatula,mtr-miR4414a,48,A682,21762498,Drought,True,M0160,True,True,Drought
+M0161,Medicago truncatula,mtr-miR5205d,73,A3317,30562933,Alkalinity,True,M0161,True,True,Alkalinity
+M0161,Medicago truncatula,mtr-miR5205d,74,A3318,30562933,Salt,True,M0161,True,True,Salt
+M0162,Medicago truncatula,mtr-miR5208d,75,A3319,30562933,Salt,True,M0162,True,True,Salt
+M0163,Medicago truncatula,mtr-miR5274b,34,A668,21762498,Drought,True,M0163,True,True,Drought
+M0164,Medicago truncatula,mtr-miR5554a,40,A674,21762498,Drought,True,M0164,True,True,Drought
+M0165,Medicago truncatula,mtr-miR5554b,43,A677,21762498,Drought,True,M0165,True,True,Drought
+M0166,Medicago truncatula,mtr-miR5554c,44,A678,21762498,Drought,True,M0166,True,True,Drought
+M0167,Medicago truncatula,mtr-miR5558,30,A664,21762498,Drought,True,M0167,True,True,Drought
+M0168,Oryza sativa,osa-miR1317,245,A2341,27276090,Drought,True,,True,False,Drought
+M0169,Oryza sativa,osa-miR1318,105,A1000,23227161,Nitrogen-deficiency,True,,True,False,Nitrogen-deficiency
+M0170,Oryza sativa,osa-miR1320,31,A352,20350593,Cold,True,M0170,True,True,Cold
+M0171,Oryza sativa,osa-miR1320-3p,317,A3278,30499385,Low-Energy N+ Ion Irradiation,True,M0171,True,True,Low-Energy N+ Ion Irradiation
+M0172,Oryza sativa,osa-miR1320-5p,318,A3279,30499385,Low-Energy N+ Ion Irradiation,True,M0170,True,True,Low-Energy N+ Ion Irradiation
+M0173,Oryza sativa,osa-miR1425,38,A533,21113019,Ozone,True,M0173,True,True,Ozone
+M0174,Oryza sativa,osa-miR1425-5p,233,A1856,26233894,Abscisic acid,True,M0173,True,True,Abscisic acid
+M0174,Oryza sativa,osa-miR1425-5p,305,A2993,29133823,Drought,True,M0173,True,True,Drought
+M0175,Oryza sativa,osa-miR1429-5p,331,A3373,30738218,Drought,True,M0175,True,True,Drought
+M0176,Oryza sativa,osa-miR1432,57,A565,21362738,Cadmium,True,M0176,True,True,Cadmium
+M0176,Oryza sativa,osa-miR1432,106,A1001,23227161,Nitrogen-deficiency,True,M0176,True,True,Nitrogen-deficiency
+M0177,Oryza sativa,osa-miR1435,30,A351,20350593,Cold,True,M0177,True,True,Cold
+M0178,Oryza sativa,osa-miR1440b,93,A865,22585409,Arsenic,True,M0178,True,True,Arsenic
+M0179,Oryza sativa,osa-miR156a,56,A564,21362738,Cadmium,True,M0179,True,True,Cadmium
+M0179,Oryza sativa,osa-miR156a,325,A3287,30499385,Low-Energy N+ Ion Irradiation,True,M0179,True,True,Low-Energy N+ Ion Irradiation
+M0180,Oryza sativa,osa-miR156b-3p,319,A3280,30499385,Low-Energy N+ Ion Irradiation,True,M0180,True,True,Low-Energy N+ Ion Irradiation
+M0180,Oryza sativa,osa-miR156b-3p,332,A3374,30738218,Drought,True,M0180,True,True,Drought
+M0181,Oryza sativa,osa-miR156c,320,A3281,30499385,Low-Energy N+ Ion Irradiation,True,M0181,True,True,Low-Energy N+ Ion Irradiation
+M0182,Oryza sativa,osa-miR156c-3p,321,A3282,30499385,Low-Energy N+ Ion Irradiation,True,M0182,True,True,Low-Energy N+ Ion Irradiation
+M0183,Oryza sativa,osa-miR156d,264,A2434,27501838,Drought,True,M0183,True,True,Drought
+M0184,Oryza sativa,osa-miR156d-3p,339,B61,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12117,Heat,True,,True,False,Heat
+M0185,Oryza sativa,osa-miR156g-3p,322,A3283,30499385,Low-Energy N+ Ion Irradiation,True,M0185,True,True,Low-Energy N+ Ion Irradiation
+M0186,Oryza sativa,osa-miR156j,86,A855,22537016,Arsenic,True,M0186,True,True,Arsenic
+M0187,Oryza sativa,osa-miR156k,55,A563,21362738,Cadmium,True,M0187,True,True,Cadmium
+M0187,Oryza sativa,osa-miR156k,107,A1002,23227161,Nitrogen-deficiency,True,M0187,True,True,Nitrogen-deficiency
+M0187,Oryza sativa,osa-miR156k,139,A1141,23994683,Cold,True,M0187,True,True,Cold
+M0187,Oryza sativa,osa-miR156k,140,A1142,23994683,Heavy metal,True,M0187,True,True,Heavy metal
+M0187,Oryza sativa,osa-miR156k,326,A3290,30499385,Low-Energy N+ Ion Irradiation,True,M0187,True,True,Low-Energy N+ Ion Irradiation
+M0188,Oryza sativa,osa-miR156l,22,A325,20135324,Aluminum excess,True,M0188,True,True,Aluminum excess
+M0188,Oryza sativa,osa-miR156l,54,A562,21362738,Cadmium,True,M0188,True,True,Cadmium
+M0188,Oryza sativa,osa-miR156l,72,A721,22095606,Aluminum excess,True,M0188,True,True,Aluminum excess
+M0188,Oryza sativa,osa-miR156l,108,A1003,23227161,Nitrogen-deficiency,True,M0188,True,True,Nitrogen-deficiency
+M0188,Oryza sativa,osa-miR156l,246,A2342,27276090,Drought,True,M0188,True,True,Drought
+M0189,Oryza sativa,osa-miR159a,247,A2343,27276090,Drought,True,,True,False,Drought
+M0189,Oryza sativa,osa-miR159a,269,A2653,28174587,Heat,True,,True,False,Heat
+M0189,Oryza sativa,osa-miR159a,288,A2899,28872648,Drought,True,,True,False,Drought
+M0189,Oryza sativa,osa-miR159a,340,B62,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12118,Heat,True,,True,False,Heat
+M0189,Oryza sativa,osa-miR159a,341,B63,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12119,Heat,True,,True,False,Heat
+M0190,Oryza sativa,osa-miR159b,248,A2344,27276090,Drought,True,M0190,True,True,Drought
+M0190,Oryza sativa,osa-miR159b,289,A2900,28872648,Drought,True,M0190,True,True,Drought
+M0191,Oryza sativa,osa-miR159f,306,A2994,29133823,Drought,True,M0191,True,True,Drought
+M0191,Oryza sativa,osa-miR159f,342,B64,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12120,Heat,True,M0191,True,True,Heat
+M0192,Oryza sativa,osa-miR160a,270,A2654,28174587,Heat,True,M0192,True,True,Heat
+M0192,Oryza sativa,osa-miR160a,290,A2901,28872648,Drought,True,M0192,True,True,Drought
+M0192,Oryza sativa,osa-miR160a,343,B65,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12121,Heat,True,M0192,True,True,Heat
+M0193,Oryza sativa,osa-miR160b,291,A2902,28872648,Drought,True,M0193,True,True,Drought
+M0194,Oryza sativa,osa-miR160e,71,A720,22095606,Aluminum excess,True,M0194,True,True,Aluminum excess
+M0194,Oryza sativa,osa-miR160e,73,A798,22253868,Aluminum excess,True,M0194,True,True,Aluminum excess
+M0195,Oryza sativa,osa-miR160f,327,A3291,30499385,Low-Energy N+ Ion Irradiation,True,M0195,True,True,Low-Energy N+ Ion Irradiation
+M0195,Oryza sativa,osa-miR160f,344,B66,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12122,Heat,True,M0195,True,True,Heat
+M0196,Oryza sativa,osa-miR162a,53,A561,21362738,Cadmium,True,M0196,True,True,Cadmium
+M0196,Oryza sativa,osa-miR162a,74,A799,22253868,Arsenic,True,M0196,True,True,Arsenic
+M0196,Oryza sativa,osa-miR162a,75,A800,22253868,Cadmium,True,M0196,True,True,Cadmium
+M0196,Oryza sativa,osa-miR162a,85,A854,22537016,Arsenic,True,M0196,True,True,Arsenic
+M0196,Oryza sativa,osa-miR162a,345,B67,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12123,Heat,True,M0196,True,True,Heat
+M0197,Oryza sativa,osa-miR162b,234,A1857,26233894,Abscisic acid,True,M0197,True,True,Abscisic acid
+M0197,Oryza sativa,osa-miR162b,346,B68,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12124,Heat,True,M0197,True,True,Heat
+M0198,Oryza sativa,osa-miR164a,271,A2655,28174587,Heat,True,M0198,True,True,Heat
+M0198,Oryza sativa,osa-miR164a,292,A2903,28872648,Drought,True,M0198,True,True,Drought
+M0199,Oryza sativa,osa-miR164b,293,A2904,28872648,Drought,True,M0199,True,True,Drought
+M0200,Oryza sativa,osa-miR164c,109,A1004,23227161,Nitrogen-deficiency,True,M0200,True,True,Nitrogen-deficiency
+M0201,Oryza sativa,osa-miR164d,110,A1005,23227161,Nitrogen-deficiency,True,M0201,True,True,Nitrogen-deficiency
+M0201,Oryza sativa,osa-miR164d,347,B69,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12125,Heat,True,M0201,True,True,Heat
+M0202,Oryza sativa,osa-miR164e,23,A336,20336383,Salt,True,M0202,True,True,Salt
+M0202,Oryza sativa,osa-miR164e,111,A1006,23227161,Nitrogen-deficiency,True,M0202,True,True,Nitrogen-deficiency
+M0203,Oryza sativa,osa-miR164f,294,A2905,28872648,Drought,True,M0203,True,True,Drought
+M0204,Oryza sativa,osa-miR166,136,A1123,23814278,Drought,True,M0204,True,True,Drought
+M0205,Oryza sativa,osa-miR166a,295,A2906,28872648,Drought,True,,True,False,Drought
+M0206,Oryza sativa,osa-miR166b,296,A2907,28872648,Drought,True,,True,False,Drought
+M0207,Oryza sativa,osa-miR166c,297,A2908,28872648,Drought,True,,True,False,Drought
+M0208,Oryza sativa,osa-miR166d,298,A2909,28872648,Drought,True,,True,False,Drought
+M0209,Oryza sativa,osa-miR166e,52,A560,21362738,Cadmium,True,M0209,True,True,Cadmium
+M0210,Oryza sativa,osa-miR166f,272,A2656,28174587,Heat,True,M0210,True,True,Heat
+M0210,Oryza sativa,osa-miR166f,299,A2910,28872648,Drought,True,M0210,True,True,Drought
+M0211,Oryza sativa,osa-miR166g,51,A559,21362738,Cadmium,True,M0211,True,True,Cadmium
+M0212,Oryza sativa,osa-miR166h,84,A853,22537016,Arsenic,True,,True,False,Arsenic
+M0212,Oryza sativa,osa-miR166h,348,B70,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12126,Heat,True,,True,False,Heat
+M0213,Oryza sativa,osa-miR166i,50,A558,21362738,Cadmium,True,M0213,True,True,Cadmium
+M0214,Oryza sativa,osa-miR166i-3p,349,B71,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12127,Heat,True,M0213,True,True,Heat
+M0215,Oryza sativa,osa-miR166j,316,A3190,29925586,Cadmium,True,M0215,True,True,Cadmium
+M0215,Oryza sativa,osa-miR166j,328,A3292,30499385,Low-Energy N+ Ion Irradiation,True,M0215,True,True,Low-Energy N+ Ion Irradiation
+M0216,Oryza sativa,osa-miR166k,29,A349,20350593,Cold,True,,True,False,Cold
+M0216,Oryza sativa,osa-miR166k,49,A557,21362738,Cadmium,True,,True,False,Cadmium
+M0216,Oryza sativa,osa-miR166k,70,A719,22095606,Aluminum excess,True,,True,False,Aluminum excess
+M0216,Oryza sativa,osa-miR166k,141,A1143,23994683,Cold,True,,True,False,Cold
+M0216,Oryza sativa,osa-miR166k,142,A1144,23994683,Heavy metal,True,,True,False,Heavy metal
+M0217,Oryza sativa,osa-miR166l,83,A852,22537016,Arsenic,True,,True,False,Arsenic
+M0217,Oryza sativa,osa-miR166l,112,A1007,23227161,Nitrogen-deficiency,True,,True,False,Nitrogen-deficiency
+M0218,Oryza sativa,osa-miR166m,28,A348,20350593,Cold,True,M0218,True,True,Cold
+M0218,Oryza sativa,osa-miR166m,48,A556,21362738,Cadmium,True,M0218,True,True,Cadmium
+M0218,Oryza sativa,osa-miR166m,94,A890,22712679,Cadmium,True,M0218,True,True,Cadmium
+M0218,Oryza sativa,osa-miR166m,95,A891,22712679,Cold,True,M0218,True,True,Cold
+M0218,Oryza sativa,osa-miR166m,143,A1145,23994683,Cold,True,M0218,True,True,Cold
+M0218,Oryza sativa,osa-miR166m,144,A1146,23994683,Heavy metal,True,M0218,True,True,Heavy metal
+M0219,Oryza sativa,osa-miR167a,113,A1008,23227161,Nitrogen-deficiency,True,M0219,True,True,Nitrogen-deficiency
+M0219,Oryza sativa,osa-miR167a,145,A1147,23994683,Abscisic acid,True,M0219,True,True,Abscisic acid
+M0219,Oryza sativa,osa-miR167a,146,A1148,23994683,Cold,True,M0219,True,True,Cold
+M0220,Oryza sativa,osa-miR167b,114,A1009,23227161,Nitrogen-deficiency,True,M0220,True,True,Nitrogen-deficiency
+M0220,Oryza sativa,osa-miR167b,147,A1149,23994683,Abscisic acid,True,M0220,True,True,Abscisic acid
+M0220,Oryza sativa,osa-miR167b,148,A1150,23994683,Cold,True,M0220,True,True,Cold
+M0221,Oryza sativa,osa-miR167c,115,A1010,23227161,Nitrogen-deficiency,True,M0221,True,True,Nitrogen-deficiency
+M0221,Oryza sativa,osa-miR167c,149,A1151,23994683,Abscisic acid,True,M0221,True,True,Abscisic acid
+M0221,Oryza sativa,osa-miR167c,150,A1152,23994683,Cold,True,M0221,True,True,Cold
+M0222,Oryza sativa,osa-miR167d,116,A1011,23227161,Nitrogen-deficiency,True,M0222,True,True,Nitrogen-deficiency
+M0222,Oryza sativa,osa-miR167d,151,A1153,23994683,Abscisic acid,True,M0222,True,True,Abscisic acid
+M0222,Oryza sativa,osa-miR167d,152,A1154,23994683,Heavy metal,True,M0222,True,True,Heavy metal
+M0223,Oryza sativa,osa-miR167e,117,A1012,23227161,Nitrogen-deficiency,True,M0223,True,True,Nitrogen-deficiency
+M0223,Oryza sativa,osa-miR167e,153,A1155,23994683,Abscisic acid,True,M0223,True,True,Abscisic acid
+M0223,Oryza sativa,osa-miR167e,154,A1156,23994683,Heavy metal,True,M0223,True,True,Heavy metal
+M0224,Oryza sativa,osa-miR167f,103,A954,23043463,Abscisic acid,True,M0224,True,True,Abscisic acid
+M0224,Oryza sativa,osa-miR167f,118,A1013,23227161,Nitrogen-deficiency,True,M0224,True,True,Nitrogen-deficiency
+M0224,Oryza sativa,osa-miR167f,155,A1157,23994683,Abscisic acid,True,M0224,True,True,Abscisic acid
+M0224,Oryza sativa,osa-miR167f,156,A1158,23994683,Heavy metal,True,M0224,True,True,Heavy metal
+M0225,Oryza sativa,osa-miR167g,157,A1159,23994683,Abscisic acid,True,M0225,True,True,Abscisic acid
+M0225,Oryza sativa,osa-miR167g,158,A1160,23994683,Heavy metal,True,M0225,True,True,Heavy metal
+M0226,Oryza sativa,osa-miR167h,119,A1014,23227161,Nitrogen-deficiency,True,M0226,True,True,Nitrogen-deficiency
+M0226,Oryza sativa,osa-miR167h,159,A1161,23994683,Abscisic acid,True,M0226,True,True,Abscisic acid
+M0226,Oryza sativa,osa-miR167h,160,A1162,23994683,Heavy metal,True,M0226,True,True,Heavy metal
+M0227,Oryza sativa,osa-miR167h-3p,350,B72,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12128,Heat,True,,True,False,Heat
+M0228,Oryza sativa,osa-miR167i,120,A1015,23227161,Nitrogen-deficiency,True,M0228,True,True,Nitrogen-deficiency
+M0228,Oryza sativa,osa-miR167i,161,A1163,23994683,Abscisic acid,True,M0228,True,True,Abscisic acid
+M0228,Oryza sativa,osa-miR167i,162,A1164,23994683,Heavy metal,True,M0228,True,True,Heavy metal
+M0229,Oryza sativa,osa-miR167j,163,A1165,23994683,Abscisic acid,True,M0229,True,True,Abscisic acid
+M0229,Oryza sativa,osa-miR167j,164,A1166,23994683,Heavy metal,True,M0229,True,True,Heavy metal
+M0230,Oryza sativa,osa-miR168,104,A955,23043463,Cold,True,M0230,True,True,Cold
+M0231,Oryza sativa,osa-miR168a,47,A555,21362738,Cadmium,True,M0231,True,True,Cadmium
+M0231,Oryza sativa,osa-miR168a,69,A718,22095606,Aluminum excess,True,M0231,True,True,Aluminum excess
+M0231,Oryza sativa,osa-miR168a,82,A850,22537016,Arsenic,True,M0231,True,True,Arsenic
+M0231,Oryza sativa,osa-miR168a,121,A1016,23227161,Nitrogen-deficiency,True,M0231,True,True,Nitrogen-deficiency
+M0231,Oryza sativa,osa-miR168a,273,A2657,28174587,Heat,True,M0231,True,True,Heat
+M0232,Oryza sativa,osa-miR168b,46,A554,21362738,Cadmium,True,M0232,True,True,Cadmium
+M0232,Oryza sativa,osa-miR168b,165,A1167,23994683,Cold,True,M0232,True,True,Cold
+M0232,Oryza sativa,osa-miR168b,166,A1168,23994683,Heavy metal,True,M0232,True,True,Heavy metal
+M0233,Oryza sativa,osa-miR169a,122,A1017,23227161,Nitrogen-deficiency,True,M0233,True,True,Nitrogen-deficiency
+M0233,Oryza sativa,osa-miR169a,235,A1858,26233894,Abscisic acid,True,M0233,True,True,Abscisic acid
+M0233,Oryza sativa,osa-miR169a,249,A2345,27276090,Drought,True,M0233,True,True,Drought
+M0234,Oryza sativa,osa-miR169b,123,A1018,23227161,Nitrogen-deficiency,True,M0234,True,True,Nitrogen-deficiency
+M0235,Oryza sativa,osa-miR169e,167,A1169,23994683,Cold,True,M0235,True,True,Cold
+M0236,Oryza sativa,osa-miR169f,168,A1170,23994683,Cold,True,,True,False,Cold
+M0236,Oryza sativa,osa-miR169f,169,A1171,23994683,Heavy metal,True,,True,False,Heavy metal
+M0237,Oryza sativa,osa-miR169g,68,A717,22095606,Aluminum excess,True,M0237,True,True,Aluminum excess
+M0237,Oryza sativa,osa-miR169g,170,A1172,23994683,Heavy metal,True,M0237,True,True,Heavy metal
+M0237,Oryza sativa,osa-miR169g,380,B102,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12158,Drought,True,M0237,True,True,Drought
+M0238,Oryza sativa,osa-miR169h,171,A1173,23994683,Cold,True,M0238,True,True,Cold
+M0238,Oryza sativa,osa-miR169h,351,B73,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12129,Heat,True,M0238,True,True,Heat
+M0239,Oryza sativa,osa-miR169n,236,A1859,26233894,Abscisic acid,True,M0239,True,True,Abscisic acid
+M0239,Oryza sativa,osa-miR169n,352,B74,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12130,Heat,True,M0239,True,True,Heat
+M0240,Oryza sativa,osa-miR171,183,A1544,25772070,Arsenic,True,,True,False,Arsenic
+M0240,Oryza sativa,osa-miR171,184,A1545,25772070,Arsenic+Selenium,True,,True,False,Arsenic+Selenium
+M0240,Oryza sativa,osa-miR171,185,A1546,25772070,Selenium,True,,True,False,Selenium
+M0241,Oryza sativa,osa-miR171a,45,A553,21362738,Cadmium,True,M0241,True,True,Cadmium
+M0241,Oryza sativa,osa-miR171a,172,A1174,23994683,Cold,True,M0241,True,True,Cold
+M0241,Oryza sativa,osa-miR171a,173,A1175,23994683,Heavy metal,True,M0241,True,True,Heavy metal
+M0242,Oryza sativa,osa-miR171b,11,A206,19351418,Cadmium,True,M0242,True,True,Cadmium
+M0242,Oryza sativa,osa-miR171b,44,A552,21362738,Cadmium,True,M0242,True,True,Cadmium
+M0242,Oryza sativa,osa-miR171b,250,A2346,27276090,Drought,True,M0242,True,True,Drought
+M0242,Oryza sativa,osa-miR171b,353,B75,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12131,Heat,True,M0242,True,True,Heat
+M0242,Oryza sativa,osa-miR171b,354,B76,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12132,Heat,True,M0242,True,True,Heat
+M0243,Oryza sativa,osa-miR171c,174,A1176,23994683,Cold,True,,True,False,Cold
+M0243,Oryza sativa,osa-miR171c,175,A1177,23994683,Heavy metal,True,,True,False,Heavy metal
+M0244,Oryza sativa,osa-miR171d,176,A1178,23994683,Cold,True,,True,False,Cold
+M0244,Oryza sativa,osa-miR171d,177,A1179,23994683,Heavy metal,True,,True,False,Heavy metal
+M0245,Oryza sativa,osa-miR171e,178,A1180,23994683,Cold,True,,True,False,Cold
+M0245,Oryza sativa,osa-miR171e,179,A1181,23994683,Heavy metal,True,,True,False,Heavy metal
+M0245,Oryza sativa,osa-miR171e,251,A2347,27276090,Drought,True,,True,False,Drought
+M0246,Oryza sativa,osa-miR171f,180,A1182,23994683,Cold,True,,True,False,Cold
+M0246,Oryza sativa,osa-miR171f,181,A1183,23994683,Heavy metal,True,,True,False,Heavy metal
+M0246,Oryza sativa,osa-miR171f,252,A2348,27276090,Drought,True,,True,False,Drought
+M0246,Oryza sativa,osa-miR171f,265,A2435,27501838,Drought,True,,True,False,Drought
+M0247,Oryza sativa,osa-miR171f-3p,266,A2436,27501838,Drought,True,M0247,True,True,Drought
+M0248,Oryza sativa,osa-miR171g,12,A207,19351418,Cadmium,True,M0248,True,True,Cadmium
+M0248,Oryza sativa,osa-miR171g,43,A551,21362738,Cadmium,True,M0248,True,True,Cadmium
+M0249,Oryza sativa,osa-miR172a,13,A261,19796675,Aluminum excess,True,M0249,True,True,Aluminum excess
+M0249,Oryza sativa,osa-miR172a,67,A716,22095606,Aluminum excess,True,M0249,True,True,Aluminum excess
+M0250,Oryza sativa,osa-miR1846a,124,A1019,23227161,Nitrogen-deficiency,True,M0250,True,True,Nitrogen-deficiency
+M0251,Oryza sativa,osa-miR1846a-5p_R+3,355,B77,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12133,Heat,True,,True,False,Heat
+M0252,Oryza sativa,osa-miR1846d-3p_L+1,356,B78,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12134,Heat,True,M0252,True,True,Heat
+M0253,Oryza sativa,osa-miR1846d-p5,357,B79,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12135,Heat,True,M0253,True,True,Heat
+M0254,Oryza sativa,osa-miR1846e,125,A1020,23227161,Nitrogen-deficiency,True,M0254,True,True,Nitrogen-deficiency
+M0254,Oryza sativa,osa-miR1846e,307,A2995,29133823,Drought,True,M0254,True,True,Drought
+M0254,Oryza sativa,osa-miR1846e,329,A3293,30499385,Low-Energy N+ Ion Irradiation,True,M0254,True,True,Low-Energy N+ Ion Irradiation
+M0254,Oryza sativa,osa-miR1846e,333,A3375,30738218,Drought,True,M0254,True,True,Drought
+M0255,Oryza sativa,osa-miR1850,14,A262,19796675,Cold,True,M0255,True,True,Cold
+M0255,Oryza sativa,osa-miR1850,27,A343,20350593,Cold,True,M0255,True,True,Cold
+M0255,Oryza sativa,osa-miR1850,253,A2349,27276090,Drought,True,M0255,True,True,Drought
+M0256,Oryza sativa,osa-miR1860-p3,358,B80,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12136,Heat,True,,True,False,Heat
+M0257,Oryza sativa,osa-miR1861d-p3,359,B81,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12137,Heat,True,M0257,True,True,Heat
+M0258,Oryza sativa,osa-miR1861f,300,A2912,28872648,Drought,True,M0258,True,True,Drought
+M0259,Oryza sativa,osa-miR1861h,254,A2350,27276090,Drought,True,M0259,True,True,Drought
+M0260,Oryza sativa,osa-miR1861j,255,A2351,27276090,Drought,True,M0260,True,True,Drought
+M0261,Oryza sativa,osa-miR1866,15,A263,19796675,Cold,True,M0261,True,True,Cold
+M0261,Oryza sativa,osa-miR1866,16,A264,19796675,Drought,True,M0261,True,True,Drought
+M0261,Oryza sativa,osa-miR1866,17,A265,19796675,Salt,True,M0261,True,True,Salt
+M0262,Oryza sativa,osa-miR1867,18,A266,19796675,Cold,True,,True,False,Cold
+M0262,Oryza sativa,osa-miR1867,19,A267,19796675,Drought,True,,True,False,Drought
+M0262,Oryza sativa,osa-miR1867,20,A268,19796675,Salt,True,,True,False,Salt
+M0263,Oryza sativa,osa-miR1868,26,A342,20350593,Cold,True,M0263,True,True,Cold
+M0263,Oryza sativa,osa-miR1868,378,B100,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12156,Cold,True,M0263,True,True,Cold
+M0264,Oryza sativa,osa-miR1871,308,A2996,29133823,Drought,True,M0264,True,True,Drought
+M0265,Oryza sativa,osa-miR1875,186,A1547,25772070,Arsenic,True,M0265,True,True,Arsenic
+M0265,Oryza sativa,osa-miR1875,187,A1548,25772070,Arsenic+Selenium,True,M0265,True,True,Arsenic+Selenium
+M0265,Oryza sativa,osa-miR1875,188,A1549,25772070,Selenium,True,M0265,True,True,Selenium
+M0266,Oryza sativa,osa-miR1876,25,A341,20350593,Cold,True,M0266,True,True,Cold
+M0266,Oryza sativa,osa-miR1876,126,A1021,23227161,Nitrogen-deficiency,True,M0266,True,True,Nitrogen-deficiency
+M0266,Oryza sativa,osa-miR1876,379,B101,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12157,Cold,True,M0266,True,True,Cold
+M0267,Oryza sativa,osa-miR1878,277,A2764;A2765,28407080,Heat,True,M0267,True,True,Heat
+M0267,Oryza sativa,osa-miR1878,278,A2764;A2765,28407080,Heat,True,M0267,True,True,Heat
+M0268,Oryza sativa,osa-miR1884,2,A43,17254555,Cold,True,,True,False,Cold
+M0269,Oryza sativa,osa-miR2055,279,A2766,28407080,Heat,True,M0269,True,True,Heat
+M0270,Oryza sativa,osa-miR2106,81,A849,22537016,Arsenic,True,M0270,True,True,Arsenic
+M0270,Oryza sativa,osa-miR2106,96,A918,22862743,Arsenic,True,M0270,True,True,Arsenic
+M0271,Oryza sativa,osa-miR2118d_1ss17TA,360,B82,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12138,Heat,True,,True,False,Heat
+M0272,Oryza sativa,osa-miR2118g_1ss5TC,361,B83,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12139,Heat,True,,True,False,Heat
+M0273,Oryza sativa,osa-miR2118p_1ss17TA,362,B84,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12140,Heat,True,,True,False,Heat
+M0274,Oryza sativa,osa-miR2123c,127,A1022,23227161,Nitrogen-deficiency,True,M0274,True,True,Nitrogen-deficiency
+M0275,Oryza sativa,osa-miR2275d,97,A919,22862743,Cold,True,M0275,True,True,Cold
+M0275,Oryza sativa,osa-miR2275d,98,A920,22862743,Drought,True,M0275,True,True,Drought
+M0276,Oryza sativa,osa-miR2863b,280,A2767,28407080,Heat,True,M0276,True,True,Heat
+M0277,Oryza sativa,osa-miR2878,309,A2997,29133823,Drought,True,M0277,True,True,Drought
+M0278,Oryza sativa,osa-miR319a,37,A531,21113019,Ozone,True,,True,False,Ozone
+M0278,Oryza sativa,osa-miR319a,99,A923,22862743,Abscisic acid,True,,True,False,Abscisic acid
+M0278,Oryza sativa,osa-miR319a,100,A924,22862743,Gibberellin,True,,True,False,Gibberellin
+M0278,Oryza sativa,osa-miR319a,101,A925,22862743,Ozone,True,,True,False,Ozone
+M0278,Oryza sativa,osa-miR319a,182,A1184,23994683,Cold,True,,True,False,Cold
+M0279,Oryza sativa,osa-miR319b,80,A848,22537016,Arsenic,True,M0279,True,True,Arsenic
+M0279,Oryza sativa,osa-miR319b,102,A926,22862743,Arsenic,True,M0279,True,True,Arsenic
+M0280,Oryza sativa,osa-miR390,3,A182;A183,19081140,Arsenic,True,,True,False,Arsenic
+M0280,Oryza sativa,osa-miR390,4,A182;A183,19081140,Arsenic,True,,True,False,Arsenic
+M0280,Oryza sativa,osa-miR390,5,A184,19081140,Cadmium,True,,True,False,Cadmium
+M0280,Oryza sativa,osa-miR390,42,A550,21362738,Cadmium,True,,True,False,Cadmium
+M0280,Oryza sativa,osa-miR390,79,A847,22537016,Arsenic,True,,True,False,Arsenic
+M0280,Oryza sativa,osa-miR390,237,A1860,26233894,Abscisic acid,True,,True,False,Abscisic acid
+M0280,Oryza sativa,osa-miR390,334,A3483,26973678,Cadmium,True,,True,False,Cadmium
+M0281,Oryza sativa,osa-miR390-3p,281,A2768,28407080,Heat,True,M0281,True,True,Heat
+M0281,Oryza sativa,osa-miR390-3p,363,B85,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12141,Heat,True,M0281,True,True,Heat
+M0282,Oryza sativa,osa-miR393a,240,A1905,26319531,Salt,True,M0282,True,True,Salt
+M0282,Oryza sativa,osa-miR393a,364,B86,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12142,Heat,True,M0282,True,True,Heat
+M0283,Oryza sativa,osa-miR393b,66,A715,22095606,Aluminum excess,True,M0283,True,True,Aluminum excess
+M0284,Oryza sativa,osa-miR394,78,A845,22537016,Arsenic,True,M0284,True,True,Arsenic
+M0285,Oryza sativa,osa-miR395a,65,A714,22095606,Aluminum excess,True,M0285,True,True,Aluminum excess
+M0286,Oryza sativa,osa-miR396c-3p,365,B87,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12143,Heat,True,,True,False,Heat
+M0287,Oryza sativa,osa-miR396d,41,A549,21362738,Cadmium,True,M0287,True,True,Cadmium
+M0287,Oryza sativa,osa-miR396d,256,A2352,27276090,Drought,True,M0287,True,True,Drought
+M0288,Oryza sativa,osa-miR396e,257,A2353,27276090,Drought,True,,True,False,Drought
+M0289,Oryza sativa,osa-miR396f,258,A2354,27276090,Drought,True,,True,False,Drought
+M0290,Oryza sativa,osa-miR397,137,A1128,23814278,Drought,True,,True,False,Drought
+M0291,Oryza sativa,osa-miR3979,259,A2355,27276090,Drought,True,M0291,True,True,Drought
+M0292,Oryza sativa,osa-miR3979-3p,260,A2356,27276090,Drought,True,M0292,True,True,Drought
+M0292,Oryza sativa,osa-miR3979-3p,301,A2913,28872648,Drought,True,M0292,True,True,Drought
+M0293,Oryza sativa,osa-miR397a,238,A1861,26233894,Abscisic acid,True,M0293,True,True,Abscisic acid
+M0293,Oryza sativa,osa-miR397a,241,A1920,26369665,Drought,True,M0293,True,True,Drought
+M0293,Oryza sativa,osa-miR397a,310,A2998,29133823,Drought,True,M0293,True,True,Drought
+M0294,Oryza sativa,osa-miR397b,239,A1862,26233894,Abscisic acid,True,M0294,True,True,Abscisic acid
+M0294,Oryza sativa,osa-miR397b,242,A1921,26369665,Drought,True,M0294,True,True,Drought
+M0294,Oryza sativa,osa-miR397b,274,A2658,28174587,Heat,True,M0294,True,True,Heat
+M0294,Oryza sativa,osa-miR397b,335,A3485,27021915,Cold,True,M0294,True,True,Cold
+M0294,Oryza sativa,osa-miR397b,366,B88,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12144,Heat,True,M0294,True,True,Heat
+M0295,Oryza sativa,osa-miR398a,64,A713,22095606,Aluminum excess,True,M0295,True,True,Aluminum excess
+M0296,Oryza sativa,osa-miR398b,63,A712,22095606,Aluminum excess,True,M0296,True,True,Aluminum excess
+M0296,Oryza sativa,osa-miR398b,275,A2659,28174587,Heat,True,M0296,True,True,Heat
+M0296,Oryza sativa,osa-miR398b,311,A2999,29133823,Drought,True,M0296,True,True,Drought
+M0296,Oryza sativa,osa-miR398b,323,A3285,30499385,Low-Energy N+ Ion Irradiation,True,M0296,True,True,Low-Energy N+ Ion Irradiation
+M0296,Oryza sativa,osa-miR398b,336,A3486,27021915,Cold,True,M0296,True,True,Cold
+M0296,Oryza sativa,osa-miR398b,367,B89,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12145,Heat,True,M0296,True,True,Heat
+M0297,Oryza sativa,osa-miR399a,198,A1637,25852730,Calcium starvation,True,M0297,True,True,Calcium starvation
+M0297,Oryza sativa,osa-miR399a,199,A1638,25852730,Ferrum deficiency,True,M0297,True,True,Ferrum deficiency
+M0297,Oryza sativa,osa-miR399a,200,A1639,25852730,K deficiency,True,M0297,True,True,K deficiency
+M0297,Oryza sativa,osa-miR399a,201,A1640,25852730,Na starvation,True,M0297,True,True,Na starvation
+M0297,Oryza sativa,osa-miR399a,202,A1641,25852730,Phosphate-deficiency,True,M0297,True,True,Phosphate-deficiency
+M0298,Oryza sativa,osa-miR399d,62,A711,22095606,Aluminum excess,True,M0298,True,True,Aluminum excess
+M0298,Oryza sativa,osa-miR399d,203,A1642,25852730,Calcium starvation,True,M0298,True,True,Calcium starvation
+M0298,Oryza sativa,osa-miR399d,204,A1643,25852730,Ferrum deficiency,True,M0298,True,True,Ferrum deficiency
+M0298,Oryza sativa,osa-miR399d,205,A1644,25852730,K deficiency,True,M0298,True,True,K deficiency
+M0298,Oryza sativa,osa-miR399d,206,A1645,25852730,Na starvation,True,M0298,True,True,Na starvation
+M0298,Oryza sativa,osa-miR399d,207,A1646,25852730,Phosphate-deficiency,True,M0298,True,True,Phosphate-deficiency
+M0298,Oryza sativa,osa-miR399d,330,A3294,30499385,Low-Energy N+ Ion Irradiation,True,M0298,True,True,Low-Energy N+ Ion Irradiation
+M0298,Oryza sativa,osa-miR399d,368,B90,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12146,Heat,True,M0298,True,True,Heat
+M0299,Oryza sativa,osa-miR399e,208,A1647,25852730,Calcium starvation,True,M0299,True,True,Calcium starvation
+M0299,Oryza sativa,osa-miR399e,209,A1648,25852730,Ferrum deficiency,True,M0299,True,True,Ferrum deficiency
+M0299,Oryza sativa,osa-miR399e,210,A1649,25852730,K deficiency,True,M0299,True,True,K deficiency
+M0299,Oryza sativa,osa-miR399e,211,A1650,25852730,Na starvation,True,M0299,True,True,Na starvation
+M0299,Oryza sativa,osa-miR399e,212,A1651,25852730,Phosphate-deficiency,True,M0299,True,True,Phosphate-deficiency
+M0300,Oryza sativa,osa-miR399f,213,A1652,25852730,Calcium starvation,True,M0300,True,True,Calcium starvation
+M0300,Oryza sativa,osa-miR399f,214,A1653,25852730,Ferrum deficiency,True,M0300,True,True,Ferrum deficiency
+M0300,Oryza sativa,osa-miR399f,215,A1654,25852730,K deficiency,True,M0300,True,True,K deficiency
+M0300,Oryza sativa,osa-miR399f,216,A1655,25852730,Na starvation,True,M0300,True,True,Na starvation
+M0300,Oryza sativa,osa-miR399f,217,A1656,25852730,Phosphate-deficiency,True,M0300,True,True,Phosphate-deficiency
+M0301,Oryza sativa,osa-miR399i,218,A1657,25852730,Calcium starvation,True,M0301,True,True,Calcium starvation
+M0301,Oryza sativa,osa-miR399i,219,A1658,25852730,Ferrum deficiency,True,M0301,True,True,Ferrum deficiency
+M0301,Oryza sativa,osa-miR399i,220,A1659,25852730,K deficiency,True,M0301,True,True,K deficiency
+M0301,Oryza sativa,osa-miR399i,221,A1660,25852730,Na starvation,True,M0301,True,True,Na starvation
+M0301,Oryza sativa,osa-miR399i,222,A1661,25852730,Phosphate-deficiency,True,M0301,True,True,Phosphate-deficiency
+M0302,Oryza sativa,osa-miR399j,223,A1662,25852730,Calcium starvation,True,M0302,True,True,Calcium starvation
+M0302,Oryza sativa,osa-miR399j,224,A1663,25852730,Ferrum deficiency,True,M0302,True,True,Ferrum deficiency
+M0302,Oryza sativa,osa-miR399j,225,A1664,25852730,K deficiency,True,M0302,True,True,K deficiency
+M0302,Oryza sativa,osa-miR399j,226,A1665,25852730,Na starvation,True,M0302,True,True,Na starvation
+M0302,Oryza sativa,osa-miR399j,227,A1666,25852730,Phosphate-deficiency,True,M0302,True,True,Phosphate-deficiency
+M0303,Oryza sativa,osa-miR399j-p5,369,B91,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12147,Heat,True,,True,False,Heat
+M0304,Oryza sativa,osa-miR399k,228,A1667,25852730,Calcium starvation,True,M0304,True,True,Calcium starvation
+M0304,Oryza sativa,osa-miR399k,229,A1668,25852730,Ferrum deficiency,True,M0304,True,True,Ferrum deficiency
+M0304,Oryza sativa,osa-miR399k,230,A1669,25852730,K deficiency,True,M0304,True,True,K deficiency
+M0304,Oryza sativa,osa-miR399k,231,A1670,25852730,Na starvation,True,M0304,True,True,Na starvation
+M0304,Oryza sativa,osa-miR399k,232,A1671,25852730,Phosphate-deficiency,True,M0304,True,True,Phosphate-deficiency
+M0304,Oryza sativa,osa-miR399k,267,A2437,27501838,Drought,True,M0304,True,True,Drought
+M0305,Oryza sativa,osa-miR408,6,A193,19167382,Aluminum excess,True,,True,False,Aluminum excess
+M0305,Oryza sativa,osa-miR408,7,A194,19167382,Drought,True,,True,False,Drought
+M0305,Oryza sativa,osa-miR408,32,A480,20729483,Drought,True,,True,False,Drought
+M0305,Oryza sativa,osa-miR408,36,A529,21113019,Ozone,True,,True,False,Ozone
+M0305,Oryza sativa,osa-miR408,61,A710,22095606,Aluminum excess,True,,True,False,Aluminum excess
+M0306,Oryza sativa,osa-miR408-3p,312,A3000,29133823,Drought,True,M0306,True,True,Drought
+M0306,Oryza sativa,osa-miR408-3p,337,A3487,27021915,Cold,True,M0306,True,True,Cold
+M0307,Oryza sativa,osa-miR414,8,A195,19167382,Salt,True,M0307,True,True,Salt
+M0308,Oryza sativa,osa-miR415,9,A196,19167382,Aluminum excess,True,M0308,True,True,Aluminum excess
+M0308,Oryza sativa,osa-miR415,60,A709,22095606,Aluminum excess,True,M0308,True,True,Aluminum excess
+M0308,Oryza sativa,osa-miR415,189,A1565,25772070,Arsenic,True,M0308,True,True,Arsenic
+M0308,Oryza sativa,osa-miR415,190,A1566,25772070,Arsenic+Selenium,True,M0308,True,True,Arsenic+Selenium
+M0308,Oryza sativa,osa-miR415,191,A1567,25772070,Selenium,True,M0308,True,True,Selenium
+M0309,Oryza sativa,osa-miR426,10,A197,19167382,Aluminum excess,True,M0309,True,True,Aluminum excess
+M0309,Oryza sativa,osa-miR426,59,A708,22095606,Aluminum excess,True,M0309,True,True,Aluminum excess
+M0310,Oryza sativa,osa-miR435,313,A3001,29133823,Drought,True,M0310,True,True,Drought
+M0311,Oryza sativa,osa-miR444,33,A511,21062869,Cold,True,M0311,True,True,Cold
+M0312,Oryza sativa,osa-miR444b,40,A548,21362738,Cadmium,True,M0312,True,True,Cadmium
+M0312,Oryza sativa,osa-miR444b,302,A2914,28872648,Drought,True,M0312,True,True,Drought
+M0313,Oryza sativa,osa-miR444c,303,A2915,28872648,Drought,True,,True,False,Drought
+M0314,Oryza sativa,osa-miR474,138,A1129,23814278,Drought,True,,True,False,Drought
+M0315,Oryza sativa,osa-miR5076,192,A1568,25772070,Arsenic,True,M0315,True,True,Arsenic
+M0315,Oryza sativa,osa-miR5076,193,A1569,25772070,Arsenic+Selenium,True,M0315,True,True,Arsenic+Selenium
+M0315,Oryza sativa,osa-miR5076,194,A1570,25772070,Selenium,True,M0315,True,True,Selenium
+M0315,Oryza sativa,osa-miR5076,244,A2204,27037862,Heat,True,M0315,True,True,Heat
+M0316,Oryza sativa,osa-miR5082,195,A1571,25772070,Arsenic,True,M0316,True,True,Arsenic
+M0316,Oryza sativa,osa-miR5082,196,A1572,25772070,Arsenic+Selenium,True,M0316,True,True,Arsenic+Selenium
+M0316,Oryza sativa,osa-miR5082,197,A1573,25772070,Selenium,True,M0316,True,True,Selenium
+M0316,Oryza sativa,osa-miR5082,282,A2769,28407080,Heat,True,M0316,True,True,Heat
+M0317,Oryza sativa,osa-miR528,35,A528,21113019,Ozone,True,,True,False,Ozone
+M0317,Oryza sativa,osa-miR528,39,A547,21362738,Cadmium,True,,True,False,Cadmium
+M0317,Oryza sativa,osa-miR528,58,A707,22095606,Aluminum excess,True,,True,False,Aluminum excess
+M0317,Oryza sativa,osa-miR528,128,A1023,23227161,Nitrogen-deficiency,True,,True,False,Nitrogen-deficiency
+M0317,Oryza sativa,osa-miR528,243,A1922,26369665,Drought,True,,True,False,Drought
+M0317,Oryza sativa,osa-miR528,261,A2357,27276090,Drought,True,,True,False,Drought
+M0317,Oryza sativa,osa-miR528,276,A2660,28174587,Heat,True,,True,False,Heat
+M0317,Oryza sativa,osa-miR528,283,A2770,28407080,Heat,True,,True,False,Heat
+M0317,Oryza sativa,osa-miR528,314,A3002,29133823,Drought,True,,True,False,Drought
+M0318,Oryza sativa,osa-miR528-5p,338,A3488,27021915,Cold,True,M0318,True,True,Cold
+M0319,Oryza sativa,osa-miR529a,287,A2803,28451819,Oxidative stress,True,M0319,True,True,Oxidative stress
+M0319,Oryza sativa,osa-miR529a,370,B92,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12148,Heat,True,M0319,True,True,Heat
+M0320,Oryza sativa,osa-miR529b,262,A2358,27276090,Drought,True,M0320,True,True,Drought
+M0321,Oryza sativa,osa-miR530-5p,315,A3003,29133823,Drought,True,M0321,True,True,Drought
+M0322,Oryza sativa,osa-miR531a,284,A2771,28407080,Heat,True,M0322,True,True,Heat
+M0323,Oryza sativa,osa-miR531b,304,A2916,28872648,Drought,True,M0323,True,True,Drought
+M0324,Oryza sativa,osa-miR535,24,A337,20350593,Cold,True,M0324,True,True,Cold
+M0324,Oryza sativa,osa-miR535,77,A844,22537016,Arsenic,True,M0324,True,True,Arsenic
+M0324,Oryza sativa,osa-miR535,129,A1024,23227161,Nitrogen-deficiency,True,M0324,True,True,Nitrogen-deficiency
+M0324,Oryza sativa,osa-miR535,263,A2359,27276090,Drought,True,M0324,True,True,Drought
+M0325,Oryza sativa,osa-miR5485-p3,372,B94,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12150,Heat,True,,True,False,Heat
+M0326,Oryza sativa,osa-miR5485_L-1R+1,371,B93,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12149,Heat,True,,True,False,Heat
+M0327,Oryza sativa,osa-miR5489-p3,373,B95,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12151,Heat,True,,True,False,Heat
+M0328,Oryza sativa,osa-miR5497,374,B96,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12152,Heat,True,M0328,True,True,Heat
+M0329,Oryza sativa,osa-miR5504,285,A2772,28407080,Heat,True,M0329,True,True,Heat
+M0330,Oryza sativa,osa-miR5519,375,B97,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12153,Heat,True,M0330,True,True,Heat
+M0331,Oryza sativa,osa-miR5788,286,A2773,28407080,Heat,True,M0331,True,True,Heat
+M0332,Oryza sativa,osa-miR5791,376,B98,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12154,Heat,True,M0332,True,True,Heat
+M0333,Oryza sativa,osa-miR5836,377,B99,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12155,Heat,True,M0333,True,True,Heat
+M0334,Oryza sativa,osa-miR6246,21,A324,20131478,Arsenic,True,M0334,True,True,Arsenic
+M0334,Oryza sativa,osa-miR6246,92,A864,22585409,Arsenic,True,M0334,True,True,Arsenic
+M0335,Oryza sativa,osa-miR6247,91,A863,22585409,Arsenic,True,M0335,True,True,Arsenic
+M0336,Oryza sativa,osa-miR6250,90,A861,22585409,Arsenic,True,M0336,True,True,Arsenic
+M0336,Oryza sativa,osa-miR6250,324,A3286,30499385,Low-Energy N+ Ion Irradiation,True,M0336,True,True,Low-Energy N+ Ion Irradiation
+M0337,Oryza sativa,osa-miR6252,89,A860,22585409,Arsenic,True,M0337,True,True,Arsenic
+M0338,Oryza sativa,osa-miR6253,88,A859,22585409,Arsenic,True,M0338,True,True,Arsenic
+M0339,Oryza sativa,osa-miR6255,87,A858,22585409,Arsenic,True,M0339,True,True,Arsenic
+M0340,Oryza sativa,osa-miR818b,268,A2438,27501838,Drought,True,M0340,True,True,Drought
+M0341,Oryza sativa,osa-miR820a,130,A1025,23227161,Nitrogen-deficiency,True,M0341,True,True,Nitrogen-deficiency
+M0342,Oryza sativa,osa-miR820b,131,A1026,23227161,Nitrogen-deficiency,True,M0342,True,True,Nitrogen-deficiency
+M0343,Oryza sativa,osa-miR820c,76,A843,22537016,Arsenic,True,M0343,True,True,Arsenic
+M0343,Oryza sativa,osa-miR820c,132,A1027,23227161,Nitrogen-deficiency,True,M0343,True,True,Nitrogen-deficiency
+M0344,Oryza sativa,osa-miR821a,133,A1028,23227161,Nitrogen-deficiency,True,M0344,True,True,Nitrogen-deficiency
+M0345,Oryza sativa,osa-miR821b,134,A1029,23227161,Nitrogen-deficiency,True,M0345,True,True,Nitrogen-deficiency
+M0346,Oryza sativa,osa-miR821c,135,A1030,23227161,Nitrogen-deficiency,True,M0346,True,True,Nitrogen-deficiency
+M0347,Oryza sativa,osa-miR827,34,A527,21113019,Ozone,True,M0347,True,True,Ozone
+M0348,Populus trichocarpa,ptc-miR1444,20,A79,18363789,Drought,True,M0348,True,True,Drought
+M0348,Populus trichocarpa,ptc-miR1444,21,A80,18363789,Heat,True,M0348,True,True,Heat
+M0348,Populus trichocarpa,ptc-miR1444,68,A693,22013976,Copper(Cu),True,M0348,True,True,Copper(Cu)
+M0349,Populus trichocarpa,ptc-miR1444a,22,A81,18363789,Compression,True,M0349,True,True,Compression
+M0349,Populus trichocarpa,ptc-miR1444a,23,A82,18363789,Tension,True,M0349,True,True,Tension
+M0349,Populus trichocarpa,ptc-miR1444a,72,A1058,23430564,Salt,True,M0349,True,True,Salt
+M0350,Populus trichocarpa,ptc-miR1445,24,A83,18363789,Drought,True,M0350,True,True,Drought
+M0350,Populus trichocarpa,ptc-miR1445,25,A84,18363789,Heat,True,M0350,True,True,Heat
+M0350,Populus trichocarpa,ptc-miR1445,26,A85,18363789,Salt,True,M0350,True,True,Salt
+M0351,Populus trichocarpa,ptc-miR1446,27,A86,18363789,Drought,True,M0351,True,True,Drought
+M0351,Populus trichocarpa,ptc-miR1446,28,A87,18363789,Heat,True,M0351,True,True,Heat
+M0351,Populus trichocarpa,ptc-miR1446,29,A88,18363789,Salt,True,M0351,True,True,Salt
+M0352,Populus trichocarpa,ptc-miR1447,30,A89,18363789,Drought,True,M0352,True,True,Drought
+M0352,Populus trichocarpa,ptc-miR1447,31,A90,18363789,Heat,True,M0352,True,True,Heat
+M0352,Populus trichocarpa,ptc-miR1447,32,A91,18363789,Salt,True,M0352,True,True,Salt
+M0353,Populus trichocarpa,ptc-miR1450,33,A92,18363789,Compression,True,M0353,True,True,Compression
+M0353,Populus trichocarpa,ptc-miR1450,34,A93,18363789,Drought,True,M0353,True,True,Drought
+M0353,Populus trichocarpa,ptc-miR1450,35,A94,18363789,Heat,True,M0353,True,True,Heat
+M0354,Populus trichocarpa,ptc-miR156,2,A14,15994906,Compression,True,M0354,True,True,Compression
+M0354,Populus trichocarpa,ptc-miR156,3,A15,15994906,Tension,True,M0354,True,True,Tension
+M0354,Populus trichocarpa,ptc-miR156,36,A95,18363789,Cold,True,M0354,True,True,Cold
+M0355,Populus trichocarpa,ptc-miR156a,73,A1059,23430564,Salt,True,M0355,True,True,Salt
+M0356,Populus trichocarpa,ptc-miR156b,74,A1060,23430564,Salt,True,M0356,True,True,Salt
+M0357,Populus trichocarpa,ptc-miR156c,75,A1061,23430564,Salt,True,M0357,True,True,Salt
+M0358,Populus trichocarpa,ptc-miR156d,76,A1062,23430564,Salt,True,M0358,True,True,Salt
+M0359,Populus trichocarpa,ptc-miR156e,77,A1063,23430564,Salt,True,M0359,True,True,Salt
+M0360,Populus trichocarpa,ptc-miR156f,78,A1064,23430564,Salt,True,M0360,True,True,Salt
+M0361,Populus trichocarpa,ptc-miR156k,79,A1065,23430564,Salt,True,M0361,True,True,Salt
+M0362,Populus trichocarpa,ptc-miR159,66,A598,21573107,Compression,True,M0362,True,True,Compression
+M0363,Populus trichocarpa,ptc-miR160,4,A16,15994906,Compression,True,M0363,True,True,Compression
+M0363,Populus trichocarpa,ptc-miR160,37,A96,18363789,Cold,True,M0363,True,True,Cold
+M0364,Populus trichocarpa,ptc-miR160a,80,A1066,23430564,Salt,True,M0364,True,True,Salt
+M0365,Populus trichocarpa,ptc-miR160b,81,A1067,23430564,Salt,True,M0365,True,True,Salt
+M0366,Populus trichocarpa,ptc-miR160c,82,A1068,23430564,Salt,True,M0366,True,True,Salt
+M0367,Populus trichocarpa,ptc-miR160d,83,A1069,23430564,Salt,True,M0367,True,True,Salt
+M0368,Populus trichocarpa,ptc-miR160g,84,A1070,23430564,Salt,True,M0368,True,True,Salt
+M0369,Populus trichocarpa,ptc-miR162,5,A17,15994906,Compression,True,,True,False,Compression
+M0369,Populus trichocarpa,ptc-miR162,6,A18,15994906,Tension,True,,True,False,Tension
+M0370,Populus trichocarpa,ptc-miR164,7,A19,15994906,Compression,True,M0370,True,True,Compression
+M0370,Populus trichocarpa,ptc-miR164,8,A20,15994906,Tension,True,M0370,True,True,Tension
+M0370,Populus trichocarpa,ptc-miR164,38,A97,18363789,Cold,True,M0370,True,True,Cold
+M0371,Populus trichocarpa,ptc-miR164a,85,A1071,23430564,Salt,True,M0371,True,True,Salt
+M0372,Populus trichocarpa,ptc-miR164b,86,A1072,23430564,Salt,True,M0372,True,True,Salt
+M0373,Populus trichocarpa,ptc-miR164c,87,A1073,23430564,Salt,True,M0373,True,True,Salt
+M0374,Populus trichocarpa,ptc-miR164d,88,A1074,23430564,Salt,True,M0374,True,True,Salt
+M0375,Populus trichocarpa,ptc-miR164e,89,A1075,23430564,Salt,True,M0375,True,True,Salt
+M0376,Populus trichocarpa,ptc-miR168,9,A21,15994906,Tension,True,M0376,True,True,Tension
+M0377,Populus trichocarpa,ptc-miR168a,39,A98,18363789,Cold,True,M0377,True,True,Cold
+M0378,Populus trichocarpa,ptc-miR168b,40,A99,18363789,Cold,True,M0378,True,True,Cold
+M0379,Populus trichocarpa,ptc-miR169,41,A100,18363789,Cold,True,M0379,True,True,Cold
+M0380,Populus trichocarpa,ptc-miR171a,42,A104,18363789,Drought,True,,True,False,Drought
+M0381,Populus trichocarpa,ptc-miR171c,90,A1076,23430564,Salt,True,M0381,True,True,Salt
+M0382,Populus trichocarpa,ptc-miR171d,91,A1077,23430564,Salt,True,M0382,True,True,Salt
+M0383,Populus trichocarpa,ptc-miR172a,92,A1078,23430564,Salt,True,M0383,True,True,Salt
+M0384,Populus trichocarpa,ptc-miR172b,93,A1079,23430564,Salt,True,,True,False,Salt
+M0385,Populus trichocarpa,ptc-miR172c,94,A1080,23430564,Salt,True,M0385,True,True,Salt
+M0386,Populus trichocarpa,ptc-miR172d,95,A1081,23430564,Salt,True,M0386,True,True,Salt
+M0387,Populus trichocarpa,ptc-miR172e,96,A1082,23430564,Salt,True,M0387,True,True,Salt
+M0388,Populus trichocarpa,ptc-miR172f,97,A1083,23430564,Salt,True,M0388,True,True,Salt
+M0389,Populus trichocarpa,ptc-miR390,43,A105,18363789,Cold,True,M0389,True,True,Cold
+M0390,Populus trichocarpa,ptc-miR393,44,A106,18363789,Cold,True,M0390,True,True,Cold
+M0391,Populus trichocarpa,ptc-miR393a,98,A1084,23430564,Salt,True,M0391,True,True,Salt
+M0392,Populus trichocarpa,ptc-miR393b,99,A1085,23430564,Salt,True,M0392,True,True,Salt
+M0393,Populus trichocarpa,ptc-miR393c,100,A1086,23430564,Salt,True,M0393,True,True,Salt
+M0394,Populus trichocarpa,ptc-miR393d,101,A1087,23430564,Salt,True,,True,False,Salt
+M0395,Populus trichocarpa,ptc-miR394a,45,A107,18363789,Cold,True,M0395,True,True,Cold
+M0395,Populus trichocarpa,ptc-miR394a,102,A1088,23430564,Salt,True,M0395,True,True,Salt
+M0396,Populus trichocarpa,ptc-miR394b,46,A108,18363789,Cold,True,M0396,True,True,Cold
+M0396,Populus trichocarpa,ptc-miR394b,103,A1089,23430564,Salt,True,M0396,True,True,Salt
+M0397,Populus trichocarpa,ptc-miR395b,47,A109,18363789,Cold,True,M0397,True,True,Cold
+M0397,Populus trichocarpa,ptc-miR395b,104,A1090,23430564,Salt,True,M0397,True,True,Salt
+M0398,Populus trichocarpa,ptc-miR395c,105,A1091,23430564,Salt,True,M0398,True,True,Salt
+M0399,Populus trichocarpa,ptc-miR395d,106,A1092,23430564,Salt,True,M0399,True,True,Salt
+M0400,Populus trichocarpa,ptc-miR395e,107,A1093,23430564,Salt,True,M0400,True,True,Salt
+M0401,Populus trichocarpa,ptc-miR395f,108,A1094,23430564,Salt,True,M0401,True,True,Salt
+M0402,Populus trichocarpa,ptc-miR395g,109,A1095,23430564,Salt,True,M0402,True,True,Salt
+M0403,Populus trichocarpa,ptc-miR395h,110,A1096,23430564,Salt,True,M0403,True,True,Salt
+M0404,Populus trichocarpa,ptc-miR395i,111,A1097,23430564,Salt,True,M0404,True,True,Salt
+M0405,Populus trichocarpa,ptc-miR395j,112,A1098,23430564,Salt,True,M0405,True,True,Salt
+M0406,Populus trichocarpa,ptc-miR396f,48,A110,18363789,Cold,True,M0406,True,True,Cold
+M0407,Populus trichocarpa,ptc-miR397,69,A694,22013976,Copper(Cu),True,M0407,True,True,Copper(Cu)
+M0408,Populus trichocarpa,ptc-miR398,67,A692,21941002,Copper(Cu),True,M0408,True,True,Copper(Cu)
+M0408,Populus trichocarpa,ptc-miR398,70,A695,22013976,Copper(Cu),True,M0408,True,True,Copper(Cu)
+M0409,Populus trichocarpa,ptc-miR408,10,A23,15994906,Compression,True,,True,False,Compression
+M0409,Populus trichocarpa,ptc-miR408,11,A24,15994906,Tension,True,,True,False,Tension
+M0409,Populus trichocarpa,ptc-miR408,71,A696,22013976,Copper(Cu),True,,True,False,Copper(Cu)
+M0410,Populus trichocarpa,ptc-miR474b,49,A111,18363789,Cold,True,M0410,True,True,Cold
+M0411,Populus trichocarpa,ptc-miR474c,50,A112,18363789,Cold,True,M0411,True,True,Cold
+M0412,Populus trichocarpa,ptc-miR475,12,A25,15994906,Compression,True,M0412,True,True,Compression
+M0412,Populus trichocarpa,ptc-miR475,13,A26,15994906,Tension,True,M0412,True,True,Tension
+M0413,Populus trichocarpa,ptc-miR475a,51,A113,18363789,Cold,True,,True,False,Cold
+M0414,Populus trichocarpa,ptc-miR475b,52,A114,18363789,Cold,True,,True,False,Cold
+M0415,Populus trichocarpa,ptc-miR476,14,A27,15994906,Compression,True,,True,False,Compression
+M0416,Populus trichocarpa,ptc-miR476a,53,A115,18363789,Cold,True,M0416,True,True,Cold
+M0417,Populus trichocarpa,ptc-miR477a,54,A116,18363789,Cold,True,M0417,True,True,Cold
+M0418,Populus trichocarpa,ptc-miR477b,55,A117,18363789,Cold,True,M0418,True,True,Cold
+M0419,Populus trichocarpa,ptc-miR479,15,A28,15994906,Compression,True,,True,False,Compression
+M0420,Populus trichocarpa,ptc-miR480,16,A29,15994906,Compression,True,M0420,True,True,Compression
+M0420,Populus trichocarpa,ptc-miR480,17,A30,15994906,Tension,True,M0420,True,True,Tension
+M0421,Populus trichocarpa,ptc-miR481,18,A31,15994906,Compression,True,M0421,True,True,Compression
+M0421,Populus trichocarpa,ptc-miR481,19,A32,15994906,Tension,True,M0421,True,True,Tension
+M0422,Populus trichocarpa,ptc-miR482,56,A118,18363789,Drought,True,,True,False,Drought
+M0422,Populus trichocarpa,ptc-miR482,57,A119,18363789,Heat,True,,True,False,Heat
+M0422,Populus trichocarpa,ptc-miR482,58,A120,18363789,Salt,True,,True,False,Salt
+M0423,Populus trichocarpa,ptc-miR530a,59,A121,18363789,Compression,True,M0423,True,True,Compression
+M0423,Populus trichocarpa,ptc-miR530a,60,A122,18363789,Drought,True,M0423,True,True,Drought
+M0423,Populus trichocarpa,ptc-miR530a,61,A123,18363789,Heat,True,M0423,True,True,Heat
+M0423,Populus trichocarpa,ptc-miR530a,62,A124,18363789,Salt,True,M0423,True,True,Salt
+M0423,Populus trichocarpa,ptc-miR530a,113,A1099,23430564,Salt,True,M0423,True,True,Salt
+M0424,Populus trichocarpa,ptc-miR827,63,A125,18363789,Compression,True,M0424,True,True,Compression
+M0424,Populus trichocarpa,ptc-miR827,64,A126,18363789,Drought,True,M0424,True,True,Drought
+M0424,Populus trichocarpa,ptc-miR827,65,A127,18363789,Heat,True,M0424,True,True,Heat
+M0425,Triticum aestivum,tae-miR1117,22,A1466,25480755,Heat,True,M0425,True,True,Heat
+M0426,Triticum aestivum,tae-miR1124,49,B130,https://link.springer.com/article/10.1007/s11703-011-1133-z,Salt,True,M0426,True,True,Salt
+M0427,Triticum aestivum,tae-miR1126,11,A1271,24735552,Cold,True,,True,False,Cold
+M0428,Triticum aestivum,tae-miR1133,50,B131,https://link.springer.com/article/10.1007/s11703-011-1133-z,Salt,True,M0428,True,True,Salt
+M0429,Triticum aestivum,tae-miR1139,42,A3198,29947952,Phosphate-deficiency,True,M0429,True,True,Phosphate-deficiency
+M0430,Triticum aestivum,tae-miR156,4,A411,20573268,Heat,True,M0430,True,True,Heat
+M0430,Triticum aestivum,tae-miR156,23,A1467,25480755,Heat,True,M0430,True,True,Heat
+M0430,Triticum aestivum,tae-miR156,33,A2697,28241738,Cold,True,M0430,True,True,Cold
+M0431,Triticum aestivum,tae-miR159,5,A412,20573268,Heat,True,M0431,True,True,Heat
+M0431,Triticum aestivum,tae-miR159,8,A812,22427344,Heat,True,M0431,True,True,Heat
+M0431,Triticum aestivum,tae-miR159,12,A1272,24735552,Cold,True,M0431,True,True,Cold
+M0431,Triticum aestivum,tae-miR159,13,A1273,24735552,Wounding,True,M0431,True,True,Wounding
+M0432,Triticum aestivum,tae-miR159a,2,A33,15994906,Salt,True,M0432,True,True,Salt
+M0432,Triticum aestivum,tae-miR159a,3,A34,15994906,Alkalinity,True,M0432,True,True,Alkalinity
+M0432,Triticum aestivum,tae-miR159a,24,A1468,25480755,Heat,True,M0432,True,True,Heat
+M0432,Triticum aestivum,tae-miR159a,30,A2489,27663608,Osmotic stress,True,M0432,True,True,Osmotic Stress
+M0432,Triticum aestivum,tae-miR159a,34,A2698,28241738,Cold,True,M0432,True,True,Cold
+M0433,Triticum aestivum,tae-miR160,6,A413,20573268,Heat,True,M0433,True,True,Heat
+M0433,Triticum aestivum,tae-miR160,25,A1469,25480755,Heat,True,M0433,True,True,Heat
+M0433,Triticum aestivum,tae-miR160,51,B132,https://link.springer.com/article/10.1007/s11703-011-1133-z,Salt,True,M0433,True,True,Salt
+M0434,Triticum aestivum,tae-miR164,14,A1274,24735552,Wounding,True,M0434,True,True,Wounding
+M0434,Triticum aestivum,tae-miR164,26,A1470,25480755,Heat,True,M0434,True,True,Heat
+M0434,Triticum aestivum,tae-miR164,31,A2490,27663608,Osmotic stress,True,M0434,True,True,Osmotic Stress
+M0435,Triticum aestivum,tae-miR167,15,A1276,24735552,Wounding,True,M0435,True,True,Wounding
+M0435,Triticum aestivum,tae-miR167,52,B133,https://link.springer.com/article/10.1007/s11703-011-1133-z,Salt,True,M0435,True,True,Salt
+M0436,Triticum aestivum,tae-miR167a,43,A3249,30219055,Alkalinity,True,M0435,True,True,Alkalinity
+M0436,Triticum aestivum,tae-miR167a,44,A3250,30219055,Salt,True,M0435,True,True,Salt
+M0437,Triticum aestivum,tae-miR167b,29,A2205,27037862,Heat,True,M0437,True,True,Heat
+M0438,Triticum aestivum,tae-miR167c,9,A836,22508932,Cold,True,M0438,True,True,Cold
+M0439,Triticum aestivum,tae-miR169,7,A416,20573268,Heat,True,M0439,True,True,Heat
+M0439,Triticum aestivum,tae-miR169,16,A1277;A1278,24735552,Cold,True,M0439,True,True,Cold
+M0439,Triticum aestivum,tae-miR169,17,A1277;A1278,24735552,Cold,True,M0439,True,True,Cold
+M0439,Triticum aestivum,tae-miR169,35,A2701,28241738,Cold,True,M0439,True,True,Cold
+M0440,Triticum aestivum,tae-miR171a,36,A2702,28241738,Cold,True,M0440,True,True,Cold
+M0441,Triticum aestivum,tae-miR319,18,A1279,24735552,Cold,True,M0441,True,True,Cold
+M0441,Triticum aestivum,tae-miR319,27,A1472,25480755,Heat,True,M0441,True,True,Heat
+M0441,Triticum aestivum,tae-miR319,45,A3251,30219055,Alkalinity,True,M0441,True,True,Alkalinity
+M0441,Triticum aestivum,tae-miR319,46,A3252,30219055,Salt,True,M0441,True,True,Salt
+M0442,Triticum aestivum,tae-miR396a,10,A841,22508932,Cold,True,,True,False,Cold
+M0443,Triticum aestivum,tae-miR398,19,A1280,24735552,Cold,True,M0443,True,True,Cold
+M0443,Triticum aestivum,tae-miR398,20,A1281,24735552,Wounding,True,M0443,True,True,Wounding
+M0443,Triticum aestivum,tae-miR398,28,A1473,25480755,Heat,True,M0443,True,True,Heat
+M0443,Triticum aestivum,tae-miR398,32,A2492,27663608,Osmotic stress,True,M0443,True,True,Osmotic Stress
+M0444,Triticum aestivum,tae-miR399,21,A1282,24735552,Wounding,True,M0444,True,True,Wounding
+M0444,Triticum aestivum,tae-miR399,53,B135,https://link.springer.com/article/10.1007/s11703-011-1133-z,Salt,True,M0444,True,True,Salt
+M0445,Triticum aestivum,tae-miR408,41,A3155,29720988,Phosphate-deficiency,True,M0445,True,True,Phosphate-deficiency
+M0445,Triticum aestivum,tae-miR408,54,B136,https://link.springer.com/article/10.1007/s11703-011-1133-z,Salt,True,M0445,True,True,Salt
+M0446,Triticum aestivum,tae-miR5085,37,A2950,29046684,Drought,True,M0446,True,True,Drought
+M0447,Triticum aestivum,tae-miR5200,38,A2951,29046684,Drought,True,M0447,True,True,Drought
+M0448,Triticum aestivum,tae-miR6197,39,A2952,29046684,Drought,True,M0448,True,True,Drought
+M0449,Triticum aestivum,tae-miR9652,47,A3253,30219055,Alkalinity,True,M0449,True,True,Alkalinity
+M0449,Triticum aestivum,tae-miR9652,48,A3254,30219055,Salt,True,M0449,True,True,Salt
+M0450,Triticum aestivum,tae-miR9654a-3p,40,A2953,29046684,Drought,True,M0450,True,True,Drought
+M0451,Zea mays,zma-PC-3p-33282_23,69,A3423,30909604,Cadmium,True,M0451,True,True,Cadmium
+M0452,Zea mays,zma-miR156a-3p,83,B137,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12114,Heat,True,M0452,True,True,Heat
+M0453,Zea mays,zma-miR156b,74,A3433,31046674,Cadmium,True,M0453,True,True,Cadmium
+M0454,Zea mays,zma-miR156c,52,A2012,26572939,Phosphate-deficiency,True,M0454,True,True,Phosphate-deficiency
+M0455,Zea mays,zma-miR156f,53,A2013,26572939,Phosphate-deficiency,True,M0455,True,True,Phosphate-deficiency
+M0456,Zea mays,zma-miR156k,20,A875,22607471,Waterlogging,True,M0456,True,True,Waterlogging
+M0456,Zea mays,zma-miR156k,75,A3434,31046674,Cadmium,True,M0456,True,True,Cadmium
+M0457,Zea mays,zma-miR159a,54,A2014,26572939,Phosphate-deficiency,True,,True,False,Phosphate-deficiency
+M0458,Zea mays,zma-miR162,13,A788,22235323,Nitrogen-deficiency,True,,True,False,Nitrogen-deficiency
+M0459,Zea mays,zma-miR162a,3,A173,18952624,Salt,True,,True,False,Salt
+M0460,Zea mays,zma-miR166,2,A168,18669574,Waterlogging,True,,True,False,Waterlogging
+M0460,Zea mays,zma-miR166,12,A785,22211437,Nitrogen-deficiency,True,,True,False,Nitrogen-deficiency
+M0460,Zea mays,zma-miR166,70,A3425,30970661,Heat,True,,True,False,Heat
+M0460,Zea mays,zma-miR166,85,B139,https://www.scirp.org/journal/paperinformation.aspx?paperid=3472,Drought,True,,True,False,Drought
+M0460,Zea mays,zma-miR166,86,B142,https://www.scirp.org/journal/paperinformation.aspx?paperid=3472,Salt,True,,True,False,Salt
+M0461,Zea mays,zma-miR166a,21,A876,22607471,Waterlogging,True,,True,False,Waterlogging
+M0462,Zea mays,zma-miR166b,22,A877,22607471,Waterlogging,True,,True,False,Waterlogging
+M0463,Zea mays,zma-miR166d,76,A3435,31046674,Cadmium,True,,True,False,Cadmium
+M0464,Zea mays,zma-miR167,4,A175,18952624,Salt,True,,True,False,Salt
+M0464,Zea mays,zma-miR167,14,A789,22235323,Nitrogen-deficiency,True,,True,False,Nitrogen-deficiency
+M0464,Zea mays,zma-miR167,25,A1134,23814278,Drought,True,,True,False,Drought
+M0464,Zea mays,zma-miR167,87,B144,https://www.journals.uchicago.edu/doi/abs/10.1086/605122?journalCode=ijps,Drought,True,,True,False,Drought
+M0465,Zea mays,zma-miR167a,23,A878,22607471,Waterlogging,True,M0465,True,True,Waterlogging
+M0465,Zea mays,zma-miR167a,60,A2517,27717445,Cold,True,M0465,True,True,Cold
+M0466,Zea mays,zma-miR167b,61,A2518,27717445,Cold,True,M0466,True,True,Cold
+M0467,Zea mays,zma-miR167c,62,A2519,27717445,Cold,True,M0467,True,True,Cold
+M0468,Zea mays,zma-miR167d,26,A1135,23814278,Drought,True,M0468,True,True,Drought
+M0468,Zea mays,zma-miR167d,63,A2520,27717445,Cold,True,M0468,True,True,Cold
+M0469,Zea mays,zma-miR167f,77,A3436;A3437,31046674,Cadmium,True,M0469,True,True,Cadmium
+M0469,Zea mays,zma-miR167f,78,A3436;A3437,31046674,Cadmium,True,M0469,True,True,Cadmium
+M0470,Zea mays,zma-miR168,5,A176,18952624,Salt,True,M0470,True,True,Salt
+M0470,Zea mays,zma-miR168,7,A741,22132192,Nitrogen-deficiency,True,M0470,True,True,Nitrogen-deficiency
+M0470,Zea mays,zma-miR168,27,A1203,24413694,Salt,True,M0470,True,True,Salt
+M0470,Zea mays,zma-miR168,88,B145,https://www.journals.uchicago.edu/doi/abs/10.1086/605122?journalCode=ijps,Drought,True,M0470,True,True,Drought
+M0471,Zea mays,zma-miR168a,24,A879,22607471,Waterlogging,True,M0471,True,True,Waterlogging
+M0471,Zea mays,zma-miR168a,55,A2015,26572939,Phosphate-deficiency,True,M0471,True,True,Phosphate-deficiency
+M0472,Zea mays,zma-miR169,8,A742,22132192,Nitrogen-deficiency,True,M0472,True,True,Nitrogen-deficiency
+M0472,Zea mays,zma-miR169,15,A790,22235323,Nitrogen-deficiency,True,M0472,True,True,Nitrogen-deficiency
+M0472,Zea mays,zma-miR169,71,A3426,30970661,Heat,True,M0472,True,True,Heat
+M0473,Zea mays,zma-miR169a,28,A1425,25445264,Abscisic acid,True,M0473,True,True,Abscisic acid
+M0473,Zea mays,zma-miR169a,29,A1426,25445264,Drought,True,M0473,True,True,Drought
+M0473,Zea mays,zma-miR169a,30,A1427,25445264,Salt,True,M0473,True,True,Salt
+M0474,Zea mays,zma-miR169c,31,A1428,25445264,Abscisic acid,True,M0474,True,True,Abscisic acid
+M0474,Zea mays,zma-miR169c,32,A1429,25445264,Drought,True,M0474,True,True,Drought
+M0474,Zea mays,zma-miR169c,33,A1430,25445264,Salt,True,M0474,True,True,Salt
+M0474,Zea mays,zma-miR169c,56,A2016,26572939,Phosphate-deficiency,True,M0474,True,True,Phosphate-deficiency
+M0475,Zea mays,zma-miR169f,34,A1431,25445264,Abscisic acid,True,M0475,True,True,Abscisic acid
+M0475,Zea mays,zma-miR169f,35,A1432,25445264,Drought,True,M0475,True,True,Drought
+M0475,Zea mays,zma-miR169f,36,A1433,25445264,Salt,True,M0475,True,True,Salt
+M0476,Zea mays,zma-miR169h,57,A2017,26572939,Phosphate-deficiency,True,M0476,True,True,Phosphate-deficiency
+M0477,Zea mays,zma-miR169i,37,A1434,25445264,Abscisic acid,True,M0477,True,True,Abscisic acid
+M0477,Zea mays,zma-miR169i,38,A1435,25445264,Drought,True,M0477,True,True,Drought
+M0477,Zea mays,zma-miR169i,39,A1436,25445264,Salt,True,M0477,True,True,Salt
+M0478,Zea mays,zma-miR169l,40,A1437,25445264,Abscisic acid,True,M0478,True,True,Abscisic acid
+M0478,Zea mays,zma-miR169l,41,A1438,25445264,Drought,True,M0478,True,True,Drought
+M0478,Zea mays,zma-miR169l,42,A1439,25445264,Salt,True,M0478,True,True,Salt
+M0478,Zea mays,zma-miR169l,67,A3421,30909604,Cadmium,True,M0478,True,True,Cadmium
+M0479,Zea mays,zma-miR169o,43,A1440,25445264,Abscisic acid,True,M0479,True,True,Abscisic acid
+M0479,Zea mays,zma-miR169o,44,A1441,25445264,Drought,True,M0479,True,True,Drought
+M0479,Zea mays,zma-miR169o,45,A1442,25445264,Salt,True,M0479,True,True,Salt
+M0480,Zea mays,zma-miR169p,46,A1443,25445264,Abscisic acid,True,M0480,True,True,Abscisic acid
+M0480,Zea mays,zma-miR169p,47,A1444,25445264,Drought,True,M0480,True,True,Drought
+M0480,Zea mays,zma-miR169p,48,A1445,25445264,Salt,True,M0480,True,True,Salt
+M0481,Zea mays,zma-miR169q,49,A1446,25445264,Abscisic acid,True,M0481,True,True,Abscisic acid
+M0481,Zea mays,zma-miR169q,50,A1447,25445264,Drought,True,M0481,True,True,Drought
+M0481,Zea mays,zma-miR169q,51,A1448,25445264,Salt,True,M0481,True,True,Salt
+M0482,Zea mays,zma-miR171b,79,A3438;A3439,31046674,Cadmium,True,,True,False,Cadmium
+M0482,Zea mays,zma-miR171b,80,A3438;A3439,31046674,Cadmium,True,,True,False,Cadmium
+M0483,Zea mays,zma-miR171h,64,A2522,27717445,Cold,True,,True,False,Cold
+M0484,Zea mays,zma-miR171k,65,A2523,27717445,Cold,True,,True,False,Cold
+M0485,Zea mays,zma-miR172,9,A743,22132192,Nitrogen-deficiency,True,,True,False,Nitrogen-deficiency
+M0486,Zea mays,zma-miR2275b-3p_1ss22AG,89,B148,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12114,Heat,True,,True,False,Heat
+M0487,Zea mays,zma-miR2275b-3p_R-5,90,B149,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12114,Heat,True,,True,False,Heat
+M0488,Zea mays,zma-miR393b,81,A3440;A3441,31046674,Cadmium,True,M0488,True,True,Cadmium
+M0488,Zea mays,zma-miR393b,82,A3440;A3441,31046674,Cadmium,True,M0488,True,True,Cadmium
+M0489,Zea mays,zma-miR395a-5p_R-1,68,A3422,30909604,Cadmium,True,,True,False,Cadmium
+M0490,Zea mays,zma-miR396a,58,A2018,26572939,Phosphate-deficiency,True,M0490,True,True,Phosphate-deficiency
+M0491,Zea mays,zma-miR396c,59,A2019,26572939,Phosphate-deficiency,True,M0491,True,True,Phosphate-deficiency
+M0492,Zea mays,zma-miR396d,6,A178,18952624,Salt,True,M0492,True,True,Salt
+M0493,Zea mays,zma-miR397,10,A746,22132192,Nitrogen-deficiency,True,M0493,True,True,Nitrogen-deficiency
+M0494,Zea mays,zma-miR397a,16,A792,22235323,Nitrogen-deficiency,True,M0494,True,True,Nitrogen-deficiency
+M0495,Zea mays,zma-miR397b,17,A793,22235323,Nitrogen-deficiency,True,M0495,True,True,Nitrogen-deficiency
+M0496,Zea mays,zma-miR399b,19,A857,22562381,Phosphate-deficiency,True,,True,False,Phosphate-deficiency
+M0497,Zea mays,zma-miR408b,18,A795,22235323,Nitrogen-deficiency,True,,True,False,Nitrogen-deficiency
+M0498,Zea mays,zma-miR529-5p_1ss21TC,84,B138,https://onlinelibrary.wiley.com/doi/abs/10.1111/jac.12114,Heat,True,,True,False,Heat
+M0499,Zea mays,zma-miR827,11,A751,22132192,Nitrogen-deficiency,True,,True,False,Nitrogen-deficiency
+M0499,Zea mays,zma-miR827,66,A2526,27717445,Cold,True,,True,False,Cold
+M0500,Zea mays,zma-miRn202,72,A3428,30970661,Heat,True,M0500,True,True,Heat
+M0501,Zea mays,zma-miRn248,73,A3429,30970661,Heat,True,,True,False,Heat

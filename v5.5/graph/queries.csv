@@ -1,0 +1,488 @@
+﻿split,mode,stress,group,positives,controls,defined
+primary,stress,Cadmium,0,1,118,1
+primary,stress,Cold,0,5,94,1
+primary,stress,Drought,0,5,82,1
+primary,stress,Heat,0,3,87,1
+primary,stress,High light,0,5,75,1
+primary,stress,Osmotic stress,0,1,115,1
+primary,stress,Salt,0,3,80,1
+primary,species,Cadmium,Oryza sativa,1,9,1
+primary,species,Cold,Arabidopsis thaliana,3,66,1
+primary,species,Cold,Populus trichocarpa,2,9,1
+primary,species,Drought,Arabidopsis thaliana,3,64,1
+primary,species,Drought,Gossypium hirsutum,1,3,1
+primary,species,Drought,Populus trichocarpa,1,1,1
+primary,species,Heat,Arabidopsis thaliana,3,56,1
+primary,species,High light,Arabidopsis thaliana,5,45,1
+primary,species,Osmotic stress,Medicago truncatula,1,0,0
+primary,species,Salt,Arabidopsis thaliana,3,55,1
+primary,degree,Cadmium,0,1,12,1
+primary,degree,Cold,0,2,11,1
+primary,degree,Cold,1,1,67,1
+primary,degree,Cold,2,1,14,1
+primary,degree,Cold,4,1,0,0
+primary,degree,Drought,0,1,9,1
+primary,degree,Drought,1,2,57,1
+primary,degree,Drought,2,2,13,1
+primary,degree,Heat,0,1,8,1
+primary,degree,Heat,1,2,66,1
+primary,degree,High light,0,2,6,1
+primary,degree,High light,1,2,57,1
+primary,degree,High light,2,1,11,1
+primary,degree,Osmotic stress,1,1,74,1
+primary,degree,Salt,0,1,10,1
+primary,degree,Salt,1,2,56,1
+cv/01,stress,Abscisic acid,0,1,143,1
+cv/01,stress,Cold,0,1,120,1
+cv/01,stress,Drought,0,7,107,1
+cv/01,stress,Heat,0,4,103,1
+cv/01,stress,High light,0,3,99,1
+cv/01,stress,Phosphate-deficiency,0,1,142,1
+cv/01,stress,Photoperiod,0,2,145,1
+cv/01,stress,Salt,0,4,114,1
+cv/01,species,Abscisic acid,Arabidopsis thaliana,1,101,1
+cv/01,species,Cold,Arabidopsis thaliana,1,86,1
+cv/01,species,Drought,Arabidopsis thaliana,2,82,1
+cv/01,species,Drought,Gossypium hirsutum,1,3,1
+cv/01,species,Drought,Populus trichocarpa,3,1,1
+cv/01,species,Drought,Zea mays,1,0,0
+cv/01,species,Heat,Arabidopsis thaliana,4,65,1
+cv/01,species,High light,Arabidopsis thaliana,3,58,1
+cv/01,species,Phosphate-deficiency,Oryza sativa,1,14,1
+cv/01,species,Photoperiod,Oryza sativa,2,15,1
+cv/01,species,Salt,Arabidopsis thaliana,3,77,1
+cv/01,species,Salt,Medicago truncatula,1,0,0
+cv/01,degree,Abscisic acid,0,1,23,1
+cv/01,degree,Cold,2,1,22,1
+cv/01,degree,Drought,0,5,17,1
+cv/01,degree,Drought,1,2,67,1
+cv/01,degree,Heat,1,3,61,1
+cv/01,degree,Heat,2,1,19,1
+cv/01,degree,High light,0,1,21,1
+cv/01,degree,High light,1,2,59,1
+cv/01,degree,Phosphate-deficiency,0,1,24,1
+cv/01,degree,Photoperiod,0,2,22,1
+cv/01,degree,Salt,0,1,21,1
+cv/01,degree,Salt,1,3,72,1
+cv/02,stress,Cold,0,2,118,1
+cv/02,stress,Drought,0,5,105,1
+cv/02,stress,Heat,0,4,108,1
+cv/02,stress,High light,0,5,100,1
+cv/02,stress,Light,0,1,138,1
+cv/02,stress,Nitrogen-deficiency,0,1,141,1
+cv/02,stress,Salt,0,5,112,1
+cv/02,species,Cold,Arabidopsis thaliana,1,85,1
+cv/02,species,Cold,Populus trichocarpa,1,6,1
+cv/02,species,Drought,Arabidopsis thaliana,3,81,1
+cv/02,species,Drought,Populus trichocarpa,2,0,0
+cv/02,species,Heat,Arabidopsis thaliana,3,69,1
+cv/02,species,Heat,Triticum aestivum,1,0,0
+cv/02,species,High light,Arabidopsis thaliana,5,58,1
+cv/02,species,Light,Arabidopsis thaliana,1,99,1
+cv/02,species,Nitrogen-deficiency,Oryza sativa,1,9,1
+cv/02,species,Salt,Arabidopsis thaliana,5,76,1
+cv/02,degree,Cold,0,1,21,1
+cv/02,degree,Cold,1,1,71,1
+cv/02,degree,Drought,0,2,19,1
+cv/02,degree,Drought,1,3,63,1
+cv/02,degree,Heat,0,4,20,1
+cv/02,degree,High light,0,3,20,1
+cv/02,degree,High light,2,1,21,1
+cv/02,degree,High light,3,1,3,1
+cv/02,degree,Light,0,1,22,1
+cv/02,degree,Nitrogen-deficiency,0,1,22,1
+cv/02,degree,Salt,0,2,21,1
+cv/02,degree,Salt,1,2,70,1
+cv/02,degree,Salt,3,1,4,1
+cv/03,stress,Cadmium,0,2,137,1
+cv/03,stress,Cold,0,5,122,1
+cv/03,stress,Drought,0,2,109,1
+cv/03,stress,Heat,0,3,105,1
+cv/03,stress,High light,0,3,101,1
+cv/03,stress,Hypoxic stress,0,1,150,1
+cv/03,stress,Light,0,2,143,1
+cv/03,stress,Nitrogen-deficiency,0,1,138,1
+cv/03,stress,Salt,0,4,111,1
+cv/03,species,Cadmium,Oryza sativa,2,10,1
+cv/03,species,Cold,Arabidopsis thaliana,4,88,1
+cv/03,species,Cold,Populus trichocarpa,1,9,1
+cv/03,species,Drought,Oryza sativa,1,16,1
+cv/03,species,Drought,Zea mays,1,0,0
+cv/03,species,Heat,Arabidopsis thaliana,3,67,1
+cv/03,species,High light,Arabidopsis thaliana,3,57,1
+cv/03,species,Hypoxic stress,Arabidopsis thaliana,1,106,1
+cv/03,species,Light,Arabidopsis thaliana,2,101,1
+cv/03,species,Nitrogen-deficiency,Oryza sativa,1,10,1
+cv/03,species,Salt,Arabidopsis thaliana,2,75,1
+cv/03,species,Salt,Gossypium hirsutum,1,3,1
+cv/03,species,Salt,Medicago truncatula,1,0,0
+cv/03,degree,Cadmium,0,2,17,1
+cv/03,degree,Cold,0,2,17,1
+cv/03,degree,Cold,1,2,81,1
+cv/03,degree,Cold,2,1,21,1
+cv/03,degree,Drought,0,2,15,1
+cv/03,degree,Heat,1,3,68,1
+cv/03,degree,High light,0,2,15,1
+cv/03,degree,High light,1,1,63,1
+cv/03,degree,Hypoxic stress,0,1,19,1
+cv/03,degree,Light,0,2,18,1
+cv/03,degree,Nitrogen-deficiency,0,1,17,1
+cv/03,degree,Salt,0,1,17,1
+cv/03,degree,Salt,1,2,75,1
+cv/03,degree,Salt,2,1,18,1
+cv/04,stress,Cold,0,2,122,1
+cv/04,stress,Drought,0,5,111,1
+cv/04,stress,Heat,0,1,107,1
+cv/04,stress,High light,0,9,101,1
+cv/04,stress,Nitrogen-deficiency,0,2,139,1
+cv/04,stress,Salt,0,3,110,1
+cv/04,stress,red light,0,1,148,1
+cv/04,species,Cold,Arabidopsis thaliana,2,88,1
+cv/04,species,Drought,Arabidopsis thaliana,3,87,1
+cv/04,species,Drought,Populus trichocarpa,2,1,1
+cv/04,species,Heat,Arabidopsis thaliana,1,69,1
+cv/04,species,High light,Arabidopsis thaliana,9,59,1
+cv/04,species,Nitrogen-deficiency,Oryza sativa,2,9,1
+cv/04,species,Salt,Arabidopsis thaliana,3,75,1
+cv/04,species,red light,Arabidopsis thaliana,1,105,1
+cv/04,degree,Cold,1,2,80,1
+cv/04,degree,Drought,0,3,18,1
+cv/04,degree,Drought,1,1,72,1
+cv/04,degree,Drought,2,1,19,1
+cv/04,degree,Heat,1,1,72,1
+cv/04,degree,High light,0,2,14,1
+cv/04,degree,High light,1,5,65,1
+cv/04,degree,High light,2,2,20,1
+cv/04,degree,Nitrogen-deficiency,0,2,19,1
+cv/04,degree,Salt,0,2,17,1
+cv/04,degree,Salt,1,1,74,1
+cv/04,degree,red light,0,1,19,1
+cv/05,stress,Auxin,0,1,142,1
+cv/05,stress,Cadmium,0,1,138,1
+cv/05,stress,Cold,0,4,121,1
+cv/05,stress,Drought,0,2,106,1
+cv/05,stress,Heat,0,5,112,1
+cv/05,stress,High light,0,5,102,1
+cv/05,stress,Light,0,1,137,1
+cv/05,stress,Nitrogen-deficiency,0,1,138,1
+cv/05,stress,Phosphate-deficiency,0,1,138,1
+cv/05,stress,Salt,0,2,112,1
+cv/05,species,Auxin,Arabidopsis thaliana,1,102,1
+cv/05,species,Cadmium,Oryza sativa,1,9,1
+cv/05,species,Cold,Arabidopsis thaliana,2,87,1
+cv/05,species,Cold,Gossypium hirsutum,2,2,1
+cv/05,species,Drought,Arabidopsis thaliana,2,81,1
+cv/05,species,Heat,Arabidopsis thaliana,5,71,1
+cv/05,species,High light,Arabidopsis thaliana,5,60,1
+cv/05,species,Light,Arabidopsis thaliana,1,94,1
+cv/05,species,Nitrogen-deficiency,Oryza sativa,1,7,1
+cv/05,species,Phosphate-deficiency,Oryza sativa,1,13,1
+cv/05,species,Salt,Arabidopsis thaliana,1,78,1
+cv/05,species,Salt,Medicago truncatula,1,0,0
+cv/05,degree,Auxin,0,1,16,1
+cv/05,degree,Cadmium,0,1,15,1
+cv/05,degree,Cold,0,2,14,1
+cv/05,degree,Cold,1,1,84,1
+cv/05,degree,Cold,2,1,22,1
+cv/05,degree,Drought,1,2,70,1
+cv/05,degree,Heat,0,2,14,1
+cv/05,degree,Heat,1,2,78,1
+cv/05,degree,Heat,3,1,1,1
+cv/05,degree,High light,0,4,10,1
+cv/05,degree,High light,1,1,73,1
+cv/05,degree,Light,0,1,14,1
+cv/05,degree,Nitrogen-deficiency,1,1,87,1
+cv/05,degree,Phosphate-deficiency,1,1,87,1
+cv/05,degree,Salt,1,2,74,1
+cv/06,stress,Cadmium,0,1,141,1
+cv/06,stress,Cold,0,2,119,1
+cv/06,stress,Drought,0,5,107,1
+cv/06,stress,Heat,0,4,111,1
+cv/06,stress,High light,0,5,103,1
+cv/06,stress,Light,0,1,134,1
+cv/06,stress,Salt,0,5,112,1
+cv/06,species,Cadmium,Oryza sativa,1,9,1
+cv/06,species,Cold,Arabidopsis thaliana,2,85,1
+cv/06,species,Drought,Arabidopsis thaliana,5,81,1
+cv/06,species,Heat,Arabidopsis thaliana,3,71,1
+cv/06,species,Heat,Gossypium hirsutum,1,4,1
+cv/06,species,High light,Arabidopsis thaliana,5,61,1
+cv/06,species,Light,Arabidopsis thaliana,1,93,1
+cv/06,species,Salt,Arabidopsis thaliana,4,76,1
+cv/06,species,Salt,Gossypium hirsutum,1,3,1
+cv/06,degree,Cadmium,0,1,18,1
+cv/06,degree,Cold,1,1,80,1
+cv/06,degree,Cold,2,1,22,1
+cv/06,degree,Drought,0,1,15,1
+cv/06,degree,Drought,1,1,74,1
+cv/06,degree,Drought,2,2,17,1
+cv/06,degree,Drought,4,1,0,0
+cv/06,degree,Heat,0,1,15,1
+cv/06,degree,Heat,1,2,74,1
+cv/06,degree,Heat,2,1,21,1
+cv/06,degree,High light,0,2,15,1
+cv/06,degree,High light,1,2,66,1
+cv/06,degree,High light,2,1,20,1
+cv/06,degree,Light,0,1,18,1
+cv/06,degree,Salt,0,1,17,1
+cv/06,degree,Salt,1,3,76,1
+cv/06,degree,Salt,2,1,18,1
+cv/07,stress,Cold,0,5,120,1
+cv/07,stress,Drought,0,3,106,1
+cv/07,stress,Heat,0,6,106,1
+cv/07,stress,High light,0,5,101,1
+cv/07,stress,Nitrogen-deficiency,0,1,138,1
+cv/07,stress,Phosphate-deficiency,0,1,140,1
+cv/07,stress,Salt,0,1,113,1
+cv/07,species,Cold,Arabidopsis thaliana,4,85,1
+cv/07,species,Cold,Oryza sativa,1,16,1
+cv/07,species,Drought,Populus trichocarpa,3,1,1
+cv/07,species,Heat,Arabidopsis thaliana,6,67,1
+cv/07,species,High light,Arabidopsis thaliana,5,59,1
+cv/07,species,Nitrogen-deficiency,Oryza sativa,1,10,1
+cv/07,species,Phosphate-deficiency,Hordeum vulgare,1,0,0
+cv/07,species,Salt,Arabidopsis thaliana,1,76,1
+cv/07,degree,Cold,0,3,20,1
+cv/07,degree,Cold,1,2,77,1
+cv/07,degree,Drought,0,3,18,1
+cv/07,degree,Heat,0,2,18,1
+cv/07,degree,Heat,1,3,66,1
+cv/07,degree,Heat,2,1,18,1
+cv/07,degree,High light,0,2,19,1
+cv/07,degree,High light,1,3,60,1
+cv/07,degree,Nitrogen-deficiency,0,1,23,1
+cv/07,degree,Phosphate-deficiency,0,1,22,1
+cv/07,degree,Salt,0,1,19,1
+cv/08,stress,Cold,0,2,119,1
+cv/08,stress,Drought,0,3,105,1
+cv/08,stress,Heat,0,5,107,1
+cv/08,stress,High light,0,3,98,1
+cv/08,stress,Light,0,1,139,1
+cv/08,stress,Phosphate-deficiency,0,2,144,1
+cv/08,stress,Salt,0,6,109,1
+cv/08,species,Cold,Arabidopsis thaliana,1,86,1
+cv/08,species,Cold,Gossypium hirsutum,1,1,1
+cv/08,species,Drought,Arabidopsis thaliana,2,81,1
+cv/08,species,Drought,Populus trichocarpa,1,1,1
+cv/08,species,Heat,Arabidopsis thaliana,4,68,1
+cv/08,species,Heat,Triticum aestivum,1,0,0
+cv/08,species,High light,Arabidopsis thaliana,3,58,1
+cv/08,species,Light,Arabidopsis thaliana,1,96,1
+cv/08,species,Phosphate-deficiency,Arabidopsis thaliana,1,105,1
+cv/08,species,Phosphate-deficiency,Oryza sativa,1,13,1
+cv/08,species,Salt,Arabidopsis thaliana,5,77,1
+cv/08,species,Salt,Oryza sativa,1,13,1
+cv/08,degree,Cold,2,2,18,1
+cv/08,degree,Drought,0,2,16,1
+cv/08,degree,Drought,1,1,69,1
+cv/08,degree,Heat,0,3,14,1
+cv/08,degree,Heat,1,2,75,1
+cv/08,degree,High light,0,3,14,1
+cv/08,degree,Light,0,1,19,1
+cv/08,degree,Phosphate-deficiency,0,1,20,1
+cv/08,degree,Phosphate-deficiency,1,1,87,1
+cv/08,degree,Salt,0,3,17,1
+cv/08,degree,Salt,1,3,73,1
+cv/09,stress,Cold,0,1,120,1
+cv/09,stress,Drought,0,3,111,1
+cv/09,stress,Heat,0,6,105,1
+cv/09,stress,High light,0,5,102,1
+cv/09,stress,Nitrogen-deficiency,0,1,142,1
+cv/09,stress,Osmotic stress,0,2,140,1
+cv/09,stress,Salt,0,3,108,1
+cv/09,stress,cytokinins,0,1,148,1
+cv/09,species,Cold,Arabidopsis thaliana,1,85,1
+cv/09,species,Drought,Arabidopsis thaliana,2,85,1
+cv/09,species,Drought,Zea mays,1,0,0
+cv/09,species,Heat,Arabidopsis thaliana,6,68,1
+cv/09,species,High light,Arabidopsis thaliana,5,60,1
+cv/09,species,Nitrogen-deficiency,Oryza sativa,1,10,1
+cv/09,species,Osmotic stress,Medicago truncatula,2,0,0
+cv/09,species,Salt,Arabidopsis thaliana,3,73,1
+cv/09,species,cytokinins,Arabidopsis thaliana,1,105,1
+cv/09,degree,Cold,2,1,20,1
+cv/09,degree,Drought,0,2,14,1
+cv/09,degree,Drought,1,1,75,1
+cv/09,degree,Heat,0,4,11,1
+cv/09,degree,Heat,1,1,79,1
+cv/09,degree,Heat,2,1,12,1
+cv/09,degree,High light,0,4,11,1
+cv/09,degree,High light,1,1,74,1
+cv/09,degree,Nitrogen-deficiency,1,1,92,1
+cv/09,degree,Osmotic stress,1,2,91,1
+cv/09,degree,Salt,1,2,75,1
+cv/09,degree,Salt,2,1,14,1
+cv/09,degree,cytokinins,0,1,16,1
+cv/10,stress,Cadmium,0,1,139,1
+cv/10,stress,Cold,0,4,119,1
+cv/10,stress,Drought,0,5,107,1
+cv/10,stress,Heat,0,3,107,1
+cv/10,stress,High light,0,5,100,1
+cv/10,stress,Osmotic stress,0,1,144,1
+cv/10,stress,Salt,0,3,111,1
+cv/10,species,Cadmium,Oryza sativa,1,12,1
+cv/10,species,Cold,Arabidopsis thaliana,2,84,1
+cv/10,species,Cold,Populus trichocarpa,2,9,1
+cv/10,species,Drought,Arabidopsis thaliana,3,83,1
+cv/10,species,Drought,Gossypium hirsutum,1,3,1
+cv/10,species,Drought,Populus trichocarpa,1,1,1
+cv/10,species,Heat,Arabidopsis thaliana,3,66,1
+cv/10,species,High light,Arabidopsis thaliana,5,58,1
+cv/10,species,Osmotic stress,Medicago truncatula,1,0,0
+cv/10,species,Salt,Arabidopsis thaliana,3,76,1
+cv/10,degree,Cadmium,0,1,18,1
+cv/10,degree,Cold,0,3,16,1
+cv/10,degree,Cold,4,1,0,0
+cv/10,degree,Drought,1,3,75,1
+cv/10,degree,Drought,2,2,17,1
+cv/10,degree,Heat,0,1,18,1
+cv/10,degree,Heat,1,2,73,1
+cv/10,degree,High light,0,2,15,1
+cv/10,degree,High light,1,2,64,1
+cv/10,degree,High light,2,1,19,1
+cv/10,degree,Osmotic stress,1,1,89,1
+cv/10,degree,Salt,0,1,16,1
+cv/10,degree,Salt,1,2,78,1
+cold_lnc,stress,Cold,0,1,121,1
+cold_lnc,stress,Drought,0,3,111,1
+cold_lnc,stress,Heat,0,4,107,1
+cold_lnc,stress,High light,0,8,100,1
+cold_lnc,stress,Light,0,1,142,1
+cold_lnc,stress,Salt,0,4,115,1
+cold_lnc,species,Cold,Arabidopsis thaliana,1,85,1
+cold_lnc,species,Drought,Arabidopsis thaliana,1,87,1
+cold_lnc,species,Drought,Populus trichocarpa,2,1,1
+cold_lnc,species,Heat,Arabidopsis thaliana,3,69,1
+cold_lnc,species,Heat,Gossypium hirsutum,1,4,1
+cold_lnc,species,High light,Arabidopsis thaliana,8,60,1
+cold_lnc,species,Light,Arabidopsis thaliana,1,99,1
+cold_lnc,species,Salt,Arabidopsis thaliana,4,77,1
+cold_lnc,degree,Cold,0,1,28,1
+cold_lnc,degree,Drought,0,3,23,1
+cold_lnc,degree,Heat,0,4,23,1
+cold_lnc,degree,High light,0,8,17,1
+cold_lnc,degree,Light,0,1,30,1
+cold_lnc,degree,Salt,0,4,23,1
+cold_stress,stress,Heat,0,41,113,1
+cold_stress,stress,red light,0,1,153,1
+cold_stress,species,Heat,Arabidopsis thaliana,38,72,1
+cold_stress,species,Heat,Gossypium hirsutum,1,4,1
+cold_stress,species,Heat,Triticum aestivum,2,0,0
+cold_stress,species,red light,Arabidopsis thaliana,1,109,1
+cold_stress,degree,Heat,0,22,16,1
+cold_stress,degree,Heat,1,14,79,1
+cold_stress,degree,Heat,2,4,16,1
+cold_stress,degree,Heat,3,1,2,1
+cold_stress,degree,red light,0,1,37,1
+loso/01,stress,Abscisic acid,0,1,152,1
+loso/01,stress,Auxin,0,1,151,1
+loso/01,stress,Cold,0,20,126,1
+loso/01,stress,Drought,0,22,112,1
+loso/01,stress,Heat,0,38,108,1
+loso/01,stress,High light,0,48,105,1
+loso/01,stress,Hypoxic stress,0,1,152,1
+loso/01,stress,Light,0,6,147,1
+loso/01,stress,Phosphate-deficiency,0,1,147,1
+loso/01,stress,Salt,0,30,116,1
+loso/01,stress,cytokinins,0,1,151,1
+loso/01,stress,red light,0,1,153,1
+loso/01,species,Abscisic acid,Arabidopsis thaliana,1,109,1
+loso/01,species,Auxin,Arabidopsis thaliana,1,109,1
+loso/01,species,Cold,Arabidopsis thaliana,20,90,1
+loso/01,species,Drought,Arabidopsis thaliana,22,88,1
+loso/01,species,Heat,Arabidopsis thaliana,38,72,1
+loso/01,species,High light,Arabidopsis thaliana,48,62,1
+loso/01,species,Hypoxic stress,Arabidopsis thaliana,1,109,1
+loso/01,species,Light,Arabidopsis thaliana,6,104,1
+loso/01,species,Phosphate-deficiency,Arabidopsis thaliana,1,109,1
+loso/01,species,Salt,Arabidopsis thaliana,30,80,1
+loso/01,species,cytokinins,Arabidopsis thaliana,1,109,1
+loso/01,species,red light,Arabidopsis thaliana,1,109,1
+loso/01,degree,Abscisic acid,0,1,114,1
+loso/01,degree,Auxin,0,1,114,1
+loso/01,degree,Cold,0,20,95,1
+loso/01,degree,Drought,0,22,91,1
+loso/01,degree,Heat,0,38,75,1
+loso/01,degree,High light,0,48,67,1
+loso/01,degree,Hypoxic stress,0,1,114,1
+loso/01,degree,Light,0,6,109,1
+loso/01,degree,Phosphate-deficiency,0,1,114,1
+loso/01,degree,Salt,0,30,85,1
+loso/01,degree,cytokinins,0,1,114,1
+loso/01,degree,red light,0,1,114,1
+loso/02,stress,Cold,0,3,124,1
+loso/02,stress,Drought,0,2,108,1
+loso/02,stress,Heat,0,1,107,1
+loso/02,stress,Salt,0,2,116,1
+loso/02,species,Cold,Gossypium hirsutum,3,2,1
+loso/02,species,Drought,Gossypium hirsutum,2,3,1
+loso/02,species,Heat,Gossypium hirsutum,1,4,1
+loso/02,species,Salt,Gossypium hirsutum,2,3,1
+loso/02,degree,Cold,0,3,14,1
+loso/02,degree,Drought,0,2,11,1
+loso/02,degree,Heat,0,1,15,1
+loso/02,degree,Salt,0,2,14,1
+loso/03,stress,Phosphate-deficiency,0,1,144,1
+loso/03,species,Phosphate-deficiency,Hordeum vulgare,1,0,0
+loso/03,degree,Phosphate-deficiency,0,1,11,1
+loso/04,stress,Osmotic stress,0,3,144,1
+loso/04,stress,Salt,0,3,114,1
+loso/04,species,Osmotic stress,Medicago truncatula,3,0,0
+loso/04,species,Salt,Medicago truncatula,3,0,0
+loso/04,degree,Osmotic stress,0,3,11,1
+loso/04,degree,Salt,0,3,11,1
+loso/05,stress,Cadmium,0,5,143,1
+loso/05,stress,Cold,0,1,121,1
+loso/05,stress,Drought,0,1,114,1
+loso/05,stress,Nitrogen-deficiency,0,7,143,1
+loso/05,stress,Phosphate-deficiency,0,3,141,1
+loso/05,stress,Photoperiod,0,2,147,1
+loso/05,stress,Salt,0,1,116,1
+loso/05,species,Cadmium,Oryza sativa,5,12,1
+loso/05,species,Cold,Oryza sativa,1,16,1
+loso/05,species,Drought,Oryza sativa,1,16,1
+loso/05,species,Nitrogen-deficiency,Oryza sativa,7,10,1
+loso/05,species,Phosphate-deficiency,Oryza sativa,3,14,1
+loso/05,species,Photoperiod,Oryza sativa,2,15,1
+loso/05,species,Salt,Oryza sativa,1,16,1
+loso/05,degree,Cadmium,0,5,21,1
+loso/05,degree,Cold,0,1,24,1
+loso/05,degree,Drought,0,1,22,1
+loso/05,degree,Nitrogen-deficiency,0,7,19,1
+loso/05,degree,Phosphate-deficiency,0,3,21,1
+loso/05,degree,Photoperiod,0,2,23,1
+loso/05,degree,Salt,0,1,25,1
+loso/06,stress,Cold,0,4,124,1
+loso/06,stress,Drought,0,12,109,1
+loso/06,species,Cold,Populus trichocarpa,4,9,1
+loso/06,species,Drought,Populus trichocarpa,12,1,1
+loso/06,degree,Cold,0,4,19,1
+loso/06,degree,Drought,0,12,11,1
+loso/07,stress,Heat,0,2,110,1
+loso/07,species,Heat,Triticum aestivum,2,0,0
+loso/07,degree,Heat,0,2,12,1
+loso/08,stress,Drought,0,3,112,1
+loso/08,species,Drought,Zea mays,3,0,0
+loso/08,degree,Drought,0,3,11,1
+multi,stress,Drought,0,40,114,1
+multi,stress,Light,0,6,148,1
+multi,stress,Salt,0,36,118,1
+multi,species,Drought,Arabidopsis thaliana,22,88,1
+multi,species,Drought,Gossypium hirsutum,2,3,1
+multi,species,Drought,Oryza sativa,1,16,1
+multi,species,Drought,Populus trichocarpa,12,1,1
+multi,species,Drought,Zea mays,3,0,0
+multi,species,Light,Arabidopsis thaliana,6,104,1
+multi,species,Salt,Arabidopsis thaliana,30,80,1
+multi,species,Salt,Gossypium hirsutum,2,3,1
+multi,species,Salt,Medicago truncatula,3,0,0
+multi,species,Salt,Oryza sativa,1,16,1
+multi,degree,Drought,0,24,21,1
+multi,degree,Drought,1,11,79,1
+multi,degree,Drought,2,4,13,1
+multi,degree,Drought,3,1,1,1
+multi,degree,Light,0,6,39,1
+multi,degree,Salt,0,14,31,1
+multi,degree,Salt,1,18,72,1
+multi,degree,Salt,2,3,14,1
+multi,degree,Salt,3,1,1,1

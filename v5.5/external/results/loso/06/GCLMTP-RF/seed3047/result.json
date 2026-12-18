@@ -1,0 +1,9 @@
+{
+  "split": "loso/06",
+  "model": "GCLMTP-RF",
+  "seed": 3047,
+  "best_epoch": 4,
+  "epochs": 24,
+  "best_loss": 0.1998016050090714,
+  "seconds": 107.0
+}

@@ -1,4 +1,8 @@
-# CW-HGT: Predicting Plant lncRNA–Abiotic Stress Associations via Causal Walk Heterogeneous Graph Transformer
+# CW-HGT: A Community-Guided Walk for Heterogeneous Graph Sparsification in Plant lncRNA–Abiotic Stress Association Prediction
+
+**Current manuscript:** use [v5.5](v5.5/) for the PyTorch Geometric implementation, processed data (610 nodes, 226 target associations), frozen splits and results. Run commands from that directory.
+
+## Historical version (not used for the revised manuscript)
 
 Official implementation, processed datasets, frozen evaluation splits, and experimental results for:
 

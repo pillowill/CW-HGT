@@ -1,0 +1,8 @@
+{
+  "split": "loso/05",
+  "model": "MHRWR",
+  "seed": 0,
+  "iterations": 10,
+  "max_delta": 2.8624895540620326e-07,
+  "seconds": 1.03
+}

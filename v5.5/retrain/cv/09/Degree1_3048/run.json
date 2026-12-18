@@ -1,0 +1,23 @@
+{
+  "arm": "Degree1",
+  "seed": 3048,
+  "init": "b33bec1b7b26bb8bfb133fdfc6464623666a270d094c57ef685ced58ea3b954e",
+  "best_epoch": 54,
+  "epochs": 74,
+  "best_loss": 0.21218186616897583,
+  "seconds": 34.22,
+  "test_auc": 0.8657024793388429,
+  "split": "cv/09",
+  "neg": "A2",
+  "edge_counts": {
+    "l_l": 65,
+    "l_m": 198,
+    "l_s": 182,
+    "m_l": 198,
+    "m_m": 169,
+    "m_s": 689,
+    "s_l": 182,
+    "s_m": 689,
+    "s_s": 19
+  }
+}

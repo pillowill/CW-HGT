@@ -1,0 +1,201 @@
+split,group,method,seed,stress,n,controls,auc,ap
+loso/01,Arabidopsis thaliana,StressDegree,0,Abscisic acid,1,109,0.5,0.00909090909090909
+loso/01,Arabidopsis thaliana,StressDegree,0,Auxin,1,109,0.5,0.00909090909090909
+loso/01,Arabidopsis thaliana,StressDegree,0,Cold,20,90,0.5,0.1818181818181818
+loso/01,Arabidopsis thaliana,StressDegree,0,Drought,22,88,0.5,0.20000000000000007
+loso/01,Arabidopsis thaliana,StressDegree,0,Heat,38,72,0.5,0.3454545454545455
+loso/01,Arabidopsis thaliana,StressDegree,0,High light,48,62,0.5,0.43636363636363634
+loso/01,Arabidopsis thaliana,StressDegree,0,Hypoxic stress,1,109,0.5,0.00909090909090909
+loso/01,Arabidopsis thaliana,StressDegree,0,Light,6,104,0.5,0.05454545454545454
+loso/01,Arabidopsis thaliana,StressDegree,0,Phosphate-deficiency,1,109,0.5,0.00909090909090909
+loso/01,Arabidopsis thaliana,StressDegree,0,Salt,30,80,0.5,0.27272727272727265
+loso/01,Arabidopsis thaliana,StressDegree,0,cytokinins,1,109,0.5,0.00909090909090909
+loso/01,Arabidopsis thaliana,StressDegree,0,red light,1,109,0.5,0.00909090909090909
+loso/01,Arabidopsis thaliana,Similarity,0,Abscisic acid,1,109,0.5,0.00909090909090909
+loso/01,Arabidopsis thaliana,Similarity,0,Auxin,1,109,0.5,0.00909090909090909
+loso/01,Arabidopsis thaliana,Similarity,0,Cold,20,90,0.5366666666666667,0.1904814264176587
+loso/01,Arabidopsis thaliana,Similarity,0,Drought,22,88,0.4550619834710744,0.22109705951091055
+loso/01,Arabidopsis thaliana,Similarity,0,Heat,38,72,0.4846491228070175,0.3416267942583733
+loso/01,Arabidopsis thaliana,Similarity,0,High light,48,62,0.5,0.43636363636363634
+loso/01,Arabidopsis thaliana,Similarity,0,Hypoxic stress,1,109,0.5,0.00909090909090909
+loso/01,Arabidopsis thaliana,Similarity,0,Light,6,104,0.5,0.05454545454545454
+loso/01,Arabidopsis thaliana,Similarity,0,Phosphate-deficiency,1,109,0.40825688073394495,0.00909090909090909
+loso/01,Arabidopsis thaliana,Similarity,0,Salt,30,80,0.5072916666666667,0.2719443677172533
+loso/01,Arabidopsis thaliana,Similarity,0,cytokinins,1,109,0.5,0.00909090909090909
+loso/01,Arabidopsis thaliana,Similarity,0,red light,1,109,0.5,0.00909090909090909
+loso/01,Arabidopsis thaliana,CW,3047,Abscisic acid,1,109,0.11926605504587157,0.010309278350515464
+loso/01,Arabidopsis thaliana,CW,3047,Auxin,1,109,0.06422018348623854,0.009708737864077669
+loso/01,Arabidopsis thaliana,CW,3047,Cold,20,90,0.41388888888888886,0.15875457643776444
+loso/01,Arabidopsis thaliana,CW,3047,Drought,22,88,0.5821280991735538,0.2683445437677534
+loso/01,Arabidopsis thaliana,CW,3047,Heat,38,72,0.5051169590643274,0.35263360683324835
+loso/01,Arabidopsis thaliana,CW,3047,High light,48,62,0.5127688172043011,0.457954907471716
+loso/01,Arabidopsis thaliana,CW,3047,Hypoxic stress,1,109,0.6788990825688074,0.027777777777777776
+loso/01,Arabidopsis thaliana,CW,3047,Light,6,104,0.4423076923076923,0.12751879312120276
+loso/01,Arabidopsis thaliana,CW,3047,Phosphate-deficiency,1,109,0.7247706422018348,0.03225806451612903
+loso/01,Arabidopsis thaliana,CW,3047,Salt,30,80,0.48208333333333336,0.30606360249393577
+loso/01,Arabidopsis thaliana,CW,3047,cytokinins,1,109,0.6055045871559633,0.022727272727272728
+loso/01,Arabidopsis thaliana,CW,3047,red light,1,109,0.0,0.00909090909090909
+loso/01,Arabidopsis thaliana,CW,3048,Abscisic acid,1,109,0.9541284403669725,0.16666666666666666
+loso/01,Arabidopsis thaliana,CW,3048,Auxin,1,109,0.26605504587155965,0.012345679012345678
+loso/01,Arabidopsis thaliana,CW,3048,Cold,20,90,0.48777777777777775,0.19474550042850294
+loso/01,Arabidopsis thaliana,CW,3048,Drought,22,88,0.4865702479338844,0.23177429222782012
+loso/01,Arabidopsis thaliana,CW,3048,Heat,38,72,0.513888888888889,0.3623144267713148
+loso/01,Arabidopsis thaliana,CW,3048,High light,48,62,0.47043010752688175,0.4007508135687643
+loso/01,Arabidopsis thaliana,CW,3048,Hypoxic stress,1,109,0.10091743119266056,0.010101010101010102
+loso/01,Arabidopsis thaliana,CW,3048,Light,6,104,0.701923076923077,0.2348850687584961
+loso/01,Arabidopsis thaliana,CW,3048,Phosphate-deficiency,1,109,0.5045871559633027,0.01818181818181818
+loso/01,Arabidopsis thaliana,CW,3048,Salt,30,80,0.45041666666666663,0.2468421769454842
+loso/01,Arabidopsis thaliana,CW,3048,cytokinins,1,109,0.926605504587156,0.1111111111111111
+loso/01,Arabidopsis thaliana,CW,3048,red light,1,109,0.26605504587155965,0.012345679012345678
+loso/01,Arabidopsis thaliana,CW,3049,Abscisic acid,1,109,0.9541284403669725,0.16666666666666666
+loso/01,Arabidopsis thaliana,CW,3049,Auxin,1,109,0.23853211009174313,0.011904761904761904
+loso/01,Arabidopsis thaliana,CW,3049,Cold,20,90,0.5594444444444444,0.2634493968165967
+loso/01,Arabidopsis thaliana,CW,3049,Drought,22,88,0.4385330578512397,0.17380329373651177
+loso/01,Arabidopsis thaliana,CW,3049,Heat,38,72,0.5467836257309943,0.4108000328369456
+loso/01,Arabidopsis thaliana,CW,3049,High light,48,62,0.4012096774193548,0.37206928938277456
+loso/01,Arabidopsis thaliana,CW,3049,Hypoxic stress,1,109,0.5412844036697247,0.0196078431372549
+loso/01,Arabidopsis thaliana,CW,3049,Light,6,104,0.4519230769230769,0.06919800435741505
+loso/01,Arabidopsis thaliana,CW,3049,Phosphate-deficiency,1,109,0.6972477064220184,0.029411764705882353
+loso/01,Arabidopsis thaliana,CW,3049,Salt,30,80,0.5395833333333333,0.3019140881106044
+loso/01,Arabidopsis thaliana,CW,3049,cytokinins,1,109,0.5963302752293578,0.022222222222222223
+loso/01,Arabidopsis thaliana,CW,3049,red light,1,109,0.03669724770642202,0.009433962264150943
+loso/01,Arabidopsis thaliana,CB,3047,Abscisic acid,1,109,0.21100917431192662,0.011494252873563218
+loso/01,Arabidopsis thaliana,CB,3047,Auxin,1,109,0.01834862385321101,0.009259259259259259
+loso/01,Arabidopsis thaliana,CB,3047,Cold,20,90,0.3433333333333334,0.1371046664972467
+loso/01,Arabidopsis thaliana,CB,3047,Drought,22,88,0.5872933884297521,0.2931768488065894
+loso/01,Arabidopsis thaliana,CB,3047,Heat,38,72,0.4407894736842105,0.3142041947445756
+loso/01,Arabidopsis thaliana,CB,3047,High light,48,62,0.4734543010752688,0.4084530380302512
+loso/01,Arabidopsis thaliana,CB,3047,Hypoxic stress,1,109,0.8623853211009175,0.0625
+loso/01,Arabidopsis thaliana,CB,3047,Light,6,104,0.7451923076923076,0.14577643978301175
+loso/01,Arabidopsis thaliana,CB,3047,Phosphate-deficiency,1,109,0.8256880733944955,0.05
+loso/01,Arabidopsis thaliana,CB,3047,Salt,30,80,0.4170833333333333,0.2590690443629761
+loso/01,Arabidopsis thaliana,CB,3047,cytokinins,1,109,0.8256880733944955,0.05
+loso/01,Arabidopsis thaliana,CB,3047,red light,1,109,0.08256880733944955,0.009900990099009901
+loso/01,Arabidopsis thaliana,CB,3048,Abscisic acid,1,109,0.926605504587156,0.1111111111111111
+loso/01,Arabidopsis thaliana,CB,3048,Auxin,1,109,0.05504587155963303,0.009615384615384616
+loso/01,Arabidopsis thaliana,CB,3048,Cold,20,90,0.4561111111111111,0.1755293174661138
+loso/01,Arabidopsis thaliana,CB,3048,Drought,22,88,0.5098140495867769,0.21165366074576317
+loso/01,Arabidopsis thaliana,CB,3048,Heat,38,72,0.43201754385964913,0.30858329883807
+loso/01,Arabidopsis thaliana,CB,3048,High light,48,62,0.4539650537634408,0.3970526986137493
+loso/01,Arabidopsis thaliana,CB,3048,Hypoxic stress,1,109,0.7981651376146789,0.043478260869565216
+loso/01,Arabidopsis thaliana,CB,3048,Light,6,104,0.748397435897436,0.21758755263428162
+loso/01,Arabidopsis thaliana,CB,3048,Phosphate-deficiency,1,109,0.45871559633027525,0.016666666666666666
+loso/01,Arabidopsis thaliana,CB,3048,Salt,30,80,0.41083333333333333,0.22849591645389838
+loso/01,Arabidopsis thaliana,CB,3048,cytokinins,1,109,0.8899082568807339,0.07692307692307693
+loso/01,Arabidopsis thaliana,CB,3048,red light,1,109,0.8807339449541285,0.07142857142857142
+loso/01,Arabidopsis thaliana,CB,3049,Abscisic acid,1,109,0.9174311926605505,0.1
+loso/01,Arabidopsis thaliana,CB,3049,Auxin,1,109,0.13761467889908258,0.010526315789473684
+loso/01,Arabidopsis thaliana,CB,3049,Cold,20,90,0.5172222222222222,0.1822242674702655
+loso/01,Arabidopsis thaliana,CB,3049,Drought,22,88,0.4679752066115702,0.18816391632775506
+loso/01,Arabidopsis thaliana,CB,3049,Heat,38,72,0.4912280701754386,0.338182267256862
+loso/01,Arabidopsis thaliana,CB,3049,High light,48,62,0.4102822580645162,0.38171182406147725
+loso/01,Arabidopsis thaliana,CB,3049,Hypoxic stress,1,109,0.8532110091743119,0.058823529411764705
+loso/01,Arabidopsis thaliana,CB,3049,Light,6,104,0.6586538461538461,0.12266941551317251
+loso/01,Arabidopsis thaliana,CB,3049,Phosphate-deficiency,1,109,0.6146788990825688,0.023255813953488372
+loso/01,Arabidopsis thaliana,CB,3049,Salt,30,80,0.48666666666666664,0.2671106820247726
+loso/01,Arabidopsis thaliana,CB,3049,cytokinins,1,109,0.7981651376146789,0.043478260869565216
+loso/01,Arabidopsis thaliana,CB,3049,red light,1,109,0.7064220183486238,0.030303030303030304
+loso/02,Gossypium hirsutum,StressDegree,0,Cold,3,2,0.5,0.6
+loso/02,Gossypium hirsutum,StressDegree,0,Drought,2,3,0.5,0.4
+loso/02,Gossypium hirsutum,StressDegree,0,Heat,1,4,0.5,0.2
+loso/02,Gossypium hirsutum,StressDegree,0,Salt,2,3,0.5,0.4
+loso/02,Gossypium hirsutum,Similarity,0,Cold,3,2,0.8333333333333334,0.9166666666666666
+loso/02,Gossypium hirsutum,Similarity,0,Drought,2,3,0.5,0.7
+loso/02,Gossypium hirsutum,Similarity,0,Heat,1,4,0.25,0.25
+loso/02,Gossypium hirsutum,Similarity,0,Salt,2,3,0.5,0.7
+loso/02,Gossypium hirsutum,CW,3047,Cold,3,2,0.6666666666666666,0.8055555555555555
+loso/02,Gossypium hirsutum,CW,3047,Drought,2,3,0.3333333333333333,0.41666666666666663
+loso/02,Gossypium hirsutum,CW,3047,Heat,1,4,0.0,0.2
+loso/02,Gossypium hirsutum,CW,3047,Salt,2,3,0.3333333333333333,0.41666666666666663
+loso/02,Gossypium hirsutum,CW,3048,Cold,3,2,0.8333333333333334,0.9166666666666666
+loso/02,Gossypium hirsutum,CW,3048,Drought,2,3,0.3333333333333333,0.41666666666666663
+loso/02,Gossypium hirsutum,CW,3048,Heat,1,4,0.0,0.2
+loso/02,Gossypium hirsutum,CW,3048,Salt,2,3,0.5,0.5
+loso/02,Gossypium hirsutum,CW,3049,Cold,3,2,0.8333333333333334,0.9166666666666666
+loso/02,Gossypium hirsutum,CW,3049,Drought,2,3,0.5,0.5
+loso/02,Gossypium hirsutum,CW,3049,Heat,1,4,0.0,0.2
+loso/02,Gossypium hirsutum,CW,3049,Salt,2,3,0.3333333333333333,0.41666666666666663
+loso/02,Gossypium hirsutum,CB,3047,Cold,3,2,0.8333333333333334,0.9166666666666666
+loso/02,Gossypium hirsutum,CB,3047,Drought,2,3,0.6666666666666666,0.75
+loso/02,Gossypium hirsutum,CB,3047,Heat,1,4,0.25,0.25
+loso/02,Gossypium hirsutum,CB,3047,Salt,2,3,0.5,0.5
+loso/02,Gossypium hirsutum,CB,3048,Cold,3,2,0.6666666666666666,0.8055555555555555
+loso/02,Gossypium hirsutum,CB,3048,Drought,2,3,0.5,0.5
+loso/02,Gossypium hirsutum,CB,3048,Heat,1,4,0.0,0.2
+loso/02,Gossypium hirsutum,CB,3048,Salt,2,3,0.3333333333333333,0.45
+loso/02,Gossypium hirsutum,CB,3049,Cold,3,2,0.6666666666666666,0.8055555555555555
+loso/02,Gossypium hirsutum,CB,3049,Drought,2,3,0.6666666666666666,0.5833333333333333
+loso/02,Gossypium hirsutum,CB,3049,Heat,1,4,0.25,0.25
+loso/02,Gossypium hirsutum,CB,3049,Salt,2,3,0.6666666666666666,0.5833333333333333
+loso/05,Oryza sativa,StressDegree,0,Cadmium,5,12,0.5,0.29411764705882354
+loso/05,Oryza sativa,StressDegree,0,Cold,1,16,0.5,0.058823529411764705
+loso/05,Oryza sativa,StressDegree,0,Drought,1,16,0.5,0.058823529411764705
+loso/05,Oryza sativa,StressDegree,0,Nitrogen-deficiency,7,10,0.5,0.41176470588235287
+loso/05,Oryza sativa,StressDegree,0,Phosphate-deficiency,3,14,0.5,0.17647058823529413
+loso/05,Oryza sativa,StressDegree,0,Photoperiod,2,15,0.5,0.11764705882352941
+loso/05,Oryza sativa,StressDegree,0,Salt,1,16,0.5,0.058823529411764705
+loso/05,Oryza sativa,Similarity,0,Cadmium,5,12,0.5,0.29411764705882354
+loso/05,Oryza sativa,Similarity,0,Cold,1,16,0.4375,0.1
+loso/05,Oryza sativa,Similarity,0,Drought,1,16,0.125,0.06666666666666667
+loso/05,Oryza sativa,Similarity,0,Nitrogen-deficiency,7,10,0.5,0.41176470588235287
+loso/05,Oryza sativa,Similarity,0,Phosphate-deficiency,3,14,0.5,0.17647058823529413
+loso/05,Oryza sativa,Similarity,0,Photoperiod,2,15,0.5,0.11764705882352941
+loso/05,Oryza sativa,Similarity,0,Salt,1,16,0.5625,0.125
+loso/05,Oryza sativa,CW,3047,Cadmium,5,12,0.55,0.35023809523809524
+loso/05,Oryza sativa,CW,3047,Cold,1,16,0.5625,0.125
+loso/05,Oryza sativa,CW,3047,Drought,1,16,0.0625,0.0625
+loso/05,Oryza sativa,CW,3047,Nitrogen-deficiency,7,10,0.38571428571428573,0.4765879078904289
+loso/05,Oryza sativa,CW,3047,Phosphate-deficiency,3,14,0.42857142857142855,0.1930846930846931
+loso/05,Oryza sativa,CW,3047,Photoperiod,2,15,0.2,0.10833333333333334
+loso/05,Oryza sativa,CW,3047,Salt,1,16,0.625,0.14285714285714285
+loso/05,Oryza sativa,CW,3048,Cadmium,5,12,0.4166666666666667,0.28266622266622266
+loso/05,Oryza sativa,CW,3048,Cold,1,16,0.875,0.3333333333333333
+loso/05,Oryza sativa,CW,3048,Drought,1,16,0.0625,0.0625
+loso/05,Oryza sativa,CW,3048,Nitrogen-deficiency,7,10,0.42857142857142866,0.53484393757503
+loso/05,Oryza sativa,CW,3048,Phosphate-deficiency,3,14,0.38095238095238093,0.18253968253968253
+loso/05,Oryza sativa,CW,3048,Photoperiod,2,15,0.23333333333333334,0.1125
+loso/05,Oryza sativa,CW,3048,Salt,1,16,0.0625,0.0625
+loso/05,Oryza sativa,CW,3049,Cadmium,5,12,0.5,0.33177655677655676
+loso/05,Oryza sativa,CW,3049,Cold,1,16,0.1875,0.07142857142857142
+loso/05,Oryza sativa,CW,3049,Drought,1,16,0.25,0.07692307692307693
+loso/05,Oryza sativa,CW,3049,Nitrogen-deficiency,7,10,0.44285714285714295,0.5192880648763002
+loso/05,Oryza sativa,CW,3049,Phosphate-deficiency,3,14,0.42857142857142855,0.1946127946127946
+loso/05,Oryza sativa,CW,3049,Photoperiod,2,15,0.3,0.12222222222222222
+loso/05,Oryza sativa,CW,3049,Salt,1,16,0.0625,0.0625
+loso/05,Oryza sativa,CB,3047,Cadmium,5,12,0.55,0.34858974358974354
+loso/05,Oryza sativa,CB,3047,Cold,1,16,0.1875,0.07142857142857142
+loso/05,Oryza sativa,CB,3047,Drought,1,16,0.0625,0.0625
+loso/05,Oryza sativa,CB,3047,Nitrogen-deficiency,7,10,0.3,0.4375650260104041
+loso/05,Oryza sativa,CB,3047,Phosphate-deficiency,3,14,0.6190476190476191,0.26111111111111107
+loso/05,Oryza sativa,CB,3047,Photoperiod,2,15,0.26666666666666666,0.11805555555555555
+loso/05,Oryza sativa,CB,3047,Salt,1,16,0.875,0.3333333333333333
+loso/05,Oryza sativa,CB,3048,Cadmium,5,12,0.4000000000000001,0.28964285714285715
+loso/05,Oryza sativa,CB,3048,Cold,1,16,0.1875,0.07142857142857142
+loso/05,Oryza sativa,CB,3048,Drought,1,16,0.25,0.07692307692307693
+loso/05,Oryza sativa,CB,3048,Nitrogen-deficiency,7,10,0.3285714285714286,0.4479677185559539
+loso/05,Oryza sativa,CB,3048,Phosphate-deficiency,3,14,0.5714285714285715,0.24523809523809526
+loso/05,Oryza sativa,CB,3048,Photoperiod,2,15,0.7,0.35
+loso/05,Oryza sativa,CB,3048,Salt,1,16,0.3125,0.08333333333333333
+loso/05,Oryza sativa,CB,3049,Cadmium,5,12,0.5833333333333334,0.36525641025641026
+loso/05,Oryza sativa,CB,3049,Cold,1,16,0.125,0.06666666666666667
+loso/05,Oryza sativa,CB,3049,Drought,1,16,0.1875,0.07142857142857142
+loso/05,Oryza sativa,CB,3049,Nitrogen-deficiency,7,10,0.24285714285714285,0.3531700559011483
+loso/05,Oryza sativa,CB,3049,Phosphate-deficiency,3,14,0.5714285714285715,0.24170274170274167
+loso/05,Oryza sativa,CB,3049,Photoperiod,2,15,0.5,0.23333333333333334
+loso/05,Oryza sativa,CB,3049,Salt,1,16,0.625,0.14285714285714285
+loso/06,Populus trichocarpa,StressDegree,0,Cold,4,9,0.5,0.3076923076923077
+loso/06,Populus trichocarpa,StressDegree,0,Drought,12,1,0.5,0.9230769230769232
+loso/06,Populus trichocarpa,Similarity,0,Cold,4,9,0.6388888888888888,0.4125
+loso/06,Populus trichocarpa,Similarity,0,Drought,12,1,0.08333333333333333,0.8599888537388538
+loso/06,Populus trichocarpa,CW,3047,Cold,4,9,0.41666666666666663,0.33525641025641023
+loso/06,Populus trichocarpa,CW,3047,Drought,12,1,0.4166666666666667,0.9391555204055204
+loso/06,Populus trichocarpa,CW,3048,Cold,4,9,0.6388888888888888,0.6840659340659341
+loso/06,Populus trichocarpa,CW,3048,Drought,12,1,0.5,0.9510602823102823
+loso/06,Populus trichocarpa,CW,3049,Cold,4,9,0.41666666666666663,0.33525641025641023
+loso/06,Populus trichocarpa,CW,3049,Drought,12,1,0.75,0.9790695415695416
+loso/06,Populus trichocarpa,CB,3047,Cold,4,9,0.5277777777777778,0.38541666666666663
+loso/06,Populus trichocarpa,CB,3047,Drought,12,1,0.3333333333333333,0.9252666315166316
+loso/06,Populus trichocarpa,CB,3048,Cold,4,9,0.6944444444444444,0.4511904761904762
+loso/06,Populus trichocarpa,CB,3048,Drought,12,1,0.5,0.9510602823102823
+loso/06,Populus trichocarpa,CB,3049,Cold,4,9,0.5277777777777778,0.5681818181818181
+loso/06,Populus trichocarpa,CB,3049,Drought,12,1,0.8333333333333334,0.9866452991452991

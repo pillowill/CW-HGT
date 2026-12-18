@@ -1,0 +1,23 @@
+{
+  "arm": "CB",
+  "seed": 3047,
+  "init": "5f6c7ea6c84c05672915e68e8f86c3d81c65e70f1205740f7e15c71be31422cb",
+  "best_epoch": 64,
+  "epochs": 84,
+  "best_loss": 0.2793142795562744,
+  "seconds": 32.22,
+  "test_auc": 1.0,
+  "split": "loso/08",
+  "neg": "A0",
+  "edge_counts": {
+    "l_l": 60,
+    "l_m": 198,
+    "l_s": 201,
+    "m_l": 198,
+    "m_m": 170,
+    "m_s": 689,
+    "s_l": 201,
+    "s_m": 689,
+    "s_s": 16
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "arm": "TieCos",
+  "seed": 3048,
+  "init": "b33bec1b7b26bb8bfb133fdfc6464623666a270d094c57ef685ced58ea3b954e",
+  "best_epoch": 32,
+  "epochs": 52,
+  "best_loss": 0.26739561557769775,
+  "seconds": 19.27,
+  "test_auc": 0.9754253308128544,
+  "split": "cv/02",
+  "neg": "A2",
+  "edge_counts": {
+    "l_l": 63,
+    "l_m": 198,
+    "l_s": 180,
+    "m_l": 198,
+    "m_m": 182,
+    "m_s": 689,
+    "s_l": 180,
+    "s_m": 689,
+    "s_s": 19
+  }
+}

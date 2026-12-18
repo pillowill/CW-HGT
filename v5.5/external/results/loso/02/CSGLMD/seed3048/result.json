@@ -1,0 +1,9 @@
+{
+  "split": "loso/02",
+  "model": "CSGLMD",
+  "seed": 3048,
+  "best_epoch": 24,
+  "epochs": 44,
+  "best_loss": 0.31088337302207947,
+  "seconds": 72.54
+}

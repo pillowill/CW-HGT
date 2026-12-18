@@ -1,0 +1,8 @@
+{
+  "model": "cc.en.300.bin",
+  "sha256": "14c7167b130056944cbdc37b7451f055867fe9a4e3fed3bbc1ecc0e74f6763ca",
+  "version": "0.9.2",
+  "numpy": "1.26.4",
+  "dimension": 100,
+  "vector_sha256": "e4272c9c781437e29771c1de1181371e70c8aa6e72012439cef1f1015ae63f3f"
+}

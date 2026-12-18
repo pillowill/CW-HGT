@@ -1,0 +1,9 @@
+species,eligible,listed,Drought_total,Drought_hits,Light_total,Light_hits,Salt_total,Salt_hits,prefix,intersection
+Arabidopsis thaliana,110,10,22,3,6,0,30,1,4,9
+Gossypium hirsutum,5,5,2,2,0,0,2,2,5,5
+Hordeum vulgare,1,1,0,0,0,0,0,0,1,1
+Medicago truncatula,3,3,0,0,0,0,3,3,3,3
+Oryza sativa,17,10,1,0,0,0,1,0,2,10
+Populus trichocarpa,13,10,12,9,0,0,0,0,10,10
+Triticum aestivum,2,2,0,0,0,0,0,0,2,2
+Zea mays,3,3,3,3,0,0,0,0,3,3
