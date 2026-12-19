@@ -1,6 +1,6 @@
 """Reload local checkpoints, including the forest, and replay all scores."""
 from fit import jobs,root,load,inputs,propagate,Predictor,torch,np,json,joblib,graph
-import hashlib,sys,platform,importlib.metadata as meta
+import hashlib,sys
 import pandas as pd
 
 rows=[]
@@ -27,7 +27,3 @@ print(len(rows),'reloaded; maximum error',max(r['max_error'] for r in rows))
 if '--partial' not in sys.argv:
     assert len(rows)==90
     pd.DataFrame(rows).to_csv(root/'reloaded.csv',index=False)
-    (root/'versions.json').write_text(json.dumps(dict(python=platform.python_version(),**{k:meta.version(k) for k in ['numpy','torch','dgl','torch-geometric','scikit-learn','pandas','scipy','joblib']}),indent=2))
-    files=[p for p in (root/'results').rglob('*') if p.is_file()]+list(root.glob('*.py'))+list((root/'adapted').glob('*.py'))
-    files.extend(graph/split/f for split in set(t[0] for t in jobs) for f in ('graph.npz','split.npz'))
-    pd.DataFrame([dict(file=p.relative_to(root.parent).as_posix(),sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in sorted(files)]).to_csv(root/'hashes.csv',index=False)

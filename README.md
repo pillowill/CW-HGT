@@ -28,7 +28,7 @@ python external/report.py
 
 The last command recomputes the four external baselines' metrics from stored predictions. See `external/tables/comparison.csv` for the comparison. For fresh training, work in a separate copy to preserve the frozen results. Use `python retrain/runner.py` for the primary models and `python retrain/cv_train.py 1` for cross-validation. The shared external training driver `python external/fit.py 1` additionally imports DGL for MFGNN. `python external/verify.py` replays checkpoints only after training, not from the distributed predictions alone. The numeric argument specifies the number of workers.
 
-The archived experiment environment is recorded in `external/versions.json` (Python 3.11.17, NumPy 1.26.4, PyTorch 2.1.2+cu118, DGL 1.1.2+cu118, PyTorch Geometric 2.5.3, scikit-learn 1.3.2, pandas 2.1.4, SciPy 1.11.4, and joblib 1.6.0). Graph generation additionally uses scikit-network. The released frozen artifacts permit verification without rerunning model training. Training scripts accept the frozen inputs in this directory and write run outputs locally; large intermediate checkpoints are intentionally not included.
+Graph generation additionally uses scikit-network. The released frozen artifacts permit verification without rerunning model training. Training scripts accept the frozen inputs in this directory and write run outputs locally; large intermediate checkpoints are intentionally not included.
 
 ## Data provenance and licensing
 
