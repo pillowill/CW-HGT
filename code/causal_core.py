@@ -16,7 +16,7 @@ Recognition 2022, ``chapter7/causal_sampling.py``):
 * the weights multiply a Node2Vec-style topological bias and the resulting
   scores drive a greedy step.
 
-Deviations from the original CG code, all deliberate (see ``CHANGES.md``):
+Implementation details for community weighting and walk construction:
 
 1. community labels are re-encoded to ``1..C`` before any indexing, so no
    frequency table is indexed with ``label - 1`` on 0-based Louvain output;
