@@ -1,6 +1,6 @@
 """Replay and check each layer against both original normalization branches."""
 from type_arn import jobs,variant,root,setup,torch,np,tr,scope
-from runner import scores,json,hashlib,csv
+from runner import scores,json
 out=root/'type_arn';out.mkdir(exist_ok=True)
 rows=[]
 for arm,seed,split in jobs:
@@ -27,7 +27,5 @@ for arm,seed,split in jobs:
     assert len(calls)==5 and abs(val-info['best_loss'])<1e-6
     for hk in hooks:hk.remove()
     x=scores(m,data);np.testing.assert_array_equal(x,np.load(d/'scores.npy'))
-    rows.append([split,arm,seed,hashlib.sha256((d/'best.pt').read_bytes()).hexdigest(),hashlib.sha256((d/'scores.npy').read_bytes()).hexdigest(),val])
-with (out/'verified.csv').open('w',newline='') as f:
-    w=csv.writer(f);w.writerow(['split','arm','seed','checkpoint_sha256','scores_sha256','validation_loss']);w.writerows(rows)
+    rows.append([split, arm, seed, val])
 print(len(rows),'models verified: masked features, graph, negatives, initialization, 5 layers, loss, scores')

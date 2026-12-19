@@ -1,7 +1,7 @@
 from extended_train import jobs,variant,graph,root,torch,np,tr
 import arn_sampling
 from runner import scores
-import json,hashlib,csv,sys
+import json,sys
 from pathlib import Path
 out=root/'extended'
 
@@ -30,7 +30,7 @@ def verify(job):
     with torch.no_grad():
         h=m.encode(data);v,w=[m.decode(h,torch.as_tensor(z[k]).long()) for k in ('V','VN')];assert abs(tr.loss(v,w).item()-r['best_loss'])<1e-6
     x=scores(m,data);np.testing.assert_array_equal(x,np.load(d/'scores.npy'));assert abs(tr.auc(x[tuple(z['E'].T)],x[tuple(z['EN'].T)])-r['test_auc'])<1e-12
-    return [split,arm,seed,hashlib.sha256((d/'best.pt').read_bytes()).hexdigest()]
+    return [split,arm,seed]
 
 if __name__=='__main__':
     work=jobs+arn_sampling.jobs;assert len(work)==len(set(work))==213
@@ -39,6 +39,4 @@ if __name__=='__main__':
     for job in work:
         checked.append(verify(job))
         if len(checked)%30==0:print(len(checked),flush=True)
-    with (out/('verified_'+('_'.join(sys.argv[1:]) or 'all')+'.csv')).open('w',newline='') as fp:
-        writer=csv.writer(fp);writer.writerow(['split','arm','seed','sha256']);writer.writerows(checked)
     print('verified',len(checked))
