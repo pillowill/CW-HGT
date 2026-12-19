@@ -15,7 +15,10 @@ def variant(arm,seed,split):
     if method in walks:
         with np.load(graph/split/'graph.npz') as g,np.load(graph/split/'cw.npz') as c:
             a=g['adj'];cut=g['cut'];lab=c['labels']
-        tab={i:np.flatnonzero(row) for i,row in enumerate(a)};rng=np.random.default_rng(seed);ctx=np.random.RandomState(seed).randint(1,3,len(a))
+        tab={i:np.flatnonzero(row) for i,row in enumerate(a)};rng=np.random.default_rng(seed)
+        # Separate conditional states from the feature mask drawn with seed.
+        context_seed = seed + 104729 if method == 'Conditional' else seed
+        ctx=np.random.RandomState(context_seed).randint(1,3,len(a))
         pq=(1.,1.) if method=='RW' else (4.,3.)
         paths=[walk_sequence(i,tab,lab,ctx,*pq,5,smoothing=1.,weight_mode='inverse_conditional' if method=='Conditional' else 'uniform',selection='prob' if method in ('RW','N2V') else 'greedy',rng=rng) for i in tab]
         w=build_walk_adjacency(paths,a);assert (w<=a).all()
