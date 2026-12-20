@@ -1,6 +1,6 @@
 # CW-HGT
 
-Community-guided sparsification for plant lncRNA–abiotic stress association prediction. The walk selects within-type similarity edges and preserves cross-type training links. Community membership describes graph structure, not a causal effect.
+CW-HGT:A Community-Guided Walk for Heterogeneous Graph Sparsificationin Plant lncRNA–Abiotic Stress Association Prediction
 
 ## Check the reported results
 
