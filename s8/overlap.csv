@@ -1,0 +1,119 @@
+split,species,a,b,prefix,intersection
+multi,Arabidopsis thaliana,Drought,Light,3,8
+multi,Arabidopsis thaliana,Drought,Salt,5,10
+multi,Arabidopsis thaliana,Light,Salt,3,8
+multi,Gossypium hirsutum,Drought,Light,5,5
+multi,Gossypium hirsutum,Drought,Salt,5,5
+multi,Gossypium hirsutum,Light,Salt,5,5
+multi,Hordeum vulgare,Drought,Light,1,1
+multi,Hordeum vulgare,Drought,Salt,1,1
+multi,Hordeum vulgare,Light,Salt,1,1
+multi,Medicago truncatula,Drought,Light,3,3
+multi,Medicago truncatula,Drought,Salt,3,3
+multi,Medicago truncatula,Light,Salt,3,3
+multi,Oryza sativa,Drought,Light,10,10
+multi,Oryza sativa,Drought,Salt,10,10
+multi,Oryza sativa,Light,Salt,10,10
+multi,Populus trichocarpa,Drought,Light,10,10
+multi,Populus trichocarpa,Drought,Salt,10,10
+multi,Populus trichocarpa,Light,Salt,10,10
+multi,Triticum aestivum,Drought,Light,2,2
+multi,Triticum aestivum,Drought,Salt,2,2
+multi,Triticum aestivum,Light,Salt,2,2
+multi,Zea mays,Drought,Light,3,3
+multi,Zea mays,Drought,Salt,3,3
+multi,Zea mays,Light,Salt,3,3
+loso/01,Arabidopsis thaliana,Abscisic acid,Auxin,2,9
+loso/01,Arabidopsis thaliana,Abscisic acid,Cold,1,1
+loso/01,Arabidopsis thaliana,Abscisic acid,Drought,0,2
+loso/01,Arabidopsis thaliana,Abscisic acid,Heat,1,9
+loso/01,Arabidopsis thaliana,Abscisic acid,High light,2,10
+loso/01,Arabidopsis thaliana,Abscisic acid,Hypoxic stress,2,9
+loso/01,Arabidopsis thaliana,Abscisic acid,Light,1,10
+loso/01,Arabidopsis thaliana,Abscisic acid,Phosphate-deficiency,0,1
+loso/01,Arabidopsis thaliana,Abscisic acid,Salt,0,0
+loso/01,Arabidopsis thaliana,Abscisic acid,cytokinins,2,9
+loso/01,Arabidopsis thaliana,Abscisic acid,red light,2,10
+loso/01,Arabidopsis thaliana,Auxin,Cold,1,1
+loso/01,Arabidopsis thaliana,Auxin,Drought,0,2
+loso/01,Arabidopsis thaliana,Auxin,Heat,1,9
+loso/01,Arabidopsis thaliana,Auxin,High light,7,9
+loso/01,Arabidopsis thaliana,Auxin,Hypoxic stress,10,10
+loso/01,Arabidopsis thaliana,Auxin,Light,1,9
+loso/01,Arabidopsis thaliana,Auxin,Phosphate-deficiency,0,1
+loso/01,Arabidopsis thaliana,Auxin,Salt,0,0
+loso/01,Arabidopsis thaliana,Auxin,cytokinins,6,10
+loso/01,Arabidopsis thaliana,Auxin,red light,7,9
+loso/01,Arabidopsis thaliana,Cold,Drought,0,7
+loso/01,Arabidopsis thaliana,Cold,Heat,1,1
+loso/01,Arabidopsis thaliana,Cold,High light,1,1
+loso/01,Arabidopsis thaliana,Cold,Hypoxic stress,1,1
+loso/01,Arabidopsis thaliana,Cold,Light,1,1
+loso/01,Arabidopsis thaliana,Cold,Phosphate-deficiency,0,8
+loso/01,Arabidopsis thaliana,Cold,Salt,0,6
+loso/01,Arabidopsis thaliana,Cold,cytokinins,1,1
+loso/01,Arabidopsis thaliana,Cold,red light,1,1
+loso/01,Arabidopsis thaliana,Drought,Heat,0,2
+loso/01,Arabidopsis thaliana,Drought,High light,0,2
+loso/01,Arabidopsis thaliana,Drought,Hypoxic stress,0,2
+loso/01,Arabidopsis thaliana,Drought,Light,0,2
+loso/01,Arabidopsis thaliana,Drought,Phosphate-deficiency,1,9
+loso/01,Arabidopsis thaliana,Drought,Salt,0,6
+loso/01,Arabidopsis thaliana,Drought,cytokinins,0,2
+loso/01,Arabidopsis thaliana,Drought,red light,0,2
+loso/01,Arabidopsis thaliana,Heat,High light,1,9
+loso/01,Arabidopsis thaliana,Heat,Hypoxic stress,1,9
+loso/01,Arabidopsis thaliana,Heat,Light,1,9
+loso/01,Arabidopsis thaliana,Heat,Phosphate-deficiency,0,1
+loso/01,Arabidopsis thaliana,Heat,Salt,0,0
+loso/01,Arabidopsis thaliana,Heat,cytokinins,1,9
+loso/01,Arabidopsis thaliana,Heat,red light,1,9
+loso/01,Arabidopsis thaliana,High light,Hypoxic stress,7,9
+loso/01,Arabidopsis thaliana,High light,Light,1,10
+loso/01,Arabidopsis thaliana,High light,Phosphate-deficiency,0,1
+loso/01,Arabidopsis thaliana,High light,Salt,0,0
+loso/01,Arabidopsis thaliana,High light,cytokinins,6,9
+loso/01,Arabidopsis thaliana,High light,red light,10,10
+loso/01,Arabidopsis thaliana,Hypoxic stress,Light,1,9
+loso/01,Arabidopsis thaliana,Hypoxic stress,Phosphate-deficiency,0,1
+loso/01,Arabidopsis thaliana,Hypoxic stress,Salt,0,0
+loso/01,Arabidopsis thaliana,Hypoxic stress,cytokinins,6,10
+loso/01,Arabidopsis thaliana,Hypoxic stress,red light,7,9
+loso/01,Arabidopsis thaliana,Light,Phosphate-deficiency,0,1
+loso/01,Arabidopsis thaliana,Light,Salt,0,0
+loso/01,Arabidopsis thaliana,Light,cytokinins,1,9
+loso/01,Arabidopsis thaliana,Light,red light,1,10
+loso/01,Arabidopsis thaliana,Phosphate-deficiency,Salt,0,6
+loso/01,Arabidopsis thaliana,Phosphate-deficiency,cytokinins,0,1
+loso/01,Arabidopsis thaliana,Phosphate-deficiency,red light,0,1
+loso/01,Arabidopsis thaliana,Salt,cytokinins,0,0
+loso/01,Arabidopsis thaliana,Salt,red light,0,0
+loso/01,Arabidopsis thaliana,cytokinins,red light,6,9
+loso/02,Gossypium hirsutum,Cold,Drought,5,5
+loso/02,Gossypium hirsutum,Cold,Heat,5,5
+loso/02,Gossypium hirsutum,Cold,Salt,2,5
+loso/02,Gossypium hirsutum,Drought,Heat,5,5
+loso/02,Gossypium hirsutum,Drought,Salt,2,5
+loso/02,Gossypium hirsutum,Heat,Salt,2,5
+loso/05,Oryza sativa,Cadmium,Cold,0,7
+loso/05,Oryza sativa,Cadmium,Drought,0,6
+loso/05,Oryza sativa,Cadmium,Nitrogen-deficiency,8,10
+loso/05,Oryza sativa,Cadmium,Phosphate-deficiency,3,8
+loso/05,Oryza sativa,Cadmium,Photoperiod,8,10
+loso/05,Oryza sativa,Cadmium,Salt,0,6
+loso/05,Oryza sativa,Cold,Drought,0,8
+loso/05,Oryza sativa,Cold,Nitrogen-deficiency,0,7
+loso/05,Oryza sativa,Cold,Phosphate-deficiency,0,9
+loso/05,Oryza sativa,Cold,Photoperiod,0,7
+loso/05,Oryza sativa,Cold,Salt,0,8
+loso/05,Oryza sativa,Drought,Nitrogen-deficiency,0,6
+loso/05,Oryza sativa,Drought,Phosphate-deficiency,0,7
+loso/05,Oryza sativa,Drought,Photoperiod,0,6
+loso/05,Oryza sativa,Drought,Salt,2,10
+loso/05,Oryza sativa,Nitrogen-deficiency,Phosphate-deficiency,3,8
+loso/05,Oryza sativa,Nitrogen-deficiency,Photoperiod,10,10
+loso/05,Oryza sativa,Nitrogen-deficiency,Salt,0,6
+loso/05,Oryza sativa,Phosphate-deficiency,Photoperiod,3,8
+loso/05,Oryza sativa,Phosphate-deficiency,Salt,0,7
+loso/05,Oryza sativa,Photoperiod,Salt,0,6
+loso/06,Populus trichocarpa,Cold,Drought,3,9

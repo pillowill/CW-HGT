@@ -56,7 +56,7 @@ class RelationLayer(nn.Module):
                                        dim_size=len(h[b]), reduce='sum'))
         out = {}
         for i, t in enumerate(TYPES):
-            if getattr(self, 'active_mean', False):
+            if getattr(self, 'active_mean', False) or t in getattr(self, 'active_types', ()):
                 count = sum((torch.bincount(edges[e][1], minlength=len(h[t])) > 0).long()
                             for e in REL if e[2] == t)
                 m = torch.stack(messages[t]).sum(0).flatten(1) / count.clamp_min(1)[:, None]
@@ -76,8 +76,12 @@ class CWPyG(nn.Module):
         self.hgts.gcs = nn.ModuleList(RelationLayer(d, heads, dropout) for _ in range(layers))
         self.hgts.out = nn.Linear(d, d)
         self.predictor = nn.Module()
-        self.predictor.net = nn.Sequential(nn.Linear(3 * d, d), nn.LeakyReLU(),
-                                           nn.Dropout(0.1), nn.Linear(d, 1))
+        # Preserve seeded initialization order: retain the original output
+        # projection and initialize the expanded input projection last.
+        nn.Linear(3 * d, d)
+        output = nn.Linear(d, 1)
+        self.predictor.net = nn.Sequential(nn.Linear(4 * d, d), nn.LeakyReLU(),
+                                           nn.Dropout(0.1), output)
 
     def encode(self, data, features=None):
         x = data.x_dict if features is None else features
@@ -89,10 +93,8 @@ class CWPyG(nn.Module):
 
     def decode(self, h, pairs):
         a, b = h['lnc'][pairs[:, 0]], h['stress'][pairs[:, 1]]
-        return self.predictor.net(torch.cat([a, b, a * b], dim=1)).squeeze(-1)
+        return self.predictor.net(torch.cat([a + b, a * b, a, b], dim=1)).squeeze(-1)
 
     def forward(self, data, pairs):
         return self.decode(self.encode(data), pairs)
 
-    def import_v4(self, state):
-        self.load_state_dict({k: state[k] for k in self.state_dict()}, strict=True)

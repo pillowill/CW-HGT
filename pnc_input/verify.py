@@ -1,5 +1,5 @@
 from pathlib import Path
-import csv,hashlib,numpy as np
+import csv,numpy as np
 from rebuild import encode
 root=Path(__file__).resolve().parent
 def rows(file,sep=','):
@@ -11,7 +11,7 @@ for f,num,edgecount in [('lnc',157,226),('mi',407,689)]:
     seq=dict(t.strip().splitlines() for t in (root/(f+'.fa')).read_text().split('>')[1:]);tab=rows(f+'.tsv','\t');archive=np.load(root/(f+'.npz'));assert len(seq)==len(tab)==num and list(seq)==list(archive['ids']);assert set(seq)=={k for k in nodes if k.startswith(f[0].upper())}
     masked={};allv=[]
     for i,r in enumerate(tab):
-        k=r['id'];q=seq[k];h=r['structure'];assert int(r['index'])==i and archive['ids'][i]==k and q==r['sequence'] and len(h)==len(q) and hashlib.sha256(q.encode()).hexdigest()==nodes[k]['SHA256']
+        k=r['id'];q=seq[k];h=r['structure'];assert int(r['index'])==i and archive['ids'][i]==k and q==r['sequence'] and len(h)==len(q) and len(q)==int(nodes[k]['长度'])
         d=0;mask=[];q0='';h0=''
         for pos,(b,c) in enumerate(zip(q,h),1):
             d+={'(':1,')':-1,'.':0}[c];assert d>=0

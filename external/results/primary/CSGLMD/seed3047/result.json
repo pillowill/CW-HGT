@@ -1,9 +1,0 @@
-{
-  "split": "primary",
-  "model": "CSGLMD",
-  "seed": 3047,
-  "best_epoch": 16,
-  "epochs": 36,
-  "best_loss": 0.6184732913970947,
-  "seconds": 62.53
-}

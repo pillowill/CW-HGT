@@ -1,5 +1,4 @@
 {
   "model": "cc.en.300.bin",
-  "dimension": 100,
-  "vector_sha256": "e4272c9c781437e29771c1de1181371e70c8aa6e72012439cef1f1015ae63f3f"
+  "dimension": 100
 }

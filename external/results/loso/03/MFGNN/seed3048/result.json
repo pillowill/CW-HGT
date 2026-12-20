@@ -1,9 +1,0 @@
-{
-  "split": "loso/03",
-  "model": "MFGNN",
-  "seed": 3048,
-  "best_epoch": 28,
-  "epochs": 48,
-  "best_loss": 0.5283637642860413,
-  "seconds": 1.21
-}

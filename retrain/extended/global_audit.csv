@@ -1,9 +1,0 @@
-split,held,n,other,seen,held_auc,unseen_auc
-loso/01,Arabidopsis thaliana,170,58,51,0.6705882352941177,0.65
-loso/02,Gossypium hirsutum,8,8,7,1.0,0.9375
-loso/03,Hordeum vulgare,1,1,1,1.0,1.0
-loso/04,Medicago truncatula,6,6,6,1.0,1.0
-loso/05,Oryza sativa,20,17,17,0.925,0.925
-loso/06,Populus trichocarpa,16,16,15,1.0,0.96875
-loso/07,Triticum aestivum,2,2,2,1.0,1.0
-loso/08,Zea mays,3,3,3,1.0,1.0

@@ -6,7 +6,7 @@ from torch_geometric.data import HeteroData
 
 TYPES=('lnc','mi','stress')
 
-def load_graph(split='primary',walk=True):
+def load_graph(split,walk=True):
     folder=Path(__file__).resolve().parent/split
     data=HeteroData()
     with np.load(folder/'graph.npz') as g:

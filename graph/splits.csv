@@ -1,5 +1,4 @@
 ﻿split,negative_seed,held_species,train,val,test,train_stresses,test_unseen_stress,edges,cw_edges,cw_similarity,zero_in,cw_zero_in,cw_isolated,stress_queries,stress_positives,species_queries,species_positives,degree_queries,degree_positives
-primary,5000,,181,22,23,14,1,11286,2389,253,0,12,0,7,23,9,22,15,22
 cv/01,52001,,180,23,23,14,3,11284,2390,256,0,18,0,8,23,10,21,12,23
 cv/02,52002,,180,23,23,15,0,11284,2391,257,0,17,0,7,23,8,20,13,23
 cv/03,52003,,180,23,23,14,1,11284,2383,249,0,17,0,9,23,11,21,14,23

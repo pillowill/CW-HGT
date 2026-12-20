@@ -1,10 +1,10 @@
+# Adapted for CW-HGT: removed startup logging. Apache-2.0; see RANGER-LICENSE.
 # Ranger deep learning optimizer - RAdam + Lookahead + Gradient Centralization, combined into one optimizer.
 
 # https://github.com/lessw2020/Ranger-Deep-Learning-Optimizer
 # and/or
 # https://github.com/lessw2020/Best-Deep-Learning-Optimizers
 
-# Ranger has now been used to capture 12 records on the FastAI leaderboard.
 
 # This version = 20.4.11
 
@@ -13,13 +13,6 @@
 # RAdam -->  https://github.com/LiyuanLucasLiu/RAdam
 # Lookahead --> rewritten by lessw2020, but big thanks to Github @LonePatient and @RWightman for ideas from their code.
 # Lookahead paper --> MZhang,G Hinton  https://arxiv.org/abs/1907.08610
-
-# summary of changes:
-# 4/11/20 - add gradient centralization option.  Set new testing benchmark for accuracy with it, toggle with use_gc flag at init.
-# full code integration with all updates at param level instead of group, moves slow weights into state dict (from generic weights),
-# supports group learning rates (thanks @SHolderbach), fixes sporadic load from saved model issues.
-# changes 8/31/19 - fix references to *self*.N_sma_threshold;
-# changed eps to 1e-5 as better default than 1e-8.
 
 import math
 import torch
@@ -73,15 +66,8 @@ class Ranger(Optimizer):
         # level of gradient centralization
         self.gc_gradient_threshold = 3 if gc_conv_only else 1
 
-        print(
-            f"Ranger optimizer loaded. \nGradient Centralization usage = {self.use_gc}")
-        if (self.use_gc and self.gc_gradient_threshold == 1):
-            print(f"GC applied to both conv and fc layers")
-        elif (self.use_gc and self.gc_gradient_threshold == 3):
-            print(f"GC applied to conv layers only")
 
     def __setstate__(self, state):
-        print("set state called")
         super(Ranger, self).__setstate__(state)
 
     def step(self, closure=None):
@@ -111,7 +97,6 @@ class Ranger(Optimizer):
                 if len(state) == 0:  # if first time to run...init dictionary with our desired entries
                     # if self.first_run_check==0:
                     # self.first_run_check=1
-                    #print("Initializing slow buffer...should not see this at load from saved model!")
                     state['step'] = 0
                     state['exp_avg'] = torch.zeros_like(p_data_fp32)
                     state['exp_avg_sq'] = torch.zeros_like(p_data_fp32)

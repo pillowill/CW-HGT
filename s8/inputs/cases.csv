@@ -1,0 +1,12 @@
+species,stress,lncRNA,split,evidence
+Arabidopsis thaliana,Drought,AT2G44798,multi,curated
+Gossypium hirsutum,Salt,LNC_004698,multi,curated
+Populus trichocarpa,Drought,lincRNA2198,multi,curated
+Oryza sativa,Nitrogen-deficiency,Chr03G0086,loso/05,curated
+Oryza sativa,Cadmium,XLOC_001126,loso/05,curated
+Arabidopsis thaliana,Light,AT2G44798,multi,direct locus expression
+Arabidopsis thaliana,Light,AT1G04425,multi,direct locus expression
+Arabidopsis thaliana,Light,AT3G27884,multi,direct locus expression
+Arabidopsis thaliana,Drought,AT3G13277,multi,direct locus expression
+Arabidopsis thaliana,Drought,AT2G41312,multi,direct locus expression
+Arabidopsis thaliana,Abscisic acid,HID1,loso/01,indirect

@@ -1,45 +1,4 @@
-# -*- coding: utf-8 -*-
-"""
-Pure-Python reference implementation of the causal-walk core.
-
-This module is the single source of truth for the numerical parts of the
-Causal Walk (CW).  It has no dependency on DGL, PyTorch or the repo's
-``set_params`` module, so it can be unit-tested in isolation and used as the
-oracle against which the optional Cython accelerator (``c_utils.pyx``) is
-checked.
-
-Design points inherited from Causal GraphSAGE (Zhang et al., Pattern
-Recognition 2022, ``chapter7/causal_sampling.py``):
-
-* the neighbourhood is re-weighted by an inverse conditional probability
-  ``1 / p(community | context)`` estimated on the candidate neighbourhood;
-* the weights multiply a Node2Vec-style topological bias and the resulting
-  scores drive a greedy step.
-
-Implementation details for community weighting and walk construction:
-
-1. community labels are re-encoded to ``1..C`` before any indexing, so no
-   frequency table is indexed with ``label - 1`` on 0-based Louvain output;
-2. the weight is ``1 / (N * p(y_i | u_i))``.  CG multiplies by the integer
-   label value ``j``, which makes the weight depend on an arbitrary community
-   id (Louvain ids carry no magnitude).  A Laplace-smoothed estimate removes
-   the zero-probability division at the same time;
-3. the transition score is ``bias * weight``, matching the manuscript's
-   ``alpha = b_pq(t, v) * w_v``.  CG's code adds an extra ``+1``
-   (``bias * (1 + weight)``), which compresses the relative difference between
-   candidates;
-4. every function returns candidate nodes and scores as *aligned arrays*; no
-   value is appended from a parallel loop.
-
-Symbols
--------
-``N``  number of candidate neighbours in the current step
-``C``  number of distinct communities among those candidates
-``K``  number of distinct context values among those candidates
-``Y``  community pseudo-label (Louvain on the training graph)
-``U``  context variable; see :func:`make_contexts` for the three modes
-"""
-
+"""Community-weighted walks and feature perturbation."""
 from __future__ import annotations
 
 import numpy as np
@@ -55,8 +14,6 @@ __all__ = [
     "transition_scores",
     "score_to_prob",
     "greedy_next",
-    "get_backend",
-    "set_backend",
     "walk_sequence",
     "perturb_features",
     "walk_edges",
@@ -231,7 +188,7 @@ def uniform_weights(nodes):
 
 
 def weights_for(nodes, labels, contexts, mode="inverse_conditional", smoothing=1.0):
-    """Dispatch on the weighting scheme (E3 ablation knob)."""
+    """Dispatch on the weighting scheme."""
     mode = str(mode).lower()
     if mode == "inverse_conditional":
         return community_weights(nodes, labels, contexts, smoothing=smoothing)
@@ -310,79 +267,10 @@ def greedy_next(neighbor_table, p, q, weights, prev_node=None):
     first-tie rule is reproducible.  Returns ``None`` when there is nothing to
     choose from.
     """
-    neighbors, scores = _IMPL["transition_scores"](neighbor_table, p, q, weights, prev_node)
+    neighbors, scores = transition_scores(neighbor_table, p, q, weights, prev_node)
     if not neighbors:
         return None
     return neighbors[int(np.argmax(scores))]
-
-
-# --------------------------------------------------------------------------- #
-# 3b. backend switch (pure Python reference vs compiled c_utils)
-# --------------------------------------------------------------------------- #
-_IMPL = {
-    "community_weights": community_weights,
-    "transition_scores": transition_scores,
-}
-_BACKEND_NAME = "python"
-
-
-def get_backend():
-    """Name of the active backend (``'python'`` or ``'cython'``)."""
-    return _BACKEND_NAME
-
-
-def set_backend(name="python"):
-    """Select which implementations :func:`walk_sequence` uses.
-
-    ``'python'`` (default) uses this module.  ``'cython'`` uses ``c_utils``,
-    which must be built first (``python setup.py build_ext --inplace``) and is
-    checked against this module by ``tests/test_causal_parity.py``.
-
-    Raises
-    ------
-    ImportError
-        If ``'cython'`` is requested but the extension is missing or stale
-        (i.e. it does not expose the corrected API).
-    """
-    global _IMPL, _BACKEND_NAME
-
-    name = str(name).lower()
-    if name in ("python", "py", "reference"):
-        _IMPL = {
-            "community_weights": community_weights,
-            "transition_scores": transition_scores,
-        }
-        _BACKEND_NAME = "python"
-        return _BACKEND_NAME
-
-    if name not in ("cython", "c", "c_utils"):
-        raise ValueError(f"unknown backend {name!r}; expected 'python' or 'cython'")
-
-    try:
-        import c_utils  # noqa: F401
-    except Exception as exc:  # pragma: no cover - depends on local build
-        raise ImportError(
-            "backend='cython' requested but c_utils could not be imported "
-            f"({exc}). Rebuild it with `cd code && python setup.py build_ext --inplace`."
-        ) from exc
-
-    missing = [
-        attr
-        for attr in ("community_weights", "transition_scores")
-        if not hasattr(c_utils, attr)
-    ]
-    if missing:
-        raise ImportError(
-            "the compiled c_utils is stale: missing "
-            f"{missing}. Rebuild it with `python setup.py build_ext --inplace`."
-        )
-
-    _IMPL = {
-        "community_weights": c_utils.community_weights,
-        "transition_scores": c_utils.transition_scores,
-    }
-    _BACKEND_NAME = "cython"
-    return _BACKEND_NAME
 
 
 # --------------------------------------------------------------------------- #
@@ -393,53 +281,10 @@ def walk_sequence(start, neighbor_table, labels, contexts, p, q, walk_length,
                   selection="greedy", rng=None, epsilon=0.1, top_p=0.9,
                   target_mask=None, target_bonus=1.0, return_weights=False,
                   edge_weights=None):
-    """One CW path.
+    """Generate up to walk_length nodes, stopping at an isolated node.
 
-    ``walk_length`` counts *nodes*: the returned path has at most
-    ``walk_length`` entries, i.e. ``walk_length - 1`` transitions.  This is the
-    convention the original ``CausalWalk.causal_walk`` used and the one the
-    random-walk baselines are now aligned to.
-
-    A node without usable neighbours terminates the path (``break``) instead of
-    popping the last node and re-selecting a random start: re-selection silently
-    moved a path away from the node it was sampled for, and could loop forever
-    on an isolated node.
-
-    Parameters
-    ----------
-    weight_mode : {'inverse_conditional', 'community_frequency', 'matched_marginal', 'uniform', 'edge_effects'}
-        Which re-weighting to apply (the E3 ablation knob).  The compiled
-        backend only implements the default ``inverse_conditional``.
-        ``'edge_effects'`` is the IG-CW intervention arm: the per-step weight
-        of a candidate ``c`` is read from a pre-computed ``edge_weights``
-        mapping ``{(current, c): w}`` (default ``1.0`` for unmapped pairs), so
-        the walk policy is ``pi`` re-weighted by the effect predictor instead
-        of by community statistics.
-    selection : {'greedy', 'prob'}
-        ``greedy`` = argmax of the transition score (the proposed rule);
-        ``prob`` = sample from the normalised scores, which is what turns
-        ``weighted sample + node2vec bias`` into its stochastic counterpart.
-    rng : numpy.random.Generator or None
-        Used by the stochastic selection modes.
-    epsilon : float
-        Exploration rate for ``selection='epsilon_greedy'``: with probability
-        ``epsilon`` the next node is drawn from the normalised scores instead of
-        the argmax, which keeps a greedy walk from locking onto a hub.
-    top_p : float
-        Nucleus size for ``selection='top_p'``: sample among the smallest set of
-        candidates whose cumulative score reaches ``top_p``.
-    target_mask : array-like of bool, optional
-        Nodes that belong to the prediction target (the stress side).  Their
-        transition score is multiplied by ``target_bonus`` (item 4 of the
-        revision plan: steer the walk towards what is being predicted).
-    target_bonus : float
-        Multiplier applied to target-type candidates (``>= 1``).
-    return_weights : bool
-        Also return the per-step causal weight of the chosen node, normalised by
-        the mean weight of that step's candidate set.  The message-passing graph
-        uses these as edge weights.
-    edge_weights : dict[(int, int), float] or None
-        Required when ``weight_mode='edge_effects'``; ignored otherwise.
+    Greedy walks take the maximum transition score. Probabilistic walks
+    sample normalized scores using the supplied generator.
     """
     walk_length = int(walk_length)
     if walk_length <= 0:
@@ -476,7 +321,7 @@ def walk_sequence(start, neighbor_table, labels, contexts, p, q, walk_length,
             weights = {int(c): float(edge_weights.get((int(current), int(c)), 1.0))
                        for c in candidates}
         elif weight_mode == "inverse_conditional":
-            weights = _IMPL["community_weights"](
+            weights = community_weights(
                 candidates, candidate_labels, candidate_contexts, smoothing=smoothing
             )
         else:
@@ -489,7 +334,7 @@ def walk_sequence(start, neighbor_table, labels, contexts, p, q, walk_length,
         else:
             if rng is None:
                 rng = np.random.default_rng()
-            neighbors, scores = _IMPL["transition_scores"](neighbor_table, p, q,
+            neighbors, scores = transition_scores(neighbor_table, p, q,
                                                            weights, prev_node)
             if not neighbors:
                 nxt = None
@@ -661,12 +506,6 @@ def build_walk_adjacency(walks, original_adj, symmetrize=False, edge_values=None
                         default_value=1.0):
     """Adjacency of the CW subgraph, built from *consecutive* path edges.
 
-    The previous implementation connected the start node of a path to every
-    later node (``A -> B, A -> C, A -> D`` for the path ``A -> B -> C -> D``),
-    which turns a path into a star and can create pairs the network does not
-    contain.  Only ``(u, v)`` pairs that are consecutive on a sampled path are
-    kept, and only when the original adjacency already has that edge.
-
     Parameters
     ----------
     walks : see :func:`_iter_paths`
@@ -741,11 +580,7 @@ def make_contexts(adj, mode="structural", seed=None, buckets=3):
         ``U`` drawn uniformly from ``{1, 2}``; ``U == 1`` marks the nodes whose
         features *are* perturbed.  This is the CG-faithful controlled setting.
     ``'random'``
-        Legacy behaviour (random ``U``, no perturbation) kept only to reproduce
-        the previously reported numbers.  A random ``U`` is not an observed
-        confounder: with ``U`` independent of ``Y``, ``p(Y | U)`` collapses to
-        ``p(Y)`` and the weights mostly track community frequency plus
-        finite-sample noise.
+        Random binary context independent of the feature mask.
     """
     mode = str(mode).lower()
     if mode not in CONTEXT_MODES:

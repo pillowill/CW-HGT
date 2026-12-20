@@ -1,9 +1,0 @@
-{
-  "split": "primary",
-  "model": "MFGNN",
-  "seed": 3047,
-  "best_epoch": 164,
-  "epochs": 184,
-  "best_loss": 0.5357290506362915,
-  "seconds": 4.0
-}

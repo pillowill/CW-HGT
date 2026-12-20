@@ -1,12 +1,12 @@
-species,stress,lncRNA,split,rank_611,evidence,rank,local_id,mean_logit,held_out_curated_pair,eligible,source_rows,source_PMIDs,in_top10
-Arabidopsis thaliana,Drought,AT2G44798,multi,1,curated,1,47,0.7753151257832845,1,110,A3706,25256571,True
-Gossypium hirsutum,Salt,LNC_004698,multi,2,curated,2,113,0.25496600568294525,1,5,A3896,30671083,True
-Populus trichocarpa,Drought,lincRNA2198,multi,1,curated,1,146,0.2958449472983678,1,13,A3846;A3847,24948679;24948679,True
-Oryza sativa,Nitrogen-deficiency,Chr03G0086,loso/05,1,curated,1,121,-5.262865702311198,1,17,A3798,30005603,True
-Oryza sativa,Cadmium,XLOC_001126,loso/05,5,curated,5,130,-5.445858637491862,1,17,A4134,26734039,True
-Arabidopsis thaliana,Light,AT2G44798,multi,1,direct locus expression,1,47,0.7395179470380148,0,110,,,True
-Arabidopsis thaliana,Light,AT1G04425,multi,5,direct locus expression,5,1,0.6354912519454956,0,110,,,True
-Arabidopsis thaliana,Light,AT3G27884,multi,6,direct locus expression,6,57,0.6314352750778198,0,110,,,True
-Arabidopsis thaliana,Drought,AT3G13277,multi,7,direct locus expression,7,56,0.6520193417867025,0,110,,,True
-Arabidopsis thaliana,Drought,AT2G41312,multi,10,direct locus expression,10,43,0.6318363348642985,0,110,,,True
-Arabidopsis thaliana,Abscisic acid,HID1,loso/01,108,indirect,108,104,-0.3055390839775403,0,110,,,False
+species,stress,lncRNA,split,evidence,rank,local_id,mean_logit,held_out_curated_pair,eligible,source_rows,source_PMIDs,in_top10
+Arabidopsis thaliana,Drought,AT2G44798,multi,curated,1,47,0.670108695824941,1,110,A3706,25256571,True
+Gossypium hirsutum,Salt,LNC_004698,multi,curated,2,113,0.1822984218597412,1,5,A3896,30671083,True
+Populus trichocarpa,Drought,lincRNA2198,multi,curated,2,146,0.28223104774951935,1,13,A3846;A3847,24948679;24948679,True
+Oryza sativa,Nitrogen-deficiency,Chr03G0086,loso/05,curated,1,121,-7.3130866686503095,1,17,A3798,30005603,True
+Oryza sativa,Cadmium,XLOC_001126,loso/05,curated,4,130,-7.5903426806132,1,17,A4134,26734039,True
+Arabidopsis thaliana,Light,AT2G44798,multi,direct locus expression,1,47,0.6508501569430033,0,110,,,True
+Arabidopsis thaliana,Light,AT1G04425,multi,direct locus expression,10,1,0.5334854026635488,0,110,,,True
+Arabidopsis thaliana,Light,AT3G27884,multi,direct locus expression,7,57,0.5483900010585785,0,110,,,True
+Arabidopsis thaliana,Drought,AT3G13277,multi,direct locus expression,11,56,0.5513539512952169,0,110,,,False
+Arabidopsis thaliana,Drought,AT2G41312,multi,direct locus expression,16,43,0.5249926745891571,0,110,,,False
+Arabidopsis thaliana,Abscisic acid,HID1,loso/01,indirect,97,104,-0.5141131381193796,0,110,,,False

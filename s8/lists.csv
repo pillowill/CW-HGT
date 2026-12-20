@@ -1,0 +1,50 @@
+split,species,stress,eligible,listed,total,hits,first
+multi,Arabidopsis thaliana,Drought,110,10,22,3,AT2G44798
+multi,Arabidopsis thaliana,Light,110,10,6,0,AT2G44798
+multi,Arabidopsis thaliana,Salt,110,10,30,2,AT2G44798
+multi,Gossypium hirsutum,Drought,5,5,2,2,LNC_000512
+multi,Gossypium hirsutum,Light,5,5,0,0,LNC_000512
+multi,Gossypium hirsutum,Salt,5,5,2,2,LNC_000512
+multi,Hordeum vulgare,Drought,1,1,0,0,HvISP1
+multi,Hordeum vulgare,Light,1,1,0,0,HvISP1
+multi,Hordeum vulgare,Salt,1,1,0,0,HvISP1
+multi,Medicago truncatula,Drought,3,3,0,0,TCONS_00046739
+multi,Medicago truncatula,Light,3,3,0,0,TCONS_00046739
+multi,Medicago truncatula,Salt,3,3,3,3,TCONS_00046739
+multi,Oryza sativa,Drought,17,10,1,0,Chr11G0185
+multi,Oryza sativa,Light,17,10,0,0,Chr11G0185
+multi,Oryza sativa,Salt,17,10,1,0,Chr11G0185
+multi,Populus trichocarpa,Drought,13,10,12,9,lincRNA1129
+multi,Populus trichocarpa,Light,13,10,0,0,lincRNA1129
+multi,Populus trichocarpa,Salt,13,10,0,0,lincRNA1129
+multi,Triticum aestivum,Drought,2,2,0,0,TalnRNA5
+multi,Triticum aestivum,Light,2,2,0,0,TalnRNA5
+multi,Triticum aestivum,Salt,2,2,0,0,TalnRNA5
+multi,Zea mays,Drought,3,3,3,3,GRMZM2G420571_T01
+multi,Zea mays,Light,3,3,0,0,GRMZM2G420571_T01
+multi,Zea mays,Salt,3,3,0,0,GRMZM2G420571_T01
+loso/01,Arabidopsis thaliana,Abscisic acid,110,10,1,0,COOLAIR
+loso/01,Arabidopsis thaliana,Auxin,110,10,1,0,COOLAIR
+loso/01,Arabidopsis thaliana,Cold,110,10,20,1,COOLAIR
+loso/01,Arabidopsis thaliana,Drought,110,10,22,2,AT5G43725
+loso/01,Arabidopsis thaliana,Heat,110,10,38,5,COOLAIR
+loso/01,Arabidopsis thaliana,High light,110,10,48,6,COOLAIR
+loso/01,Arabidopsis thaliana,Hypoxic stress,110,10,1,0,COOLAIR
+loso/01,Arabidopsis thaliana,Light,110,10,6,0,COOLAIR
+loso/01,Arabidopsis thaliana,Phosphate-deficiency,110,10,1,0,AT5G43725
+loso/01,Arabidopsis thaliana,Salt,110,10,30,3,AT2G45245
+loso/01,Arabidopsis thaliana,cytokinins,110,10,1,0,COOLAIR
+loso/01,Arabidopsis thaliana,red light,110,10,1,0,COOLAIR
+loso/02,Gossypium hirsutum,Cold,5,5,3,3,LNC_005100
+loso/02,Gossypium hirsutum,Drought,5,5,2,2,LNC_005100
+loso/02,Gossypium hirsutum,Heat,5,5,1,1,LNC_005100
+loso/02,Gossypium hirsutum,Salt,5,5,2,2,LNC_005100
+loso/05,Oryza sativa,Cadmium,17,10,5,4,Chr03G0086
+loso/05,Oryza sativa,Cold,17,10,1,1,RICEG_050237
+loso/05,Oryza sativa,Drought,17,10,1,0,PMS1T
+loso/05,Oryza sativa,Nitrogen-deficiency,17,10,7,3,Chr03G0086
+loso/05,Oryza sativa,Phosphate-deficiency,17,10,3,2,Chr03G0086
+loso/05,Oryza sativa,Photoperiod,17,10,2,1,Chr03G0086
+loso/05,Oryza sativa,Salt,17,10,1,1,PMS1T
+loso/06,Populus trichocarpa,Cold,13,10,4,3,lincRNA1039
+loso/06,Populus trichocarpa,Drought,13,10,12,9,lincRNA1039

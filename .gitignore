@@ -1,32 +1,6 @@
-# Python
 __pycache__/
-*.py[cod]
-*$py.class
-*.so
-*.pyd
-*.c
-build/
-dist/
-*.egg-info/
-.pytest_cache/
-
-# Environments
-.venv/
-venv/
-env/
-
-# IDE & OS
-.idea/
-.vscode/
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Logs & checkpoints
-*.log
-*.pt
-*.pth
-*.ckpt
-*.joblib
-*.tar.gz
-*.zip
+*.pyc
+/reruns/
+/runs/
+/external/rerun/
+/external/adapted/

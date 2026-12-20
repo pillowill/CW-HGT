@@ -1,6 +1,5 @@
 """Recompute RNA features and verify the package inputs without overwriting them."""
 import csv
-import hashlib
 from pathlib import Path
 
 import numpy as np

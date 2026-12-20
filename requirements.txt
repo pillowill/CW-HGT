@@ -3,10 +3,6 @@ scipy>=1.10
 pandas>=1.5
 scikit-learn>=1.2
 scikit-network>=0.31
-networkx>=3.0
-matplotlib>=3.7
 torch>=2.0
 torch-geometric>=2.5
 # External baseline training additionally requires DGL (see README).
-pyyaml>=6.0
-tqdm>=4.65
