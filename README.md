@@ -1,10 +1,10 @@
 # CW-HGT
 
-CW-HGT:A Community-Guided Walk for Heterogeneous Graph Sparsificationin Plant lncRNA–Abiotic Stress Association Prediction
+CW-HGT: Predicting Plant lncRNA-Abiotic Stress Associations Based on Community-guided Walk Heterogeneous Graph Transformer
 
 ## Check the reported results
 
-Run from this directory with Python assertions enabled. No GPU, network connection or training is needed. The first three commands require NumPy and pandas; add SciPy and scikit-learn for the last two.
+Run from this directory with Python assertions enabled. No GPU, network connection or training is needed. The first three commands require NumPy and pandas; add SciPy and scikit-learn for the remaining checks.
 
 ```sh
 python pnc_input/verify.py
@@ -12,6 +12,7 @@ python graph/verify.py
 python evaluate.py
 python external/report.py
 python s8/recompute.py
+python controls/replay.py checked_controls
 ```
 
 `evaluate.py` reconstructs the two training-free references and checks 21 methods, including Conditional, against `results/runs.csv` and `results/summary.csv`. It uses the saved fold scores under `results/scores/`, not rounded table entries. CW-HGT should yield AUC 0.9364, AP 0.9299, F1 0.8711 and fixed-stress AUC 0.5480. The last metric compares lncRNAs for the same stress; it is not the AUC on randomly sampled test pairs.
@@ -34,10 +35,11 @@ Omit `--folds` and `--seeds` for all ten folds and seeds 3047–3049. The PyG en
 
 ## Result files
 
-- Tables II–IV: `results/folds.csv`, `summary.csv` and `runs.csv` (all under `results/`). These also include sensitivity settings. `predictors.csv` compares prediction heads.
+- [GCN comparisons and two-hop analysis](controls/README.md): Table III, Section S4.1, Tables S24–S25 and Figs. S1–S3.
+- Other results for Tables II–IV: `results/folds.csv`, `summary.csv` and `runs.csv` (all under `results/`). These also include sensitivity settings. `predictors.csv` compares prediction heads.
 - Figure 3: sensitivity settings in `folds.csv`. Figure 4: `perturbation.csv`, `perturbation_paired.csv` and `sampling.csv`. Figure 5: `s14_graphs.csv`, `incoming.csv` (count nonempty source-type blocks per lncRNA column of `cw`) and `abs_corr` in `folds.csv` for CW and ARN.
 - `holdouts.csv` and `loso.csv` use separate splits. `tie.csv` contains the tie-breaking comparison discussed in the response.
-- [Supplementary Table S8](s8/README.md): candidate rankings, source mappings and the scope of the literature annotations. The numerical checks do not validate biological function.
+- [Supplementary Table S23](s8/README.md): candidate rankings, source mappings and the scope of the literature annotations. The numerical checks do not validate biological function.
 
 ## Sources and usage terms
 

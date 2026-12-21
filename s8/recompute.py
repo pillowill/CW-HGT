@@ -1,4 +1,4 @@
-"""Recompute S8 from archived CW logits and compare every published CSV."""
+"""Recompute Table S23 from archived CW logits and compare every published CSV."""
 from pathlib import Path
 from itertools import combinations
 import argparse
@@ -119,7 +119,7 @@ if destination:
     destination.mkdir(parents=True,exist_ok=False)
     for name, frame in tables.items():
         frame.to_csv(destination/(name+'.csv'),index=False)
-print('Verified 27 runs and all nine S8 tables')
+print('Verified 27 runs and all nine case-study files')
 print(pd.DataFrame(tables['lists']).groupby('split')[['eligible','listed','total','hits']].sum())
 print(joint[['auc','ap']].agg(['mean','std']))
 print(arch[arch.in_top10][['stress','locus','rank','table_status']])
